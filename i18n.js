@@ -3,15 +3,15 @@
    {n} = tên khoản vay, {id} = giấy tờ tùy thân của quốc gia */
 window.I18N = {
 vi:{
- search:"Tìm tên khoản vay…", noresult:"Không tìm thấy khoản vay nào khớp với",
- title:"EZLoan — So sánh & hướng dẫn đăng ký vay online",
+ search:"Tìm ngân hàng, sản phẩm… (vd: VPBank, thẻ, 30 triệu)", noresult:"Không tìm thấy khoản vay nào khớp với",
+ title:"EZLoan — Vay online & mở thẻ tín dụng tại Việt Nam",
  nav:["Khoản vay","Cách đăng ký","Hỏi đáp"],
- badge:"Vay online · Miễn phí so sánh",
+ badge:"Vay online · Thẻ tín dụng · Miễn phí so sánh",
  h1a:"Tìm khoản vay online", h1b:"phù hợp với bạn",
- sub:"Tổng hợp các bên cho vay uy tín theo từng quốc gia, kèm hướng dẫn đăng ký từng bước — nhanh, rõ ràng, minh bạch.",
+ sub:"Tổng hợp khoản vay online và thẻ tín dụng từ ngân hàng, công ty tài chính tại Việt Nam, kèm hướng dẫn đăng ký từng bước — nhanh, rõ ràng, minh bạch.",
  cta:"Xem khoản vay", cta2:"Cách đăng ký",
  showing:"Đang hiển thị khoản vay tại", change:"Đổi quốc gia", all:"Tất cả quốc gia", lang:"Ngôn ngữ",
- off_s:"Khoản vay", off_h:"Chọn bên cho vay", off_p:"Bấm vào một bên cho vay để xem hướng dẫn đăng ký chi tiết.",
+ off_s:"Khoản vay", off_h:"Chọn sản phẩm phù hợp", off_p:"Bấm vào từng sản phẩm để xem điều kiện và hướng dẫn đăng ký chi tiết.",
  apply:"Đăng ký", guide:"Hướng dẫn", online:"Đăng ký online",
  none:"Hiện chưa có khoản vay cho quốc gia này. Bạn có thể xem các quốc gia khác.",
  how_s:"Cách đăng ký", how_h:"6 bước đăng ký vay online",
@@ -30,7 +30,7 @@ vi:{
   ["Có nên đăng ký nhiều nơi cùng lúc?","Có thể, nhưng nhiều yêu cầu cùng lúc có thể ảnh hưởng điểm tín dụng. Hãy chọn nơi phù hợp nhất."]],
  m_title:"Hướng dẫn đăng ký vay {n}", m_req:"Cần chuẩn bị", m_steps:"Các bước đăng ký", m_go:"Đăng ký tại {n}", m_nolink:"Liên kết đang được cập nhật", close:"Đóng",
  warn_h:"Cảnh báo", warn:"Vay tiền là phải trả. Hãy đọc kỹ lãi suất (APR), phí và điều kiện trước khi ký. Trả chậm có thể phát sinh phí phạt, ảnh hưởng điểm tín dụng và bị thu hồi nợ. Chỉ vay khi bạn chắc chắn có khả năng trả.",
- disc:"Website là dịch vụ so sánh và giới thiệu, không phải bên cho vay và không quyết định việc duyệt vay. Chúng tôi có thể nhận hoa hồng khi bạn đăng ký qua liên kết. Điều kiện vay do từng bên cho vay quy định. Để hiển thị đúng quốc gia, website sử dụng dịch vụ xác định vị trí theo địa chỉ IP."
+ disc:"Website là dịch vụ so sánh và giới thiệu, không phải bên cho vay và không quyết định việc duyệt vay. Chúng tôi có thể nhận hoa hồng khi bạn đăng ký qua liên kết. Điều kiện vay do từng bên cho vay quy định."
 },
 en:{
  search:"Search lender name…", noresult:"No lenders match",

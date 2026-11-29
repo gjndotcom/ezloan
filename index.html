@@ -1,16 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EZLoan — Online loans</title>
-<meta name="description" content="EZLoan (ezloan.online) — compare online loans by country and follow step-by-step application guides. Free comparison service, not a lender.">
+<title>EZLoan — Vay online & mở thẻ tín dụng tại Việt Nam</title>
+<meta name="description" content="EZLoan (ezloan.online) tổng hợp các khoản vay online và thẻ tín dụng tại Việt Nam: VPBank, FE CREDIT, TNEX, MAX by VIB… kèm hướng dẫn đăng ký từng bước. Miễn phí, không phải bên cho vay.">
 <link rel="canonical" href="https://ezloan.online/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EZLoan">
 <meta property="og:url" content="https://ezloan.online/">
-<meta property="og:title" content="EZLoan — Compare & apply for online loans">
-<meta property="og:description" content="Online loans by country with step-by-step application guides. Free comparison, 18+.">
+<meta property="og:title" content="EZLoan — Vay online & mở thẻ tín dụng tại Việt Nam">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:description" content="So sánh khoản vay online, thẻ tín dụng và hướng dẫn đăng ký từng bước. Miễn phí, dành cho người từ 18 tuổi.">
 <meta name="theme-color" content="#07070a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f9e29c'/%3E%3Cstop offset='.5' stop-color='%23d4af37'/%3E%3Cstop offset='1' stop-color='%23a8841f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='28' text-anchor='middle' fill='%23111'%3EEZ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -164,15 +165,12 @@ footer{border-top:1px solid rgba(212,175,55,.15);padding:50px 0 30px;background:
 @media(max-width:560px){.pickers select{max-width:130px}.logo span{display:none}}
 </style>
 </head>
-<body class="loading">
+<body>
 
 <nav><div class="wrap">
   <a href="#" class="logo"><div class="logo-mark">EZ</div><span>EZ<span class="gold-text">Loan</span></span></a>
   <div class="nav-links"><a href="#loans" data-t="nav.0"></a><a href="#how" data-t="nav.1"></a><a href="#faq" data-t="nav.2"></a></div>
-  <div class="pickers">
-    <select id="selCountry" aria-label="Country"></select>
-    <select id="selLang" aria-label="Language"></select>
-  </div>
+  <a href="#loans" class="btn btn-gold btn-sm">Đăng ký vay</a>
 </div></nav>
 
 <header class="hero"><div class="wrap">
@@ -189,9 +187,8 @@ footer{border-top:1px solid rgba(212,175,55,.15);padding:50px 0 30px;background:
   <label class="search">
     <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input id="q" type="search" autocomplete="off">
-    <button type="button" id="qClear" aria-label="Clear">✕</button>
+    <button type="button" id="qClear" aria-label="Xóa">✕</button>
   </label>
-  <div class="countries" id="chips"></div>
   <div class="grid" id="grid"></div>
 </div></section>
 
@@ -219,80 +216,47 @@ footer{border-top:1px solid rgba(212,175,55,.15);padding:50px 0 30px;background:
 
 <div class="modal" id="modal"><div class="modal-box" id="mbox"></div></div>
 
-<script src="offers.js?v=9"></script>
-<script src="i18n.js?v=1"></script>
+<script src="offers.js?v=10"></script>
+<script src="i18n.js?v=2"></script>
 <script>
-const O=window.OFFERS.filter(o=>o.link), C=   /* offer chưa có link thì tạm ẩn */window.COUNTRIES, T=window.I18N;
-O.sort((a,b)=>(b.epc||0)-(a.epc||0));   /* EPC cao lên đầu */
-/* Nước dùng ngôn ngữ được hỗ trợ nhưng chưa có khoản vay riêng */
-const EXTRA_LANG={es:"AR CL EC BO UY PY VE GT HN SV NI CR PA DO CU PR",ru:"RU BY KG",de:"AT CH LI LU",ro:"MD",pl:"",vi:""};
-const langOf=cc=>{ if(C[cc]) return C[cc].lang; for(const l in EXTRA_LANG) if(EXTRA_LANG[l].split(' ').includes(cc)) return l; return 'en'; };
-const LANG_NAMES={vi:"Tiếng Việt",en:"English",es:"Español",ru:"Русский",ro:"Română",de:"Deutsch",pl:"Polski"};
-const flag=cc=>cc?`<img class="flag" src="https://flagcdn.com/w40/${cc.toLowerCase()}.png" alt="${cc}">`:'🌐';
-/* cc:"ALL" = mọi quốc gia; mã nước = chỉ nước đó */
-const isAll=o=>o.cc==='ALL'||!o.cc;
-const ALLN=O.filter(isAll).length, counts={};
-O.forEach(o=>{ if(!isAll(o)) counts[o.cc]=(counts[o.cc]||0)+1; });
-const CCS=Object.keys(counts);   /* chỉ hiện nước có khoản vay riêng */
-const nFor=c=>(counts[c]||0)+ALLN;
-const forView=c=>O.filter(o=>isAll(o)||o.cc===c);
-
-let lang='en', home='', view='ALL';
-const t=k=>k.split('.').reduce((a,p)=>a&&a[p],T[lang]) ?? k.split('.').reduce((a,p)=>a&&a[p],T.en);
-/* bỏ dấu + chữ thường để tìm "prestamo" ra "Préstamo365", "viet" ra "Việt Nam" (giữ nguyên độ dài chuỗi để tô sáng) */
+/* ====== TRANG CHỈ DÀNH CHO VIỆT NAM ======
+   Chỉ hiện khoản vay có cc:"VN" và đã có link. Muốn mở lại nhiều nước: xem lịch sử git (commit c2fca7d). */
+const SITE_CC='VN', T=window.I18N.vi, C=window.COUNTRIES;
+const O=window.OFFERS.filter(o=>o.link&&o.cc===SITE_CC);
+const t=k=>k.split('.').reduce((a,p)=>a&&a[p],T);
+/* bỏ dấu + chữ thường để tìm "vay tin chap" ra "Vay tín chấp" */
 const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
-const cname=cc=>{ try{return new Intl.DisplayNames([lang],{type:'region'}).of(cc);}catch{return cc;} };
-const fmt=(s,o)=>s.replace('{n}',o.name).replace('{id}',(C[o.cc]||{}).id||'ID');
-const where=o=>isAll(o)?`<div class="where">🌐 ${t('all')}</div>`:`<div class="where">${flag(o.cc)} ${cname(o.cc)}</div>`;
+const idName=C[SITE_CC].id;
+const fmt=(s,o)=>s.replace('{n}',o.name).replace('{id}',idName);
 const logoHTML=o=>o.logo?`<div class="lg"><img src="${/^https?:/.test(o.logo)?o.logo:'logos/'+o.logo+(/\.\w+$/.test(o.logo)?'':'.png')}" alt="${o.name}"></div>`:`<div class="lg mono">${o.name.slice(0,2).toUpperCase()}</div>`;
-const applyBtn=(o,cls='')=>`<a class="btn btn-gold ${cls}" href="${o.link||'#'}" ${o.link?'':'aria-disabled="true"'} target="_blank" rel="nofollow sponsored noopener">${t('apply')} ↗</a>`;
-
-async function detect(){
-  const svc=['https://ipapi.co/country/','https://get.geojs.io/v1/ip/country'];
-  for(const u of svc){ try{ const r=await fetch(u,{signal:AbortSignal.timeout(2500)}); if(r.ok){ const c=(await r.text()).trim().toUpperCase(); if(/^[A-Z]{2}$/.test(c)) return c; } }catch(e){} }
-  const m=(navigator.language||'').match(/-([A-Za-z]{2})$/); return m?m[1].toUpperCase():'';
-}
+const applyBtn=(o,cls='')=>`<a class="btn btn-gold ${cls}" href="${o.link}" target="_blank" rel="nofollow sponsored noopener">${t('apply')} ↗</a>`;
+/* thứ tự: offer ghim (pin) theo thứ tự trong offers.js, sau đó theo EPC */
+const LIST=[...O].sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||(a.pin&&b.pin?0:(b.epc||0)-(a.epc||0)));
 
 function renderStatic(){
-  document.documentElement.lang=lang; document.title=t('title');
   document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t(el.dataset.t));
   steps.innerHTML=t('steps').map(([a,b],i)=>`<div class="pstep"><div class="n">${i+1}</div><h4>${a}</h4><p>${b}</p></div>`).join('');
-  const idName=(C[home]||{}).id||'ID';
   reqList.innerHTML=t('req').map(r=>`<li>${r.replace('{id}',idName)}</li>`).join('');
   tipList.innerHTML=t('tips').map(r=>`<li>${r}</li>`).join('');
   faqList.innerHTML=t('faq').map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
-  selLang.innerHTML=Object.keys(T).map(l=>`<option value="${l}" ${l===lang?'selected':''}>${LANG_NAMES[l]}</option>`).join('');
-  selCountry.innerHTML=`<option value="ALL">🌐 ${t('all')}</option>`+CCS.sort((a,b)=>cname(a).localeCompare(cname(b))).map(c=>`<option value="${c}" ${c===view?'selected':''}>${cname(c)}</option>`).join('');
-  if(view==='ALL') selCountry.value='ALL';
+  q.placeholder=t('search');
+  geo.innerHTML=`🏦 <b>${O.length}</b> sản phẩm vay & thẻ từ ngân hàng, công ty tài chính tại Việt Nam`;
 }
 function renderOffers(){
-  geo.innerHTML=view==='ALL'?`🌐 <b>${t('all')}</b>`:`${t('showing')} ${flag(view)} <b>${cname(view)}</b>`;
-  chips.innerHTML=[['ALL',`🌐 ${t('all')} <em>${O.length}</em>`],...CCS.map(c=>[c,`${flag(c)} ${cname(c)} <em>${nFor(c)}</em>`])]
-    .map(([c,h])=>`<button class="cchip ${c===view?'on':''}" data-c="${c}">${h}</button>`).join('');
-  /* offer riêng của nước đang xem lên đầu, sau đó tới offer All Countries */
-  let list=view==='ALL'?O:forView(view);
-  const pri=view==='ALL'?home:view;
-  /* thứ tự: offer riêng của nước → bên cho vay gốc nước đó → còn lại; trong mỗi nhóm theo EPC */
-  const rank=o=>(o.pin&&(o.cc===pri||view==='ALL'&&o.cc===home))?-1:o.cc===pri?0:(o.from===pri?1:2);   /* pin = ghim lên đầu */
-  list=[...list].sort((a,b)=>rank(a)-rank(b)||(b.epc||0)-(a.epc||0));
-  /* Tìm kiếm: khi có từ khóa thì tìm trong TẤT CẢ khoản vay (theo tên hoặc tên quốc gia) */
   const raw=q.value.trim(), k=norm(raw);
-  q.placeholder=t('search'); q.parentNode.classList.toggle('has',!!raw);
-  if(k){ list=O.filter(o=>norm(o.name).includes(k)||(!isAll(o)&&norm(cname(o.cc)).includes(k)));
-    list.sort((a,b)=>(b.cc===home)-(a.cc===home)); }
+  q.parentNode.classList.toggle('has',!!raw);
+  const list=k?LIST.filter(o=>norm(o.name+' '+(o.tags||[]).join(' ')).includes(k)):LIST;
   const hl=s=>{ if(!k) return s; const i=norm(s).indexOf(k); return i<0?s:s.slice(0,i)+'<mark>'+s.slice(i,i+k.length)+'</mark>'+s.slice(i+k.length); };
-  if(k&&!list.length){ grid.innerHTML=`<div class="empty">${t('noresult')} “${raw.replace(/[<>&"]/g,'')}”</div>`; return; }
+  if(!list.length){ grid.innerHTML=`<div class="empty">${t('noresult')} “${raw.replace(/[<>&"]/g,'')}”</div>`; return; }
   grid.innerHTML=list.map(o=>`<div class="card${o.pin?' pin':''}" data-id="${o.id}">
-    <div class="card-top">${logoHTML(o)}<div><h3>${hl(o.name)}</h3>${where(o)}</div></div>
-    <div class="tags">${o.tags?o.tags.map(x=>`<span class="tag">${x}</span>`).join(''):`<span class="tag">${t('online')}</span>${o.cc&&C[o.cc]?`<span class="tag">${C[o.cc].cur}</span>`:''}`}</div>
+    <div class="card-top">${logoHTML(o)}<div><h3>${hl(o.name)}</h3></div></div>
+    <div class="tags">${(o.tags||[t('online')]).map(x=>`<span class="tag">${x}</span>`).join('')}</div>
     <div class="card-foot"><button class="btn btn-ghost btn-sm guide">${t('guide')}</button>${applyBtn(o,'btn-sm')}</div></div>`).join('');
 }
-function render(){ renderStatic(); renderOffers(); }
 
 function openGuide(o){
   const g=o.guide;   /* hướng dẫn riêng của offer (nếu có) */
-  const idName=(C[o.cc]||C[view]||C[home]||{}).id||'ID';
-  mbox.innerHTML=`<div class="modal-head">${logoHTML(o)}<div><h3>${fmt(t('m_title'),o)}</h3>${where(o)}</div><button class="close" aria-label="${t('close')}">✕</button></div>
+  mbox.innerHTML=`<div class="modal-head">${logoHTML(o)}<div><h3>${fmt(t('m_title'),o)}</h3></div><button class="close" aria-label="${t('close')}">✕</button></div>
    <div class="modal-body">
     ${g&&g.info?`<div class="info">${g.info.map(([a,b])=>`<div><small>${a}</small><b>${b}</b></div>`).join('')}</div>`:''}
     <h4>${t('m_req')}</h4><div class="req">${(g&&g.req||t('req')).map(r=>`<span>✓ ${r.replace('{id}',idName)}</span>`).join('')}</div>
@@ -302,7 +266,7 @@ function openGuide(o){
     ${g&&g.hours?`<h4>🕒 ${g.hours[0]}</h4><div class="info">${g.hours.slice(1).map(([a,b])=>`<div><small>${a}</small><b>${b}</b></div>`).join('')}</div>`:''}
     ${g&&g.notes?`<h4>💡 ${g.notesTitle}</h4><ul class="gnotes">${g.notes.map(n=>`<li>${n}</li>`).join('')}</ul>`:''}
     <div class="note">⚠ ${t('warn')}</div>
-    <div class="modal-actions"><a class="btn btn-gold" href="${o.link||'#'}" ${o.link?'':'aria-disabled="true"'} target="_blank" rel="nofollow sponsored noopener">${o.link?fmt(t('m_go'),o)+' ↗':t('m_nolink')}</a><button class="btn btn-ghost close2">${t('close')}</button></div>
+    <div class="modal-actions"><a class="btn btn-gold" href="${o.link}" target="_blank" rel="nofollow sponsored noopener">${fmt(t('m_go'),o)} ↗</a><button class="btn btn-ghost close2">${t('close')}</button></div>
    </div>`;
   modal.classList.add('open'); document.body.style.overflow='hidden';
 }
@@ -310,19 +274,9 @@ const closeM=()=>{modal.classList.remove('open');document.body.style.overflow=''
 modal.onclick=e=>{ if(e.target===modal||e.target.closest('.close,.close2')) closeM(); };
 document.onkeydown=e=>{ if(e.key==='Escape') closeM(); };
 grid.onclick=e=>{ if(e.target.closest('a.btn')) return; const c=e.target.closest('.card'); if(c) openGuide(O.find(o=>o.id==c.dataset.id)); };
-chips.onclick=e=>{ const b=e.target.closest('.cchip'); if(!b) return; view=b.dataset.c; localStorage.view=view; render(); };
-selCountry.onchange=()=>{ view=selCountry.value; localStorage.view=view; if(view!=='ALL'&&!localStorage.lang) lang=langOf(view); render(); };
 q.oninput=renderOffers;
 qClear.onclick=()=>{ q.value=''; renderOffers(); q.focus(); };
-selLang.onchange=()=>{ lang=selLang.value; localStorage.lang=lang; render(); };
-
-(async()=>{
-  home=await detect();
-  lang=localStorage.lang||langOf(home);
-  view=localStorage.view||(home?home:'ALL');
-  if(home&&!CCS.includes(home)) CCS.push(home);
-  render(); document.body.classList.remove('loading');
-})();
+renderStatic(); renderOffers();
 </script>
 </body>
 </html>
