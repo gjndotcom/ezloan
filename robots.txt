@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ezloan.online/sitemap.xml
+Sitemap: https://cotienngay30s.online/sitemap.xml

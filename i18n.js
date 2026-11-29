@@ -4,7 +4,7 @@
 window.I18N = {
 vi:{
  search:"Tìm ngân hàng, sản phẩm… (vd: VPBank, thẻ, 30 triệu)", noresult:"Không tìm thấy khoản vay nào khớp với",
- title:"EZLoan — Vay online & mở thẻ tín dụng tại Việt Nam",
+ title:"Có Tiền Ngay 30s — Vay online & mở thẻ tín dụng tại Việt Nam",
  nav:["Khoản vay","Cách đăng ký","Hỏi đáp"],
  badge:"Vay online · Thẻ tín dụng · Miễn phí so sánh",
  h1a:"Tìm khoản vay online", h1b:"phù hợp với bạn",
@@ -34,7 +34,7 @@ vi:{
 },
 en:{
  search:"Search lender name…", noresult:"No lenders match",
- title:"EZLoan — Compare & apply for online loans",
+ title:"Có Tiền Ngay 30s — Compare & apply for online loans",
  nav:["Loans","How to apply","FAQ"],
  badge:"Online loans · Free comparison",
  h1a:"Find the online loan", h1b:"that fits you",
@@ -64,7 +64,7 @@ en:{
 },
 es:{
  search:"Buscar prestamista…", noresult:"Ningún prestamista coincide con",
- title:"EZLoan — Compara y solicita préstamos online",
+ title:"Có Tiền Ngay 30s — Compara y solicita préstamos online",
  nav:["Préstamos","Cómo solicitar","Preguntas"],
  badge:"Préstamos online · Comparación gratuita",
  h1a:"Encuentra el préstamo online", h1b:"ideal para ti",
@@ -94,7 +94,7 @@ es:{
 },
 ru:{
  search:"Поиск по названию…", noresult:"Ничего не найдено по запросу",
- title:"EZLoan — Сравнение и оформление онлайн-займов",
+ title:"Có Tiền Ngay 30s — Сравнение и оформление онлайн-займов",
  nav:["Займы","Как оформить","Вопросы"],
  badge:"Онлайн-займы · Бесплатное сравнение",
  h1a:"Найдите онлайн-займ,", h1b:"который подходит вам",
@@ -124,7 +124,7 @@ ru:{
 },
 ro:{
  search:"Caută creditorul…", noresult:"Niciun creditor nu corespunde cu",
- title:"EZLoan — Compară și aplică pentru credite online",
+ title:"Có Tiền Ngay 30s — Compară și aplică pentru credite online",
  nav:["Credite","Cum aplici","Întrebări"],
  badge:"Credite online · Comparație gratuită",
  h1a:"Găsește creditul online", h1b:"potrivit pentru tine",
@@ -154,7 +154,7 @@ ro:{
 },
 de:{
  search:"Anbieter suchen…", noresult:"Keine Anbieter gefunden für",
- title:"EZLoan — Online-Kredite vergleichen & beantragen",
+ title:"Có Tiền Ngay 30s — Online-Kredite vergleichen & beantragen",
  nav:["Kredite","So beantragen","FAQ"],
  badge:"Online-Kredite · Kostenloser Vergleich",
  h1a:"Finden Sie den Online-Kredit,", h1b:"der zu Ihnen passt",
@@ -184,7 +184,7 @@ de:{
 },
 pl:{
  search:"Szukaj pożyczkodawcy…", noresult:"Brak wyników dla",
- title:"EZLoan — Porównaj i złóż wniosek o pożyczkę online",
+ title:"Có Tiền Ngay 30s — Porównaj i złóż wniosek o pożyczkę online",
  nav:["Pożyczki","Jak złożyć wniosek","FAQ"],
  badge:"Pożyczki online · Bezpłatne porównanie",
  h1a:"Znajdź pożyczkę online", h1b:"dopasowaną do Ciebie",
