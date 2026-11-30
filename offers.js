@@ -61,11 +61,29 @@ window.OFFERS = [
   {id:"moneyveo",name:"Money Veo (Top 3 dễ duyệt)",cc:"VN",from:"VN",pin:true,top:3,
    note:"Nên đăng ký đầu tiên, dễ duyệt nhất trong các app. Dạng web nên không bị cày danh bạ, cứ yên tâm thôiii. App đang đông người đăng ký nên OTP chậm, mọi người kiên nhẫn chờ, đừng thoát app kẻo tạch hồ sơ nha",
    logo:"moneyveo",epc:0,link:"https://go.goodaff.eu/moneyveo.vn/h9w9yb7tom",
-   tags:["Dạng web","Không cần cài app","Đăng ký online"],
+   tags:["Dạng web","500k – 30 triệu","Lãi 18,25%/năm","Tuổi 20 – 80"],
+   /* thông tin tóm tắt từ moneyveo.vn (11/2026) */
    guide:{
-    info:[["Hình thức","Đăng ký trên web, không cần cài app"],["Quyền riêng tư","Không truy cập danh bạ"]],
+    info:[["Hạn mức","500.000đ – 30.000.000đ"],["Kỳ hạn","62 – 180 ngày"],["Lãi suất","18,25%/năm (≈0,05%/ngày), áp dụng chung"],["Hình thức","Đăng ký trên web, không cần cài app"],["Xét duyệt","Tự động, hệ thống chạy 24/7"],["Hotline","1800 646 475 (8h – 20h, T2 – T7)"]],
+    req:["Quốc tịch Việt Nam","Tuổi từ 20 đến 80","CMND hoặc CCCD","Số điện thoại di động chính chủ","Tài khoản ngân hàng để nhận tiền"],
+    steps:[
+     ["Chọn số tiền và thời hạn","Bấm nút Đăng ký trên thẻ này. Kéo thanh chọn số tiền và số ngày vay, xem trước tổng tiền phải trả rồi bấm \"Đăng ký\"."],
+     ["Xác thực số điện thoại","Nhập số điện thoại và chờ mã OTP. <b>OTP có thể đến chậm</b>, cứ chờ, đừng thoát trang."],
+     ["Điền hồ sơ","Thông tin cá nhân, CCCD, công việc, tài khoản ngân hàng. Lần đầu mất khoảng 8 phút, các lần sau khoảng 2 phút."],
+     ["Chờ duyệt tự động","Hệ thống tự động xét hồ sơ, giữ điện thoại bên mình để nhận thông báo."],
+     ["Nhận tiền","Tiền chuyển vào tài khoản ngân hàng ngay sau khi được duyệt và hoàn tất thủ tục."]
+    ],
+    table:{title:"Ví dụ chi phí (theo trang Money Veo)",
+     head:["Số tiền vay","Kỳ hạn","Lãi suất","Tiền lãi","Tổng phải trả"],
+     rows:[["2.000.000đ","100 ngày","18,25%/năm","100.000đ","2.100.000đ"]],
+     note:"Lãi tính theo ngày (≈0,05%/ngày). Trả sớm thì tiền lãi ít hơn."},
     notesTitle:"Lưu ý",
-    notes:["<b>OTP có thể đến chậm</b> do đang đông người đăng ký. Hãy kiên nhẫn chờ, <b>không thoát trang</b> giữa chừng để tránh hỏng hồ sơ."]
+    notes:[
+     "<b>OTP có thể đến chậm</b> do đang đông người đăng ký. Hãy kiên nhẫn chờ, <b>không thoát trang</b> giữa chừng để tránh hỏng hồ sơ.",
+     "Money Veo là công ty cho vay trực tiếp (Công ty TNHH Moneyveo Vietnam, TP.HCM), không phải trang so sánh.",
+     "Có thể gia hạn khoản vay trên web nếu chưa kịp trả. Trả đúng hoặc trước hạn để được nâng hạn mức ở lần sau.",
+     "Trả nợ miễn phí qua internet banking hoặc tại quầy ngân hàng theo thông tin trong tài khoản Money Veo của bạn."
+    ]
    }},
   /* ---- Vay Xanh (Leadsmatcher) — vị trí 4; thông tin tóm tắt từ vayxanh.com (11/2026) ---- */
   {id:1178,name:"Vay Xanh – 0% lãi khoản đầu",cc:"VN",from:"VN",pin:true,
