@@ -294,6 +294,32 @@ window.OFFERS = [
      "Không chuyển bất kỳ khoản phí nào trước khi nhận tiền."
     ]
    }},
+  /* ---- Crezu VN (Leadsmatcher) — thông tin tóm tắt từ crezu-vn.com (11/2026) ---- */
+  {id:239,name:"Crezu – So sánh khoản vay 0%",cc:"VN",from:"VN",
+   note:"Chỉ cần số điện thoại, 2 phút điền đơn là có danh sách đề xuất từ nhiều bên. Vay 500k – 20tr, khách mới có thể được 0% khoản đầu",
+   logo:"crezu-vn",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=239",
+   tags:["500k – 20 triệu","0% khoản đầu*","Điền đơn 2 phút","Miễn phí, 24/7"],
+   guide:{
+    info:[["Số tiền","500.000đ – 20.000.000đ"],["Kỳ hạn","91 – 120 ngày (3 – 4 tháng)"],["Lãi suất","0% – 36%/năm, tùy đối tác"],["Thời gian","Điền đơn ~2 phút, duyệt từ khoảng 7 phút"],["Phí dịch vụ Crezu","Miễn phí, không phí ẩn"]],
+    req:["Trên 22 tuổi","Đang cư trú tại Việt Nam","Giấy tờ tùy thân hợp lệ (CCCD)","Tài khoản ngân hàng","Số điện thoại đang dùng"],
+    steps:[
+     ["Điền biểu mẫu","Bấm nút Đăng ký trên thẻ này. Chọn số tiền (500k – 20 triệu), nhập số điện thoại rồi bấm \"Yêu cầu khoản vay\". Mất khoảng 2 phút."],
+     ["Xem các đề xuất","Crezu hiện danh sách bên cho vay phù hợp. So sánh số tiền, kỳ hạn, lãi suất; ưu tiên bên có <b>0% cho khoản vay đầu</b>."],
+     ["Đăng ký tại bên cho vay","Bấm vào đề xuất, bạn được chuyển sang trang của bên cho vay để điền hồ sơ, xác minh CCCD."],
+     ["Ký hợp đồng và nhận tiền","Đọc kỹ điều kiện, ký hợp đồng online. Tiền chuyển về tài khoản ngân hàng sau khi được duyệt."]
+    ],
+    table:{title:"Ví dụ chi phí (theo trang Crezu)",
+     head:["Số tiền vay","Kỳ hạn","Lãi suất","Phí","Tổng phải trả"],
+     rows:[["2.000.000đ","4 tháng","3,65%/năm","24.333đ","2.024.333đ"]],
+     note:"*0% chỉ áp dụng cho khách mới ở một số bên cho vay. Chi phí thực tế tùy bên bạn chọn."},
+    notesTitle:"Mẹo và lưu ý",
+    notes:[
+     "Crezu là <b>trang so sánh</b> (thương hiệu của Fininity OÜ, cùng công ty với Cash Space), không trực tiếp cho vay.",
+     "<b>Mẹo:</b> nếu bị một bên từ chối, hãy thử bên tiếp theo trong danh sách. Mỗi bên có tiêu chí duyệt riêng.",
+     "Không cần nhập thông tin thẻ tín dụng. Bên nào đòi số thẻ hoặc thu phí trước khi giải ngân thì bỏ qua.",
+     "Chỉ nhận khoản vay bạn chắc chắn trả được đúng hạn."
+    ]
+   }},
   /* ---- Vay Mèo (Leadsmatcher) — thông tin tóm tắt từ vaymeo.vn (11/2026) ---- */
   {id:1011,name:"VayMeo (Nhận nợ xấu)",cc:"VN",from:"VN",note:"Con này siêu dễ vay nha anh em",
    logo:"vaymeo.svg",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1011",
