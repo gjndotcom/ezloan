@@ -338,6 +338,33 @@ window.OFFERS = [
      "Chỉ nhận khoản vay bạn chắc chắn trả được đúng hạn."
     ]
    }},
+  /* ---- Credy VN (GoodAff) — thông tin tóm tắt từ credy-vn.com (11/2026) ---- */
+  {id:"credy",name:"Credy – Khoản đầu miễn phí",cc:"VN",from:"VN",
+   note:"Khoản vay đầu tiên miễn phí, phản hồi sau vài giây. Vay đến 15tr, trả góp 3 – 24 tháng, Credy không tự kiểm tra lịch sử nợ",
+   logo:"credy.svg",epc:0,link:"https://go.goodaff.eu/credy.vn/h9w9yb7tom",
+   tags:["Đến 15 triệu","Trả 3 – 24 tháng","Khoản đầu miễn phí*","Phản hồi vài giây"],
+   guide:{
+    info:[["Số tiền","Đến 15.000.000đ"],["Kỳ hạn","3 – 24 tháng"],["Lãi suất (APR)","0% – 47%/năm, tùy bên cho vay"],["Phản hồi","Vài giây sau khi gửi đơn"],["Giải ngân","Duyệt trước 15h có thể nhận tiền trong ngày"]],
+    req:["Đủ tuổi theo yêu cầu của bên cho vay","CCCD và thông tin cá nhân thật","Tài khoản ngân hàng chính chủ","Có thu nhập ổn định","Số điện thoại đang dùng"],
+    steps:[
+     ["Chọn số tiền","Bấm nút Đăng ký trên thẻ này. Chọn số tiền cần vay rồi bấm \"Nhận tiền\"."],
+     ["Điền đơn","Nhập thông tin cá nhân, CCCD, thu nhập và số tài khoản ngân hàng. Bạn thấy ngay tổng chi phí của khoản vay."],
+     ["Chọn bên cho vay","Credy gợi ý các bên phù hợp với hồ sơ. Bấm vào bên bạn chọn để hoàn tất hồ sơ trên trang của họ."],
+     ["Nhận tiền","Khi được duyệt, bên cho vay chuyển tiền thẳng vào tài khoản ngân hàng của bạn."]
+    ],
+    table:{title:"Ví dụ chi phí (theo trang Credy)",
+     head:["Số tiền vay","Kỳ hạn","APR","Chi phí thêm","Tổng phải trả"],
+     rows:[["2.000.000đ","3 tháng","5%","24.931đ","2.024.931đ"],["15.000.000đ","24 tháng","5%","199.448đ","15.199.448đ"]],
+     note:"*Khoản đầu miễn phí chỉ áp dụng ở một số bên cho vay. Chi phí thực tế tùy bên bạn chọn."},
+    hours:["Thời gian giải ngân",["Duyệt trước 15h","Có thể nhận tiền ngay trong ngày"],["Gửi chiều thứ Bảy","Thường nhận vào sáng thứ Hai"],["Ngày lễ","Có thể chậm hơn"]],
+    notesTitle:"Mẹo và lưu ý",
+    notes:[
+     "Credy là <b>trang trung gian</b> (thương hiệu của Traffic Control OÜ, Estonia), không trực tiếp cho vay. Cách trả nợ do bên cho vay hướng dẫn.",
+     "Credy không tự kiểm tra lịch sử nợ, nhưng từng bên cho vay có thể kiểm tra. Có nợ xấu vẫn thử được, không đảm bảo duyệt.",
+     "<b>Mẹo:</b> gửi đơn trước 15h ngày thường để nhận tiền nhanh nhất.",
+     "Trả đúng hạn để được vay thêm ở lần sau. Không chuyển phí nào trước khi nhận tiền."
+    ]
+   }},
   /* ---- Vay Mèo (Leadsmatcher) — thông tin tóm tắt từ vaymeo.vn (11/2026) ---- */
   {id:1011,name:"VayMeo (Nhận nợ xấu)",cc:"VN",from:"VN",note:"Con này siêu dễ vay nha anh em",
    logo:"vaymeo.svg",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1011",
