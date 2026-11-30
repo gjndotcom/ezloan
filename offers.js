@@ -267,6 +267,33 @@ window.OFFERS = [
   {id:1173,name:"Jabulani Money",cc:"ZA",from:"ZA",logo:"jabulani",epc:0.118,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1173"},
   {id:1227,name:"Cashgist",cc:"ZA",from:"ZA",logo:"cashgist",epc:0.117,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1227"},
   {id:487,name:"Doctor Peso",cc:"CO",from:"CO",logo:"doctorpeso",epc:0.1008,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=487"},
+  /* ---- Cash Space VN (Leadsmatcher) — thông tin tóm tắt từ cashspace.vn (11/2026) ---- */
+  {id:412,name:"Cash Space – 0% khoản đầu",cc:"VN",from:"VN",
+   note:"Điền 1 form nhận nhiều đề xuất cùng lúc, nhiều đối tác 0% lãi cho khách mới. Vay 500k – 20tr, có đối tác không xét lịch sử tín dụng",
+   logo:"cashspace-vn",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=412",
+   tags:["500k – 20 triệu","0% lãi khách mới*","So sánh nhiều đối tác","Miễn phí"],
+   guide:{
+    info:[["Số tiền","500.000đ – 20.000.000đ"],["Kỳ hạn","91 – 120 ngày"],["Lãi suất","0% – 36%/năm, tùy đối tác"],["Duyệt trung bình","Khoảng 15 phút"],["Phí dịch vụ Cash Space","Miễn phí"]],
+    req:["Công dân Việt Nam, đủ tuổi theo yêu cầu của đối tác","CCCD còn hiệu lực","Số điện thoại chính chủ đang dùng","Tài khoản ngân hàng chính chủ để nhận tiền","Có nguồn thu nhập"],
+    steps:[
+     ["Chọn số tiền","Bấm nút Đăng ký trên thẻ này. Kéo thanh chọn số tiền (500k – 20 triệu) rồi bấm \"Nhận\"."],
+     ["Điền đơn","Trả lời vài câu hỏi: họ tên, số điện thoại, CCCD, công việc, thu nhập. Điền đúng sự thật."],
+     ["Chọn ưu đãi","Cash Space hiện danh sách đề xuất từ các đối tác. Ưu tiên các bên có <b>0% lãi cho khoản vay đầu</b>."],
+     ["Hoàn tất tại đối tác","Bấm vào đề xuất, bạn được chuyển sang trang đối tác để nộp hồ sơ, xác minh CCCD và ký hợp đồng."],
+     ["Nhận tiền","Tiền chuyển về tài khoản ngân hàng ngay sau khi đối tác phê duyệt."]
+    ],
+    table:{title:"Ví dụ chi phí (theo trang Cash Space)",
+     head:["Số tiền vay","Kỳ hạn","Lãi suất","Phí","Tổng phải trả"],
+     rows:[["2.000.000đ","4 tháng","3,65%/năm","24.333đ","2.024.333đ"]],
+     note:"*0% lãi chỉ áp dụng ở một số đối tác, cho khách hàng mới. Chi phí thực tế tùy đối tác bạn chọn, hãy xem tổng số tiền phải trả trước khi ký."},
+    notesTitle:"Mẹo và lưu ý",
+    notes:[
+     "Cash Space là <b>trang so sánh</b> (thương hiệu của Fininity OÜ), không trực tiếp cho vay. Hồ sơ và hợp đồng làm trên trang của đối tác.",
+     "<b>Mẹo:</b> đăng ký 2–3 đối tác trong danh sách để tăng cơ hội được duyệt, nhưng chỉ nhận khoản bạn trả được.",
+     "Một số đối tác không xét lịch sử tín dụng, nên người có nợ xấu vẫn có thể thử. Không đảm bảo được duyệt.",
+     "Không chuyển bất kỳ khoản phí nào trước khi nhận tiền."
+    ]
+   }},
   /* ---- Vay Mèo (Leadsmatcher) — thông tin tóm tắt từ vaymeo.vn (11/2026) ---- */
   {id:1011,name:"VayMeo (Nhận nợ xấu)",cc:"VN",from:"VN",note:"Con này siêu dễ vay nha anh em",
    logo:"vaymeo.svg",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1011",
