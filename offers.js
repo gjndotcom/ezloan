@@ -267,7 +267,28 @@ window.OFFERS = [
   {id:1173,name:"Jabulani Money",cc:"ZA",from:"ZA",logo:"jabulani",epc:0.118,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1173"},
   {id:1227,name:"Cashgist",cc:"ZA",from:"ZA",logo:"cashgist",epc:0.117,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1227"},
   {id:487,name:"Doctor Peso",cc:"CO",from:"CO",logo:"doctorpeso",epc:0.1008,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=487"},
-  {id:1011,name:"VayMeo (Nhận nợ xấu)",cc:"VN",from:"VN",note:"Con này siêu dễ vay nha anh em",logo:"vaymeo",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1011"}
+  /* ---- Vay Mèo (Leadsmatcher) — thông tin tóm tắt từ vaymeo.vn (11/2026) ---- */
+  {id:1011,name:"VayMeo (Nhận nợ xấu)",cc:"VN",from:"VN",note:"Con này siêu dễ vay nha anh em",
+   logo:"vaymeo.svg",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1011",
+   tags:["500k – 30 triệu","So sánh nhiều đối tác","Miễn phí","Nợ xấu vẫn nộp hồ sơ"],
+   guide:{
+    info:[["Số tiền đề xuất","500.000đ – 30.000.000đ"],["Kỳ hạn","91 – 120 ngày"],["Lãi suất (APR)","0% – 36%/năm, tùy đối tác"],["Phí dịch vụ Vay Mèo","Miễn phí"],["Hình thức","Điền 1 form, nhận nhiều đề xuất"]],
+    req:["Công dân Việt Nam từ 22 tuổi trở lên","Đang sinh sống tại Việt Nam","CMND hoặc CCCD còn hiệu lực","Tài khoản ngân hàng chính chủ tại Việt Nam","Có nguồn thu nhập (tùy đối tác)","Số điện thoại và email đang dùng"],
+    steps:[
+     ["Chọn số tiền","Bấm nút Đăng ký trên thẻ này. Kéo thanh chọn số tiền cần vay (500k – 30 triệu) rồi bấm \"Nhận đề xuất\"."],
+     ["Điền thông tin cơ bản","Họ tên, số điện thoại, email, CCCD, thu nhập. Điền đúng sự thật để nhận đề xuất sát với hồ sơ."],
+     ["So sánh các đề xuất","Vay Mèo hiện danh sách khoản vay từ các đối tác phù hợp. Xem kỹ số tiền, kỳ hạn, lãi suất của từng bên."],
+     ["Đăng ký tại đối tác","Bấm vào đề xuất bạn chọn, bạn được chuyển sang trang của đối tác. Hoàn tất hồ sơ và ký hợp đồng theo hướng dẫn của họ."],
+     ["Nhận kết quả","Đối tác duyệt và giải ngân về tài khoản chính chủ. Thời gian xử lý tùy từng đối tác."]
+    ],
+    notesTitle:"Mẹo và lưu ý",
+    notes:[
+     "Vay Mèo là <b>trang so sánh</b>, không trực tiếp cho vay. Lãi suất, kỳ hạn và quyết định duyệt do từng đối tác đưa ra.",
+     "<b>Mẹo:</b> có thể đăng ký 2–3 đề xuất để tăng cơ hội được duyệt, nhưng chỉ nhận khoản nào bạn chắc chắn trả được.",
+     "Có nợ xấu (CIC) vẫn nộp hồ sơ được, Vay Mèo sẽ giới thiệu đối tác có tiêu chí phù hợp. Không đảm bảo được duyệt.",
+     "Đọc kỹ tổng số tiền phải trả trước khi ký. Không chuyển bất kỳ khoản phí nào trước khi nhận tiền."
+    ]
+   }}
 ];
 
 /* Thông tin theo quốc gia: ngôn ngữ hiển thị, giấy tờ tùy thân, tiền tệ */
