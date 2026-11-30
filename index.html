@@ -249,7 +249,7 @@ footer{border-top:1px solid rgba(212,175,55,.15);padding:50px 0 30px;background:
 
 <div class="modal" id="modal"><div class="modal-box" id="mbox"></div></div>
 
-<script src="offers.js?v=13"></script>
+<script src="offers.js?v=14"></script>
 <script src="i18n.js?v=3"></script>
 <script>
 /* ====== TRANG CHỈ DÀNH CHO VIỆT NAM ======
@@ -264,7 +264,8 @@ const fmt=(s,o)=>s.replace('{n}',o.name).replace('{id}',idName);
 const logoHTML=o=>o.logo?`<div class="lg"><img src="${/^https?:/.test(o.logo)?o.logo:'logos/'+o.logo+(/\.\w+$/.test(o.logo)?'':'.png')}" alt="${o.name}"></div>`:`<div class="lg mono">${o.name.slice(0,2).toUpperCase()}</div>`;
 const applyBtn=(o,cls='')=>`<a class="btn btn-gold ${cls}" href="${o.link}" target="_blank" rel="nofollow sponsored noopener">${t('apply')} ↗</a>`;
 /* thứ tự: offer ghim (pin) theo thứ tự trong offers.js, sau đó theo EPC */
-const LIST=[...O].sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||(a.pin&&b.pin?0:(b.epc||0)-(a.epc||0)));
+/* thứ tự: top 1,2,3… trước; rồi các offer ghim theo thứ tự trong file; rồi theo EPC */
+const LIST=[...O].sort((a,b)=>(a.top||99)-(b.top||99)||(b.pin?1:0)-(a.pin?1:0)||(a.pin&&b.pin?0:(b.epc||0)-(a.epc||0)));
 
 function renderStatic(){
   document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t(el.dataset.t));

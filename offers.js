@@ -40,8 +40,8 @@ window.OFFERS = [
      "<b>Phí tất toán trước hạn</b> (trả trước tối thiểu 2 triệu đồng): 5% số tiền trả trước nếu tất toán trong 12 tháng đầu, 3% từ tháng 13 đến 24, 1% sau 24 tháng.",
      "<b>Tất toán trên app VPBank NEO:</b> Khoản vay → chọn khoản vay → Quản lý → Tất toán → nhập thông tin theo yêu cầu."]
    }},
-  /* ---- MoneyCat: vay nhỏ online (Leadsmatcher/Crezu) — để ở vị trí thứ 2 ---- */
-  {id:178,name:"MoneyCat (Top 1 dễ duyệt)",cc:"VN",from:"VN",pin:true,
+  /* ---- MoneyCat: vay nhỏ online (Leadsmatcher/Crezu) — vị trí 1 ---- */
+  {id:178,name:"MoneyCat (Top 1 dễ duyệt)",cc:"VN",from:"VN",pin:true,top:1,
    note:"Con này nhận nợ xấu, vay được từ 500k - 5tr, duyệt lẹ lắm",
    logo:"moneycat",
    epc:0,link:"https://track.crezu.net/click?pid=8527&offer_id=178",
@@ -49,13 +49,23 @@ window.OFFERS = [
    guide:{
     info:[["Hạn mức vay","500.000đ – 5 triệu"],["Hồ sơ","Nhận cả khách hàng nợ xấu"],["Hình thức","Đăng ký 100% online"]]
    }},
-  /* ---- VayVnd: để ở vị trí thứ 3 ---- */
-  {id:187,name:"VayVnd (Top 3 dễ duyệt)",cc:"VN",from:"VN",pin:true,
+  /* ---- VayVnd — vị trí 2 ---- */
+  {id:187,name:"VayVnd (Top 2 dễ duyệt)",cc:"VN",from:"VN",pin:true,top:2,
    note:"Con này siêu dễ, duyệt lần đầu có thể được 5 - 15tr",
    logo:"vayvnd",epc:0.1297,link:"https://track.crezu.net/click?pid=8527&offer_id=187",
    tags:["Lần đầu 5 – 15 triệu","Dễ duyệt","Đăng ký online"],
    guide:{
     info:[["Khoản vay lần đầu","Có thể được 5 – 15 triệu"],["Hình thức","Đăng ký 100% online"]]
+   }},
+  /* ---- MoneyVeo (GoodAff) — vị trí 3 ---- */
+  {id:"moneyveo",name:"Money Veo (Top 3 dễ duyệt)",cc:"VN",from:"VN",pin:true,top:3,
+   note:"Nên đăng ký đầu tiên, dễ duyệt nhất trong các app. Dạng web nên không bị cày danh bạ, cứ yên tâm thôiii. App đang đông người đăng ký nên OTP chậm, mọi người kiên nhẫn chờ, đừng thoát app kẻo tạch hồ sơ nha",
+   logo:"moneyveo",epc:0,link:"https://go.goodaff.eu/moneyveo.vn/h9w9yb7tom",
+   tags:["Dạng web","Không cần cài app","Đăng ký online"],
+   guide:{
+    info:[["Hình thức","Đăng ký trên web, không cần cài app"],["Quyền riêng tư","Không truy cập danh bạ"]],
+    notesTitle:"Lưu ý",
+    notes:["<b>OTP có thể đến chậm</b> do đang đông người đăng ký. Hãy kiên nhẫn chờ, <b>không thoát trang</b> giữa chừng để tránh hỏng hồ sơ."]
    }},
   /* ---- VPBank: mở thẻ tín dụng online (AccessTrade) — theo "Tài liệu HD mở thẻ VPBank" ---- */
   {id:"vpbankcard",name:"VPBank – Mở thẻ tín dụng online",cc:"VN",from:"VN",pin:true,
