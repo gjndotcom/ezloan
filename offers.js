@@ -40,6 +40,15 @@ window.OFFERS = [
      "<b>Phí tất toán trước hạn</b> (trả trước tối thiểu 2 triệu đồng): 5% số tiền trả trước nếu tất toán trong 12 tháng đầu, 3% từ tháng 13 đến 24, 1% sau 24 tháng.",
      "<b>Tất toán trên app VPBank NEO:</b> Khoản vay → chọn khoản vay → Quản lý → Tất toán → nhập thông tin theo yêu cầu."]
    }},
+  /* ---- MoneyCat: vay nhỏ online (Leadsmatcher/Crezu) — để ở vị trí thứ 2 ---- */
+  {id:178,name:"MoneyCat (Top 1 dễ duyệt)",cc:"VN",from:"VN",pin:true,
+   note:"Con này nhận nợ xấu, vay được từ 500k - 5tr, duyệt lẹ lắm",
+   logo:"moneycat",
+   epc:0,link:"https://track.crezu.net/click?pid=8527&offer_id=178",
+   tags:["Vay 500k – 5 triệu","Nhận nợ xấu","Đăng ký online"],
+   guide:{
+    info:[["Hạn mức vay","500.000đ – 5 triệu"],["Hồ sơ","Nhận cả khách hàng nợ xấu"],["Hình thức","Đăng ký 100% online"]]
+   }},
   /* ---- VPBank: mở thẻ tín dụng online (AccessTrade) — theo "Tài liệu HD mở thẻ VPBank" ---- */
   {id:"vpbankcard",name:"VPBank – Mở thẻ tín dụng online",cc:"VN",from:"VN",pin:true,
    logo:"vpbank.svg",
@@ -206,7 +215,7 @@ window.OFFERS = [
   {id:1173,name:"Jabulani Money",cc:"ZA",from:"ZA",logo:"jabulani",epc:0.118,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1173"},
   {id:1227,name:"Cashgist",cc:"ZA",from:"ZA",logo:"cashgist",epc:0.117,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1227"},
   {id:487,name:"Doctor Peso",cc:"CO",from:"CO",logo:"doctorpeso",epc:0.1008,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=487"},
-  {id:1011,name:"VayMeo",cc:"VN",from:"VN",logo:"vaymeo",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1011"}
+  {id:1011,name:"VayMeo (Nhận nợ xấu)",cc:"VN",from:"VN",note:"Con này siêu dễ vay nha anh em",logo:"vaymeo",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1011"}
 ];
 
 /* Thông tin theo quốc gia: ngôn ngữ hiển thị, giấy tờ tùy thân, tiền tệ */
