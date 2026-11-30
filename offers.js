@@ -49,6 +49,14 @@ window.OFFERS = [
    guide:{
     info:[["Hạn mức vay","500.000đ – 5 triệu"],["Hồ sơ","Nhận cả khách hàng nợ xấu"],["Hình thức","Đăng ký 100% online"]]
    }},
+  /* ---- VayVnd: để ở vị trí thứ 3 ---- */
+  {id:187,name:"VayVnd (Top 3 dễ duyệt)",cc:"VN",from:"VN",pin:true,
+   note:"Con này siêu dễ, duyệt lần đầu có thể được 5 - 15tr",
+   logo:"vayvnd",epc:0.1297,link:"https://track.crezu.net/click?pid=8527&offer_id=187",
+   tags:["Lần đầu 5 – 15 triệu","Dễ duyệt","Đăng ký online"],
+   guide:{
+    info:[["Khoản vay lần đầu","Có thể được 5 – 15 triệu"],["Hình thức","Đăng ký 100% online"]]
+   }},
   /* ---- VPBank: mở thẻ tín dụng online (AccessTrade) — theo "Tài liệu HD mở thẻ VPBank" ---- */
   {id:"vpbankcard",name:"VPBank – Mở thẻ tín dụng online",cc:"VN",from:"VN",pin:true,
    logo:"vpbank.svg",
@@ -207,7 +215,6 @@ window.OFFERS = [
   {id:194,name:"Pezetita",cc:"ES",from:"ES",logo:"pezetita",epc:0.1338,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=194"},
   {id:576,name:"Crezu",cc:"RO",from:"RO",logo:"crezu-ro",epc:0.1308,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=576"},
   {id:353,name:"Finteres",cc:"MX",from:"MX",logo:"finteres-mx",epc:0.1303,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=353"},
-  {id:187,name:"VayVnd",cc:"VN",from:"VN",logo:"vayvnd",epc:0.1297,link:"https://track.crezu.net/click?pid=8527&offer_id=187"},
   {id:1200,name:"Plamigo",cc:"MX",from:"MX",logo:"plamigo",epc:0.1263,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1200"},
   {id:84,name:"Crezu",cc:"CO",from:"CO",logo:"crezu-co",epc:0.1259,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=84"},
   {id:1177,name:"Crezu",cc:"MY",from:"MY",logo:"crezu-my",epc:0.1216,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1177"},
