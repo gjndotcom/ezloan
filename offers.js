@@ -67,6 +67,41 @@ window.OFFERS = [
     notesTitle:"Lưu ý",
     notes:["<b>OTP có thể đến chậm</b> do đang đông người đăng ký. Hãy kiên nhẫn chờ, <b>không thoát trang</b> giữa chừng để tránh hỏng hồ sơ."]
    }},
+  /* ---- Vay Xanh (Leadsmatcher) — vị trí 4; thông tin tóm tắt từ vayxanh.com (11/2026) ---- */
+  {id:1178,name:"Vay Xanh – 0% lãi khoản đầu",cc:"VN",from:"VN",pin:true,
+   note:"Khoản vay đầu tiên 0% lãi và phí nếu trả đủ trong 7 ngày. Vay 500k – 15tr, chỉ cần CCCD, giải ngân về ATM hoặc MoMo",
+   logo:"vayxanh",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1178",
+   tags:["0% lãi khoản đầu","500k – 15 triệu","Nợ xấu vẫn nộp hồ sơ","Giải ngân ATM/MoMo"],
+   guide:{
+    info:[["Hạn mức","500.000đ – 15.000.000đ"],["Kỳ hạn","91 – 120 ngày"],["Lãi suất","12% – 18,25%/năm"],["Xét duyệt","Khoảng 15 phút, cả cuối tuần"],["Khoản vay đầu","0% lãi và phí nếu tất toán trong 7 ngày"],["Giải ngân","15 phút – 24 giờ, về thẻ ATM hoặc ví MoMo"]],
+    req:["Công dân Việt Nam, đang sống và làm việc tại Việt Nam","Tuổi từ 22 đến 65","CCCD chính chủ còn hiệu lực","Thu nhập từ 4 triệu đồng/tháng","SIM điện thoại và tài khoản ngân hàng chính chủ"],
+    steps:[
+     ["Mở trang đăng ký","Bấm nút Đăng ký trên thẻ này. Chọn số tiền muốn vay, nhập số điện thoại rồi bấm Đăng ký."],
+     ["Xác thực số điện thoại","Bấm \"Nhận cuộc gọi\". Hệ thống gọi đến máy bạn, mã xác nhận là <b>6 số cuối của số gọi đến</b>."],
+     ["Chọn khoản vay","Chọn số tiền và kỳ hạn phù hợp với khả năng trả của bạn."],
+     ["Điền thông tin cá nhân","Họ tên, số CCCD, ngày sinh, địa chỉ cư trú, đúng như trên giấy tờ."],
+     ["Điền thông tin công việc","Nghề nghiệp, nơi làm việc và thu nhập thực tế."],
+     ["Thêm người tham chiếu","Số điện thoại của 1 người thân và 1 đồng nghiệp. Hãy báo trước và được họ đồng ý."],
+     ["Chọn nơi nhận tiền","Thẻ ATM (tài khoản ngân hàng chính chủ) hoặc ví MoMo."],
+     ["Chụp ảnh xác minh","Ảnh 2 mặt CCCD và ảnh chân dung cầm CCCD. Chụp rõ nét, đủ sáng, không lóa."],
+     ["Chờ kết quả","Hồ sơ được chuyển đến đơn vị cho vay để duyệt. Nếu được duyệt, tiền về trong 15 phút đến 24 giờ. Nếu bị từ chối, bạn được báo qua điện thoại hoặc email."]
+    ],
+    table:{title:"Ví dụ chi phí (theo trang Vay Xanh)",
+     head:["Trường hợp","Số tiền vay","Kỳ hạn","Tổng phải trả"],
+     rows:[
+      ["Khoản vay đầu, trả đủ trong 7 ngày","500.000đ","91 ngày","500.000đ (0đ lãi và phí)"],
+      ["Khoản vay lại","2.000.000đ","91 ngày","2.365.000đ"]
+     ],
+     note:"Khoản vay lại: tất toán đủ trong 2 ngày đầu sau giải ngân thì không mất phí dịch vụ. Luôn xem lại tổng số tiền phải trả trước khi xác nhận."},
+    notesTitle:"Lưu ý quan trọng",
+    notes:[
+     "Vay Xanh là <b>đơn vị kết nối</b>, không trực tiếp cho vay. Khoản vay do công ty tài chính hoặc tổ chức được phép cho vay duyệt và giải ngân.",
+     "Khai thông tin <b>đúng sự thật</b>. Thông tin sai là lý do bị từ chối hay gặp nhất.",
+     "Có nợ xấu vẫn gửi hồ sơ được, nhưng thời gian duyệt có thể lâu hơn và hạn mức thấp hơn.",
+     "Chỉ trả nợ qua kênh chính thức ghi trên vayxanh.com. <b>Không chuyển tiền vào tài khoản cá nhân</b> nào tự xưng là nhân viên.",
+     "Ứng dụng Vay Xanh chưa ra mắt. Hiện tại đăng ký trên web."
+    ]
+   }},
   /* ---- VPBank: mở thẻ tín dụng online (AccessTrade) — theo "Tài liệu HD mở thẻ VPBank" ---- */
   {id:"vpbankcard",name:"VPBank – Mở thẻ tín dụng online",cc:"VN",from:"VN",pin:true,
    logo:"vpbank.svg",
