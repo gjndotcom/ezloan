@@ -365,6 +365,32 @@ window.OFFERS = [
      "Trả đúng hạn để được vay thêm ở lần sau. Không chuyển phí nào trước khi nhận tiền."
     ]
    }},
+  /* ---- Dong247 (Dinos) — thông tin tóm tắt từ dong247.com (11/2026) ---- */
+  {id:"dong247",name:"Dong247 – So sánh 25+ đối tác",cc:"VN",from:"VN",
+   note:"1 lần đăng ký so sánh hơn 25 công ty tài chính, chọn được nhiều khoản vay cùng lúc. Vay 500k – 30tr, lãi tối đa 20%/năm",
+   logo:"dong247",epc:0,link:"https://go.dinos.click/click?a=82662&o=302",
+   tags:["500k – 30 triệu","Hơn 25 đối tác","Lãi tối đa 20%/năm","Miễn phí, 24/7"],
+   guide:{
+    info:[["Số tiền","500.000đ – 30.000.000đ"],["Kỳ hạn","91 – 180 ngày"],["Lãi suất (APR)","0% – 20%/năm, tùy đối tác"],["Đối tác","Hơn 25 công ty tài chính"],["Thời gian so sánh","Khoảng 2 phút"],["Phí dịch vụ Dong247","Miễn phí"]],
+    req:["Công dân Việt Nam, đủ tuổi theo yêu cầu của đối tác","CCCD còn hiệu lực","Số điện thoại chính chủ","Tài khoản ngân hàng chính chủ để nhận tiền","Điện thoại hoặc máy tính có Internet"],
+    steps:[
+     ["Chia sẻ nhu cầu vay","Bấm nút Đăng ký trên thẻ này. Kéo chọn số tiền (500k – 30 triệu) rồi bấm \"Nhận đề xuất vay\". Điền vài thông tin cơ bản."],
+     ["So sánh đề xuất","Dong247 hiện bảng đề nghị vay từ các công ty tài chính phù hợp với bạn. So sánh số tiền, kỳ hạn, lãi suất."],
+     ["Chọn một hoặc nhiều khoản","Có thể chọn nhiều đề nghị cùng lúc chỉ với 1 lần đăng ký. Mỗi đề nghị dẫn bạn sang trang đối tác để hoàn tất hồ sơ."],
+     ["Nhận tiền","Đối tác duyệt và giải ngân vào tài khoản ngân hàng của bạn. Trước khi ký, bạn được xem đầy đủ lãi suất và các khoản phí."]
+    ],
+    table:{title:"Ví dụ chi phí (theo trang Dong247)",
+     head:["Số tiền vay","Kỳ hạn","APR","Trả mỗi tháng","Tổng phải trả"],
+     rows:[["10.000.000đ","6 tháng (180 ngày)","20%","≈1.833.333đ","11.000.000đ"]],
+     note:"Đây là ví dụ ở mức lãi cao nhất (20%/năm). Chi phí thực tế tùy đối tác bạn chọn."},
+    notesTitle:"Mẹo và lưu ý",
+    notes:[
+     "Dong247 là <b>trang so sánh</b> (chủ sở hữu SIA JEFF, Latvia), không trực tiếp cho vay.",
+     "<b>Mẹo:</b> chọn 2–3 đề nghị cùng lúc để tăng cơ hội được duyệt, nhưng chỉ ký khoản bạn trả được.",
+     "Xem trạng thái đơn, ngừng nhận tin nhắn hoặc xóa dữ liệu tại mục Hỗ trợ trên dong247.com.",
+     "Không chuyển bất kỳ khoản phí nào trước khi nhận tiền. Gặp tin nhắn đáng ngờ thì báo cho Dong247."
+    ]
+   }},
   /* ---- Vay Mèo (Leadsmatcher) — thông tin tóm tắt từ vaymeo.vn (11/2026) ---- */
   {id:1011,name:"VayMeo (Nhận nợ xấu)",cc:"VN",from:"VN",note:"Con này siêu dễ vay nha anh em",
    logo:"vaymeo.svg",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1011",
