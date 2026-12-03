@@ -48,6 +48,10 @@ const faqHTML = f => f.map(([q, a]) => `<details><summary>${q}</summary><p>${a}<
 const faqLD = f => ({ '@type': 'FAQPage', mainEntity: f.map(([q, a]) => ({ '@type': 'Question', name: strip(q), acceptedAnswer: { '@type': 'Answer', text: strip(a) } })) });
 const crumbLD = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: SITE + u })) });
 const crumbHTML = items => `<nav class="crumb" aria-label="Breadcrumb">${items.map(([n, u], i) => i < items.length - 1 ? `<a href="${u}">${esc(n)}</a><span>›</span>` : `<b>${esc(n)}</b>`).join('')}</nav>`;
+/* trang vay theo số tiền; 5 triệu dùng bài blog sẵn có */
+const AMOUNTS = [1, 2, 3, 5, 10, 15, 20, 30];
+const amtUrl = m => m === 5 ? '/tai-chinh-ca-nhan/vay-5-trieu-online/' : `/vay-${m}-trieu/`;
+const vnd = v => Math.round(v).toLocaleString('vi-VN') + 'đ';
 const TOPIC = Object.fromEntries(P.filter(p => p.topic).map(p => [p.topic, p]));
 
 /* ---- phần dùng chung lấy từ index.html (CSS, GA, favicon, font) ---- */
@@ -64,10 +68,11 @@ const flinks = () => {
   return `<div><b>Chủ đề</b><a href="/">Vay app online</a>${P.map(p => `<a href="/${p.slug}/">${esc(p.nav)}</a>`).join('')}</div>
   <div><b>App vay tiền</b>${apps.map(o => `<a href="${url(o)}">${esc(brand(o))}</a>`).join('')}</div>
   <div><b>Ngân hàng & tài chính</b>${banks.map(o => `<a href="${url(o)}">${esc(brand(o))}</a>`).join('')}</div>
+  <div><b>Vay theo số tiền</b>${AMOUNTS.map(m => `<a href="${amtUrl(m)}">Vay ${m} triệu</a>`).join('')}</div>
   <div><b>Về website</b>${INFO.map(p => `<a href="/${p.slug}/">${esc(p.nav)}</a>`).join('')}</div>`;
 };
 
-function layout({ title, desc, canon, body, lds, ogType = 'article' }) {
+function layout({ title, desc, canon, body, lds, ogType = 'article', og = 'home' }) {
   return `<!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -82,6 +87,10 @@ function layout({ title, desc, canon, body, lds, ogType = 'article' }) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:locale" content="vi_VN">
+<meta property="og:image" content="${SITE}/og/${og}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07070a">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 ${ICON}
@@ -192,7 +201,7 @@ ${rel.length ? `<h2>Có thể bạn quan tâm</h2><div class="grid">${rel.map(x 
   const ab = strip(s.about), desc = ab.length <= 158 ? ab : ab.slice(0, 155).replace(/[\s,;:–-]+\S*$/, '') + '…';
   write(s.slug, layout({
     title: `${b}: Điều Kiện, Lãi Suất & Cách Đăng Ký ${v === 'vay' ? 'Vay' : 'Mở Thẻ'} (${MY})`, desc, canon: url(o), body,
-    lds: [crumbLD(crumbs), faqLD(faq)]
+    lds: [crumbLD(crumbs), faqLD(faq)], og: fs.existsSync(path.join(ROOT, 'og', s.slug + '.png')) ? s.slug : 'home'
   }));
 }
 
@@ -237,6 +246,46 @@ for (const p of INFO) {
   write(p.slug, layout({ title: `${p.h1} | ${NAME}`, desc: p.desc, canon: `/${p.slug}/`, body, lds: [crumbLD(crumbs)], ogType: 'website' }));
 }
 
+/* ---- trang vay theo số tiền ---- */
+for (const m of AMOUNTS.filter(m => m !== 5)) {
+  const X = m * 1e6, u = amtUrl(m);
+  const items = LIST.filter(o => { const a = S[o.id].amt; return a && a[0] <= X && X <= a[1] && !/thẻ/i.test(brand(o)); });
+  const tier = m <= 3 ? 's' : m <= 15 ? 'm' : 'l';
+  const terms = tier === 's' ? [30, 91] : tier === 'm' ? [91, 180] : [180, 365];
+  const tl = d => d === 365 ? '12 tháng' : d === 180 ? '6 tháng' : d + ' ngày';
+  const aprs = tier === 'l' ? [12, 20, 32.5] : [18.25, 20, 36];
+  const rows = aprs.flatMap(r => terms.map(d => [`${String(r).replace('.', ',')}%/năm`, tl(d), vnd(X * r / 100 * d / 365), vnd(X + X * r / 100 * d / 365)]));
+  const lead = {
+    s: `${m} triệu là khoản vay nhỏ, phù hợp chi tiêu gấp cuối tháng, đóng tiền điện nước, sửa xe. Ở mức này <b>các app vay online duyệt nhanh nhất</b>, nhiều nơi có ưu đãi 0% cho khoản vay đầu.`,
+    m: `${m} triệu là mức vay trung bình. Bạn có thể chọn <b>app vay hạn mức cao</b> (thường trả trong 3 – 6 tháng) hoặc <b>vay tín chấp ngân hàng, công ty tài chính</b> nếu muốn trả góp lâu hơn với lãi thấp hơn.`,
+    l: `${m} triệu là khoản vay khá lớn. Ở mức này, <b>ngân hàng và công ty tài chính</b> thường là lựa chọn tốt hơn: kỳ hạn dài, trả góp hằng tháng nhẹ hơn. Một số trang so sánh cũng có đối tác cho vay đến mức này.`
+  }[tier];
+  const advice = {
+    s: ['Ưu tiên nơi có <b>0% khoản đầu</b> và trả trong thời gian được miễn lãi.', 'Xem kỹ <b>phí tư vấn, phí dịch vụ</b>: với khoản nhỏ, phí cố định có thể lớn hơn tiền lãi nhiều lần.', 'Có thể đăng ký 2 – 3 nơi để tăng cơ hội duyệt, nhưng chỉ nhận khoản bạn trả được.'],
+    m: ['Lần đầu vay app, số tiền được duyệt thường thấp hơn mức bạn chọn; trả đúng hạn để được nâng hạn mức.', 'Nếu có thu nhập ổn định và không nợ xấu, vay ngân hàng thường rẻ hơn app.', 'Tiền trả mỗi tháng nên dưới 30 – 40% thu nhập.'],
+    l: ['Chuẩn bị CCCD gắn chip, thông tin công việc và thu nhập; lịch sử tín dụng tốt giúp được duyệt hạn mức cao.', 'So sánh <b>tổng số tiền phải trả</b> và <b>phí trả nợ trước hạn</b> giữa các ngân hàng.', 'Bảo hiểm khoản vay không bắt buộc, bạn có quyền từ chối.']
+  }[tier];
+  const faq = [
+    [`Vay ${m} triệu online cần giấy tờ gì?`, `Thường cần CCCD gắn chip, số điện thoại chính chủ và tài khoản ngân hàng đứng tên bạn.${tier === 'l' ? ' Với khoản lớn, ngân hàng có thể hỏi thêm thông tin công việc, thu nhập và người tham chiếu.' : ' Một số nơi hỏi thêm thông tin công việc và người tham chiếu.'}`],
+    [`Vay ${m} triệu lãi bao nhiêu?`, `Ví dụ với lãi ${String(aprs[0]).replace('.', ',')}%/năm trong ${tl(terms[1])}, tiền lãi khoảng ${vnd(X * aprs[0] / 100 * terms[1] / 365)}. Chi phí thực tế còn tùy phí dịch vụ của từng nơi, hãy xem tổng số tiền phải trả trong hợp đồng.`],
+    [`Vay ${m} triệu ở đâu?`, items.length ? `Hiện có ${items.length} lựa chọn cho vay được ${m} triệu: ${items.map(brand).join(', ')}. Mỗi nơi có điều kiện và chi phí khác nhau, xem chi tiết từng trang trước khi đăng ký.` : 'Hiện chưa có đối tác phù hợp mức này.']
+  ];
+  const crumbs = [['Trang chủ', '/'], [`Vay ${m} triệu`, u]];
+  const body = `${crumbHTML(crumbs)}
+<h1>Vay ${m} triệu online ở đâu? So sánh ${items.length} lựa chọn</h1>
+<p class="upd">Cập nhật: ${DATE} · Ban biên tập Có Tiền Ngay 30s</p>
+<p class="lead">${lead}</p>
+<h2>Nơi cho vay ${m} triệu online</h2>${grid(items, 'so_tien')}
+<h2>Vay ${m} triệu trả bao nhiêu? (ước tính)</h2>
+<div class="gtable"><table><thead><tr><th>Lãi suất năm</th><th>Kỳ hạn</th><th>Tiền lãi</th><th>Tổng phải trả</th></tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+<p class="gnote">Ước tính đơn giản: tiền lãi ≈ số tiền × lãi suất năm ÷ 365 × số ngày, chưa gồm phí. Nhiều app thu thêm phí tư vấn, phí dịch vụ khá lớn, ví dụ <a href="/moneycat/#chi-phi">MoneyCat</a>, <a href="/vayvnd/#chi-phi">VayVnd</a>. Luôn xem tổng số tiền phải trả trong hợp đồng.</p>
+<h2>Kinh nghiệm vay ${m} triệu</h2><ul class="gnotes">${advice.map(x => `<li>${x}</li>`).join('')}</ul>
+<h2>Câu hỏi thường gặp</h2><div class="faq">${faqHTML(faq)}</div>
+<h2>Vay theo số tiền khác</h2><nav class="topics" style="justify-content:flex-start">${AMOUNTS.filter(x => x !== m).map(x => `<a href="${amtUrl(x)}">Vay ${x} triệu</a>`).join('')}</nav>`;
+  const lds = [crumbLD(crumbs), faqLD(faq), { '@type': 'ItemList', itemListElement: items.map((o, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + url(o), name: brand(o) })) }];
+  write(`vay-${m}-trieu`, layout({ title: `Vay ${m} Triệu Online: ${items.length} Nơi Cho Vay, Lãi Suất & Điều Kiện (${MY})`, desc: `Cần vay ${m} triệu gấp? So sánh ${items.length} app và ngân hàng cho vay ${m} triệu online: điều kiện, lãi suất, chi phí ước tính và cách đăng ký nhanh.`, canon: u, body, lds }));
+}
+
 /* ---- trang chủ: chèn sẵn nội dung vào các khối <!--B:x-->…<!--/B:x--> ---- */
 const block = (name, html) => {
   const re = new RegExp(`<!--B:${name}-->[\\s\\S]*?<!--/B:${name}-->`);
@@ -256,6 +305,7 @@ SRC = SRC.replace(/(<(\w+)\b[^>]*\bdata-t="([^"]+)"[^>]*>)([^<]*)(<\/\2>)/g, (m,
 });
 const HT = `Vay App Online Uy Tín – So Sánh ${O.length} App Vay Tiền (${MY}) | ${NAME}`;
 const HD = `So sánh ${O.length} app vay tiền, vay tín chấp, vay ngân hàng và thẻ tín dụng tại Việt Nam: ${LIST.slice(0, 4).map(brand).join(', ')}… Điều kiện, lãi suất và hướng dẫn đăng ký từng bước.`;
+if (!SRC.includes('property="og:image"')) SRC = SRC.replace('<meta property="og:locale" content="vi_VN">', `<meta property="og:locale" content="vi_VN">\n<meta property="og:image" content="${SITE}/og/home.png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">`);
 SRC = SRC.replace(/<title>[^<]*<\/title>/, `<title>${esc(HT)}</title>`)
   .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(HD)}">`)
   .replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(HT)}">`)
@@ -275,7 +325,7 @@ for (const d of old) if (!out.includes(d)) { fs.rmSync(path.join(ROOT, d), { rec
 fs.writeFileSync(MAN, JSON.stringify(out, null, 1));
 
 /* ---- sitemap ---- */
-const urls = ['/', ...P.map(p => `/${p.slug}/`), ...LIST.map(url), ...POSTS.map(b => `/${BLOG}/${b.slug}/`), ...INFO.map(p => `/${p.slug}/`)];
+const urls = ['/', ...P.map(p => `/${p.slug}/`), ...LIST.map(url), ...AMOUNTS.filter(m => m !== 5).map(amtUrl), ...POSTS.map(b => `/${BLOG}/${b.slug}/`), ...INFO.map(p => `/${p.slug}/`)];
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${ISO}</lastmod></url>`).join('\n')}

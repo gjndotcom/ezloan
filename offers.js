@@ -204,7 +204,7 @@ window.OFFERS = [
    }},
   /* ---- FE CREDIT: Tiền mặt linh hoạt qua app FE Online 2.0 (AccessTrade) — theo tài liệu "Hướng dẫn chạy chiến dịch FE CREDIT APP 2.0" ---- */
   {id:"fecredit",name:"FE CREDIT – Vay qua app FE Online 2.0",cc:"VN",from:"VN",pin:true,
-   logo:"https://www.google.com/s2/favicons?sz=128&domain=fecredit.com.vn",
+   logo:"fecredit",
    epc:0,link:"https://shorten.asia/bPaUdHpk",
    tags:["Tiền mặt linh hoạt","Đăng ký 100% online","Nhận tiền qua UBank"],
    guide:{
