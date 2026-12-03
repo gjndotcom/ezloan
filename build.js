@@ -197,6 +197,7 @@ ${guideHTML(o)}
 <div class="note">⚠ ${T.warn}</div>
 <div class="cta-row">${applyA(o, '', 'trang_app_cuoi', T.m_go.replace('{n}', esc(s.short || b)))}</div>
 <h2 id="faq">Câu hỏi thường gặp về ${esc(b)}</h2><div class="faq">${faqHTML(faq)}</div>
+${(() => { const rp = POSTS.filter(b => b.body.includes(url(o)) || new RegExp('\\{LIST:[^}]*\\b' + String(o.id) + '\\b').test(b.body)).sort((x, y) => (y.slug.startsWith('so-sanh') ? 1 : 0) - (x.slug.startsWith('so-sanh') ? 1 : 0)).slice(0, 4); return rp.length ? `<h2>Bài viết liên quan</h2><div class="posts">${rp.map(x => `<a class="post" href="/${BLOG}/${x.slug}/"><b>${x.h1}</b><span>${strip(x.lead).slice(0, 110)}…</span></a>`).join('')}</div>` : ''; })()}
 ${rel.length ? `<h2>Có thể bạn quan tâm</h2><div class="grid">${rel.map(x => card(x, 'lien_quan')).join('')}</div>` : ''}`;
   const ab = strip(s.about), desc = ab.length <= 158 ? ab : ab.slice(0, 155).replace(/[\s,;:–-]+\S*$/, '') + '…';
   write(s.slug, layout({

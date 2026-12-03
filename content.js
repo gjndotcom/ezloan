@@ -190,5 +190,160 @@ window.POSTS = [
  faq:[
   ["Bị từ chối vay có ảnh hưởng điểm tín dụng không?","Bản thân việc bị từ chối không phải là nợ xấu. Tuy nhiên đăng ký quá nhiều nơi trong thời gian ngắn có thể khiến bên cho vay đánh giá hồ sơ thận trọng hơn."],
   ["Bị từ chối bao lâu được đăng ký lại?","Tùy đơn vị: có nơi cho thử lại ngay, có ngân hàng yêu cầu chờ 30 ngày. Hãy sửa nguyên nhân bị từ chối trước khi đăng ký lại."]]
+},
+{
+ slug:"vay-tien-bang-cccd-gan-chip", date:"2026-12-03",
+ title:"Vay Tiền Bằng CCCD Gắn Chip: Cần Gì, Vay Ở Đâu, Mẹo Duyệt Nhanh",
+ desc:"Vay tiền chỉ cần CCCD gắn chip: vì sao các app và ngân hàng yêu cầu chip, cách kiểm tra điện thoại có NFC, danh sách nơi cho vay và mẹo chụp CCCD để được duyệt nhanh.",
+ h1:"Vay tiền bằng CCCD gắn chip: cần gì và vay ở đâu?",
+ lead:"Hầu hết khoản vay online hiện nay chỉ cần <b>CCCD gắn chip</b> và điện thoại. Chip giúp bên cho vay xác minh danh tính tự động (eKYC) trong vài phút, nên hồ sơ được duyệt nhanh hơn và không cần gặp mặt.",
+ body:`<h2>Vì sao bên cho vay yêu cầu CCCD gắn chip?</h2>
+<ul class="gnotes"><li><b>Đọc thông tin tự động:</b> hệ thống quét ảnh hoặc đọc chip để lấy họ tên, ngày sinh, địa chỉ, giảm lỗi gõ sai.</li><li><b>Chống giả mạo:</b> dữ liệu trong chip được ký số, khó làm giả hơn ảnh chụp thẻ.</li><li><b>Đối chiếu khuôn mặt:</b> ảnh trong chip được so với ảnh selfie hoặc cuộc gọi video của bạn.</li></ul>
+<h2>Chuẩn bị gì trước khi vay?</h2>
+<ul class="gnotes"><li>CCCD gắn chip (hoặc thẻ Căn cước mới) <b>còn hạn</b>, không bong tróc, không mờ số.</li><li>Điện thoại có camera tốt. Một số app (ví dụ <a href="/fe-credit/">FE CREDIT</a>) đọc chip bằng <b>NFC</b>, nên điện thoại có NFC sẽ thuận tiện hơn.</li><li>Số điện thoại chính chủ đã dùng lâu, tài khoản ngân hàng đứng tên bạn.</li></ul>
+<h2>Cách kiểm tra điện thoại có NFC</h2>
+<ul class="gnotes"><li><b>Android:</b> vào Cài đặt, tìm "NFC". Nếu có công tắc NFC thì bật lên.</li><li><b>iPhone:</b> iPhone 7 trở lên có NFC và thường đọc được chip CCCD trong các app hỗ trợ.</li><li>Khi đọc chip: áp mặt sau CCCD vào vùng NFC (thường ở giữa lưng máy hoặc gần camera), giữ yên vài giây đến khi app báo xong.</li></ul>
+<h2>Nơi cho vay chỉ cần CCCD</h2>
+{LIST:tnex,maxvib,fecredit,moneyveo,178,187}
+<h2>Mẹo chụp CCCD để không bị từ chối</h2>
+<ul class="gnotes"><li>Đặt CCCD trên mặt bàn trơn, màu tối, đủ ánh sáng, không bật đèn flash.</li><li>Chụp thẳng, thấy đủ 4 góc, không che ngón tay lên thẻ.</li><li>Ảnh selfie chụp chính diện, không đeo kính, không đội mũ, phía sau không có người khác.</li><li>Nếu thông tin trên CCCD khác thông tin bạn khai (ví dụ đổi địa chỉ), hãy khai đúng theo thẻ.</li></ul>
+<h2>Cẩn thận lộ thông tin CCCD</h2>
+<p>Chỉ chụp CCCD trên app hoặc web chính thức của bên cho vay. <b>Không gửi ảnh CCCD qua Zalo, Facebook</b> cho người tự xưng là nhân viên tư vấn: ảnh CCCD có thể bị dùng để mở tài khoản, vay hộ dưới tên bạn. Xem thêm <a href="/tai-chinh-ca-nhan/dau-hieu-app-vay-lua-dao/">dấu hiệu app vay lừa đảo</a>.</p>`,
+ faq:[
+  ["Vay tiền chỉ cần CCCD có được không?","Được với nhiều app và một số ngân hàng số, nhưng bạn vẫn cần thêm số điện thoại chính chủ, tài khoản ngân hàng và thông tin công việc. Kết quả duyệt còn tùy lịch sử tín dụng."],
+  ["CCCD không gắn chip có vay online được không?","Một số nơi vẫn chấp nhận ảnh chụp CCCD, nhưng nhiều ngân hàng và công ty tài chính yêu cầu CCCD gắn chip để xác minh tự động. Nên đổi sang thẻ gắn chip để dễ được duyệt."],
+  ["Điện thoại không có NFC có vay được không?","Được. Nhiều app chỉ cần chụp ảnh CCCD và khuôn mặt. NFC chỉ cần với một số app yêu cầu đọc chip."]]
+},
+{
+ slug:"vay-khong-can-chung-minh-thu-nhap", date:"2026-12-03",
+ title:"Vay Không Cần Chứng Minh Thu Nhập: Ở Đâu, Điều Kiện, Lưu Ý",
+ desc:"Làm tự do, không có bảng lương có vay được không? Các nơi cho vay không yêu cầu chứng minh thu nhập, cách khai thông tin công việc để tăng tỷ lệ duyệt và những rủi ro cần biết.",
+ h1:"Vay không cần chứng minh thu nhập: vay ở đâu, khai thế nào?",
+ lead:"Người làm tự do, bán hàng online, chạy xe công nghệ thường không có hợp đồng lao động hay sao kê lương. Tin tốt là nhiều khoản vay online <b>không yêu cầu nộp giấy tờ chứng minh thu nhập</b>. Bạn chỉ cần khai thông tin công việc trung thực.",
+ body:`<h2>\"Không cần chứng minh thu nhập\" nghĩa là gì?</h2>
+<p>Bạn không phải nộp hợp đồng lao động, bảng lương hay sao kê ngân hàng. Tuy nhiên bên cho vay <b>vẫn hỏi</b> nghề nghiệp và thu nhập ước tính, và có thể chấm điểm dựa trên lịch sử tín dụng, thời gian dùng số điện thoại, thông tin người tham chiếu.</p>
+<h2>Các lựa chọn phù hợp</h2>
+{LIST:tnex,moneyveo,1178,187,dong247}
+<p class="gnote"><a href="/tnex/">TNEX</a> ghi rõ không cần chứng minh thu nhập. Với các app khác, bạn khai thu nhập trong hồ sơ; một số nơi như <a href="/vayvnd/">VayVnd</a> có thể yêu cầu thêm sao kê lương hoặc hợp đồng lao động ở một số hồ sơ.</p>
+<h2>Cách khai công việc khi làm tự do</h2>
+<ul class="gnotes"><li>Ghi đúng công việc đang làm: <b>bán hàng online, tài xế công nghệ, hộ kinh doanh, thợ tự do</b>… Không ghi tên công ty không có thật.</li><li>Thu nhập ghi mức <b>trung bình thực tế</b> mỗi tháng, không thổi phồng.</li><li>Người tham chiếu là người thân, bạn bè có số điện thoại đang dùng, và đã được báo trước.</li></ul>
+<h2>Muốn hạn mức cao hơn?</h2>
+<ul class="gnotes"><li>Nhận tiền qua tài khoản ngân hàng đều đặn giúp tạo lịch sử giao dịch tốt.</li><li>Trả đúng hạn các khoản vay nhỏ để được nâng hạn mức lần sau.</li><li>Nếu có hợp đồng lao động và bảng lương, <a href="/vay-ngan-hang/">vay ngân hàng</a> thường cho hạn mức cao và lãi thấp hơn.</li></ul>
+<h2>Lưu ý chi phí</h2>
+<p>Khoản vay không cần chứng minh thu nhập thường có <b>chi phí cao hơn</b> vay ngân hàng, vì rủi ro của bên cho vay lớn hơn. Hãy xem tổng số tiền phải trả (gồm phí tư vấn, phí dịch vụ) trước khi ký, và chỉ vay số tiền trả được.</p>`,
+ faq:[
+  ["Làm tự do có vay online được không?","Được. Nhiều app và công ty tài chính nhận người làm tự do. Bạn khai đúng công việc và thu nhập thực tế; không cần nộp hợp đồng lao động."],
+  ["Không chứng minh thu nhập vay được bao nhiêu?","Thường từ vài trăm nghìn đến khoảng 30 triệu tùy nơi, ví dụ TNEX cho vay đến 30 triệu. Lần vay đầu hạn mức thường thấp hơn."],
+  ["Khai thu nhập cao hơn thực tế có sao không?","Không nên. Thông tin sai lệch dễ bị phát hiện khi xác minh và khiến hồ sơ bị từ chối; vay vượt khả năng trả cũng dễ dẫn đến nợ quá hạn."]]
+},
+{
+ slug:"vay-tin-chap-va-the-chap", date:"2026-12-03",
+ title:"Vay Tín Chấp Và Vay Thế Chấp Khác Nhau Thế Nào? Nên Chọn Loại Nào",
+ desc:"So sánh vay tín chấp và vay thế chấp: tài sản đảm bảo, hạn mức, lãi suất, kỳ hạn, thủ tục, rủi ro. Khi nào nên vay tín chấp, khi nào nên vay thế chấp.",
+ h1:"Vay tín chấp và vay thế chấp khác nhau thế nào?",
+ lead:"Điểm khác lớn nhất: <b>vay thế chấp cần tài sản đảm bảo</b> (nhà, đất, xe, sổ tiết kiệm), còn <b>vay tín chấp thì không</b>, bên cho vay dựa vào uy tín, thu nhập và lịch sử tín dụng của bạn. Từ đó kéo theo khác biệt về hạn mức, lãi suất và thủ tục.",
+ body:`<h2>Bảng so sánh nhanh</h2>
+<div class="gtable"><table><thead><tr><th></th><th>Vay tín chấp</th><th>Vay thế chấp</th></tr></thead><tbody>
+<tr><td>Tài sản đảm bảo</td><td>Không cần</td><td>Cần (nhà, đất, xe, sổ tiết kiệm…)</td></tr>
+<tr><td>Hạn mức</td><td>Thường vài triệu đến vài trăm triệu, tùy thu nhập</td><td>Có thể rất lớn, tính theo giá trị tài sản</td></tr>
+<tr><td>Lãi suất</td><td>Cao hơn</td><td>Thấp hơn</td></tr>
+<tr><td>Kỳ hạn</td><td>Vài tháng đến khoảng 5 năm</td><td>Có thể 10 – 25 năm (vay mua nhà)</td></tr>
+<tr><td>Thủ tục</td><td>Đơn giản, có thể 100% online</td><td>Thẩm định tài sản, công chứng, đăng ký thế chấp</td></tr>
+<tr><td>Thời gian</td><td>Vài phút đến vài ngày</td><td>Vài ngày đến vài tuần</td></tr>
+<tr><td>Rủi ro khi không trả</td><td>Phí phạt, nợ xấu, bị đòi nợ</td><td>Phí phạt, nợ xấu, <b>có thể mất tài sản</b></td></tr>
+</tbody></table></div>
+<h2>Khi nào nên vay tín chấp?</h2>
+<ul class="gnotes"><li>Cần số tiền vừa phải cho tiêu dùng: sửa nhà nhỏ, mua đồ gia dụng, học phí, viện phí.</li><li>Không có tài sản để thế chấp hoặc không muốn đem tài sản ra cầm cố.</li><li>Cần tiền nhanh, muốn đăng ký online.</li></ul>
+<p>Xem các khoản <a href="/vay-tin-chap/">vay tín chấp online</a> đang có.</p>
+<h2>Khi nào nên vay thế chấp?</h2>
+<ul class="gnotes"><li>Cần số tiền lớn: mua nhà, mua xe, vốn kinh doanh.</li><li>Muốn lãi suất thấp và trả trong thời gian dài.</li><li>Có tài sản hợp pháp đứng tên mình và chấp nhận thủ tục lâu hơn.</li></ul>
+<h2>Một số lưu ý chung</h2>
+<ul class="gnotes"><li>So sánh <b>tổng số tiền phải trả</b>, không chỉ lãi suất quảng cáo.</li><li>Hỏi rõ cách tính lãi: <a href="/tai-chinh-ca-nhan/cach-tinh-lai-vay/">dư nợ giảm dần hay dư nợ gốc ban đầu</a>.</li><li>Đọc kỹ phí trả nợ trước hạn và bảo hiểm khoản vay (thường không bắt buộc).</li></ul>`,
+ faq:[
+  ["Vay tín chấp có cần tài sản không?","Không. Vay tín chấp dựa vào thu nhập, giấy tờ tùy thân và lịch sử tín dụng, không cần thế chấp tài sản."],
+  ["Vay thế chấp lãi suất có thấp hơn tín chấp không?","Thường thấp hơn, vì bên cho vay có tài sản đảm bảo nên rủi ro thấp hơn."],
+  ["Vay online là tín chấp hay thế chấp?","Hầu hết khoản vay online qua app, ngân hàng số là vay tín chấp."]]
+},
+{
+ slug:"cach-tinh-lai-vay", date:"2026-12-03",
+ title:"Cách Tính Lãi Vay: Dư Nợ Giảm Dần Và Dư Nợ Gốc (Có Ví Dụ)",
+ desc:"Cách tính lãi vay theo dư nợ gốc ban đầu (lãi phẳng) và dư nợ giảm dần, có ví dụ vay 12 triệu trong 12 tháng. Vì sao cùng lãi suất mà tiền lãi chênh nhau gần gấp đôi.",
+ h1:"Cách tính lãi vay: dư nợ giảm dần và dư nợ gốc ban đầu",
+ lead:"Hai khoản vay cùng ghi \"24%/năm\" có thể khiến bạn trả tiền lãi <b>chênh nhau gần gấp đôi</b>. Lý do nằm ở cách tính lãi. Hiểu điều này giúp bạn so sánh đúng các khoản vay.",
+ body:`<h2>1. Lãi tính trên dư nợ gốc ban đầu (lãi phẳng)</h2>
+<p>Tiền lãi mỗi tháng tính trên <b>toàn bộ số tiền vay ban đầu</b>, dù bạn đã trả bớt gốc. Công thức: <b>Lãi mỗi tháng = Số tiền vay × lãi suất tháng</b>.</p>
+<h2>2. Lãi tính trên dư nợ giảm dần</h2>
+<p>Tiền lãi mỗi tháng chỉ tính trên <b>số gốc còn nợ</b>. Càng trả, gốc càng giảm, tiền lãi càng ít. Có hai cách trả phổ biến: <b>trả góp đều</b> (mỗi tháng trả cùng một số tiền) và <b>gốc đều</b> (mỗi tháng trả cùng số gốc, lãi giảm dần).</p>
+<h2>Ví dụ: vay 12 triệu, 12 tháng, lãi 24%/năm (2%/tháng)</h2>
+<div class="gtable"><table><thead><tr><th>Cách tính</th><th>Trả mỗi tháng</th><th>Tổng tiền lãi</th><th>Tổng phải trả</th></tr></thead><tbody>
+<tr><td>Dư nợ gốc ban đầu</td><td>1.240.000đ (đều)</td><td><b>2.880.000đ</b></td><td>14.880.000đ</td></tr>
+<tr><td>Dư nợ giảm dần, trả góp đều</td><td>≈1.134.715đ (đều)</td><td><b>≈1.616.580đ</b></td><td>≈13.616.580đ</td></tr>
+<tr><td>Dư nợ giảm dần, gốc đều</td><td>Tháng đầu 1.240.000đ, giảm dần còn 1.020.000đ</td><td><b>1.560.000đ</b></td><td>13.560.000đ</td></tr>
+</tbody></table></div>
+<p class="gnote">Cách tính: lãi phẳng = 12.000.000 × 2% × 12 tháng. Gốc đều: mỗi tháng trả 1.000.000đ gốc, lãi = 2% × dư nợ còn lại (12 triệu, 11 triệu… 1 triệu). Số liệu làm tròn.</p>
+<p>Cùng con số 24%/năm, cách tính trên dư nợ gốc ban đầu khiến tiền lãi cao hơn khoảng <b>1,8 lần</b>.</p>
+<h2>Đừng quên phí</h2>
+<p>Nhiều khoản vay online ghi lãi suất thấp nhưng thu thêm <b>phí tư vấn, phí dịch vụ, phí nền tảng</b>. Ví dụ trên trang của <a href="/moneycat/#chi-phi">MoneyCat</a>, vay 4 triệu trong 4 tháng có tiền lãi khoảng 151.000đ nhưng phí lên đến 1.215.000đ. Vì vậy luôn so sánh <b>tổng số tiền phải trả</b>.</p>
+<h2>Cách so sánh hai khoản vay đúng</h2>
+<ul class="gnotes"><li>Hỏi rõ: lãi tính trên dư nợ gốc hay dư nợ giảm dần?</li><li>Cộng tất cả phí bắt buộc vào chi phí.</li><li>So sánh <b>tổng số tiền phải trả</b> với cùng số tiền vay và cùng kỳ hạn.</li><li>Xem phí trả nợ trước hạn nếu bạn định trả sớm.</li></ul>`,
+ faq:[
+  ["Lãi suất dư nợ giảm dần là gì?","Là cách tính lãi chỉ trên số tiền gốc còn nợ. Trả càng nhiều gốc, tiền lãi các kỳ sau càng giảm."],
+  ["Lãi phẳng 24%/năm tương đương bao nhiêu lãi dư nợ giảm dần?","Với khoản vay trả góp 12 tháng, lãi phẳng 24%/năm tốn tiền lãi gần gấp đôi so với 24%/năm tính trên dư nợ giảm dần."],
+  ["Làm sao biết tổng số tiền phải trả?","Bên cho vay hợp pháp phải ghi tổng số tiền phải trả và lịch trả nợ trong hợp đồng. Hãy đọc kỹ trước khi ký."]]
+},
+{
+ slug:"so-sanh-moneycat-vayvnd", date:"2026-12-03",
+ title:"MoneyCat Hay VayVnd? So Sánh Hạn Mức, Chi Phí, Điều Kiện",
+ desc:"So sánh MoneyCat và VayVnd: số tiền, kỳ hạn, độ tuổi, chi phí thực tế gồm phí, quyền hủy khoản vay, nợ xấu. Nên chọn app nào cho nhu cầu của bạn.",
+ h1:"MoneyCat hay VayVnd? So sánh chi tiết",
+ lead:"MoneyCat và VayVnd là hai lựa chọn được nhiều người đăng ký trên website. Cả hai đều là <b>nền tảng kết nối</b> với đối tác cho vay, đăng ký online, nhận hồ sơ nợ xấu. Nhưng hạn mức, kỳ hạn và cách tính chi phí khá khác nhau.",
+ body:`<h2>Bảng so sánh</h2>
+<div class="gtable"><table><thead><tr><th></th><th><a href="/moneycat/">MoneyCat</a></th><th><a href="/vayvnd/">VayVnd</a></th></tr></thead><tbody>
+<tr><td>Số tiền</td><td>500.000đ – 10 triệu</td><td>1 – 15 triệu</td></tr>
+<tr><td>Kỳ hạn</td><td>91 – 182 ngày, trả góp</td><td>Khoảng 61 – 90 ngày, tất toán sớm được</td></tr>
+<tr><td>Độ tuổi</td><td>22 – 60</td><td>Từ 18</td></tr>
+<tr><td>Ví dụ chi phí</td><td>Vay 4 triệu/4 tháng → trả ≈5,37 triệu</td><td>Vay 2 triệu/90 ngày → trả ≈2,75 triệu</td></tr>
+<tr><td>Phí ngoài lãi</td><td>Phí tư vấn + phí dịch vụ</td><td>Phí tư vấn + phí truy cập phần mềm</td></tr>
+<tr><td>Ưu đãi</td><td>0% lãi cho khách mới</td><td>Hủy khoản vay trong 24h không mất phí</td></tr>
+<tr><td>Nợ xấu</td><td>Vẫn nhận hồ sơ, duyệt lâu hơn</td><td>Vẫn kết nối, hạn mức thấp</td></tr>
+<tr><td>Đơn vị vận hành</td><td>Cty TNHH DV Cầm đồ Anh Tú</td><td>Cty TNHH Flexio</td></tr>
+</tbody></table></div>
+{LIST:178,187}
+<h2>Nên chọn MoneyCat khi…</h2>
+<ul class="gnotes"><li>Bạn muốn <b>trả góp dài hơn</b> (đến khoảng 6 tháng) để mỗi kỳ trả nhẹ hơn.</li><li>Bạn là khách mới và muốn thử ưu đãi 0% lãi.</li><li>Bạn cần dưới 10 triệu.</li></ul>
+<h2>Nên chọn VayVnd khi…</h2>
+<ul class="gnotes"><li>Bạn cần số tiền cao hơn (đến 15 triệu, tùy hồ sơ).</li><li>Bạn muốn có <b>quyền hủy trong 24 giờ</b> nếu đổi ý sau khi nhận tiền.</li><li>Bạn dưới 22 tuổi (VayVnd nhận từ 18 tuổi).</li></ul>
+<h2>Có nên đăng ký cả hai?</h2>
+<p>Có thể, vì là hai nền tảng khác nhau, tăng cơ hội được duyệt. Nhưng <b>cả hai đều có phí ngoài lãi khá cao</b>: hãy xem kỹ tổng số tiền phải trả và chỉ nhận khoản bạn chắc chắn trả được. Nếu có thu nhập ổn định và không nợ xấu, <a href="/vay-ngan-hang/">vay ngân hàng</a> thường rẻ hơn.</p>`,
+ faq:[
+  ["MoneyCat và VayVnd app nào dễ duyệt hơn?","Không có con số chính thức. Cả hai đều nhận hồ sơ nợ xấu và kết nối với nhiều đối tác; kết quả tùy hồ sơ của bạn. Có thể đăng ký cả hai để tăng cơ hội."],
+  ["MoneyCat và VayVnd app nào rẻ hơn?","Tùy số tiền và kỳ hạn. Theo ví dụ trên trang của mỗi bên, chi phí ngoài gốc đều khoảng 34 – 38% khoản vay. Hãy so sánh tổng số tiền phải trả trong hợp đồng."]]
+},
+{
+ slug:"so-sanh-cashspace-crezu", date:"2026-12-03",
+ title:"Cash Space Hay Crezu? Hai Trang So Sánh Vay Cùng Một Công Ty",
+ desc:"Cash Space và Crezu khác gì nhau? Cùng thuộc Fininity OÜ, cùng hạn mức 500k – 20 triệu, lãi 0 – 36%/năm. So sánh cách đăng ký và có nên dùng cả hai.",
+ h1:"Cash Space hay Crezu? Có nên dùng cả hai?",
+ lead:"Ít người biết <b>Cash Space và Crezu là hai thương hiệu của cùng một công ty</b> (Fininity OÜ, Estonia). Cả hai đều là trang so sánh: bạn điền đơn, nhận danh sách đề xuất từ các bên cho vay, rồi đăng ký tại bên bạn chọn.",
+ body:`<h2>Bảng so sánh</h2>
+<div class="gtable"><table><thead><tr><th></th><th><a href="/cashspace/">Cash Space</a></th><th><a href="/crezu/">Crezu</a></th></tr></thead><tbody>
+<tr><td>Công ty</td><td colspan="2">Fininity OÜ (Estonia), không trực tiếp cho vay</td></tr>
+<tr><td>Số tiền</td><td>500.000đ – 20 triệu</td><td>500.000đ – 20 triệu</td></tr>
+<tr><td>Kỳ hạn, lãi</td><td colspan="2">91 – 120 ngày, APR 0% – 36%/năm tùy bên cho vay</td></tr>
+<tr><td>Ví dụ chi phí</td><td colspan="2">Vay 2 triệu/4 tháng → trả 2.024.333đ (APR 3,65%)</td></tr>
+<tr><td>Cách đăng ký</td><td>Chọn số tiền, trả lời một số câu hỏi</td><td>Chỉ cần số điện thoại, khoảng 2 phút</td></tr>
+<tr><td>Ưu đãi</td><td colspan="2">Một số bên 0% lãi cho khách mới</td></tr>
+<tr><td>Phí dịch vụ</td><td colspan="2">Miễn phí với người dùng</td></tr>
+</tbody></table></div>
+{LIST:412,239}
+<h2>Có nên đăng ký cả hai?</h2>
+<p>Thường <b>không cần</b>. Vì cùng công ty, danh sách đối tác cho vay của hai trang có thể trùng nhau nhiều. Đăng ký cả hai dễ khiến bạn nhận nhiều tin nhắn, cuộc gọi mà không tăng thêm nhiều cơ hội. Hãy chọn một trang, sau đó so sánh với nền tảng khác công ty như <a href="/dong247/">Dong247</a> hoặc <a href="/vaymeo/">Vay Mèo</a> nếu muốn thêm lựa chọn.</p>
+<h2>Chọn trang nào?</h2>
+<ul class="gnotes"><li><b>Crezu:</b> nếu muốn đăng ký nhanh nhất, chỉ với số điện thoại.</li><li><b>Cash Space:</b> nếu muốn trả lời thêm vài câu hỏi để nhận đề xuất sát hơn.</li></ul>
+<h2>Lưu ý</h2>
+<ul class="gnotes"><li>Ưu đãi 0% chỉ có ở <b>một số</b> bên cho vay, cho khách mới.</li><li>Điều kiện và chi phí thực tế do bên cho vay bạn chọn quyết định; đọc kỹ hợp đồng trước khi ký.</li><li>Không chuyển bất kỳ khoản phí nào trước khi nhận tiền.</li></ul>`,
+ faq:[
+  ["Cash Space và Crezu có phải một công ty không?","Có. Cả hai là thương hiệu của Fininity OÜ (Estonia, số đăng ký 14523902), theo thông tin công khai trên website của họ."],
+  ["Cash Space và Crezu có cho vay trực tiếp không?","Không. Cả hai chỉ là trang so sánh, kết nối bạn với các bên cho vay; hồ sơ và hợp đồng làm trên trang của bên cho vay."]]
 }
 ];
