@@ -10,9 +10,13 @@ const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = __dirname, SITE = 'https://www.cotienngay30s.online', NAME = 'Có Tiền Ngay 30s';
 
 const ctx = { window: {} }; vm.createContext(ctx);
-for (const f of ['offers.js', 'i18n.js', 'seo.js', 'pages.js'])
+for (const f of ['offers.js', 'i18n.js', 'seo.js', 'pages.js', 'content.js'])
   vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx, { filename: f });
-const W = ctx.window, T = W.I18N.vi, S = W.SEO, P = W.PAGES;
+const W = ctx.window, T = W.I18N.vi, S = W.SEO, P = W.PAGES, CI = W.SITE_INFO || {};
+/* trang thông tin: bỏ trang cần dữ liệu liên hệ khi chưa điền SITE_INFO */
+const INFO = (W.INFO || []).filter(p => !p.needs || p.needs.every(k => CI[k]));
+const POSTS = [...(W.POSTS || [])].sort((a, b) => b.date.localeCompare(a.date));
+const BLOG = 'tai-chinh-ca-nhan';
 
 const pad = n => String(n).padStart(2, '0'), now = new Date();
 const DATE = `${pad(now.getDate())}/${pad(now.getMonth() + 1)}/${now.getFullYear()}`;
@@ -59,7 +63,8 @@ const flinks = () => {
   const apps = LIST.filter(o => S[o.id].topics.includes('vay-app')), banks = LIST.filter(o => !S[o.id].topics.includes('vay-app'));
   return `<div><b>Chủ đề</b><a href="/">Vay app online</a>${P.map(p => `<a href="/${p.slug}/">${esc(p.nav)}</a>`).join('')}</div>
   <div><b>App vay tiền</b>${apps.map(o => `<a href="${url(o)}">${esc(brand(o))}</a>`).join('')}</div>
-  <div><b>Ngân hàng & tài chính</b>${banks.map(o => `<a href="${url(o)}">${esc(brand(o))}</a>`).join('')}</div>`;
+  <div><b>Ngân hàng & tài chính</b>${banks.map(o => `<a href="${url(o)}">${esc(brand(o))}</a>`).join('')}</div>
+  <div><b>Về website</b>${INFO.map(p => `<a href="/${p.slug}/">${esc(p.nav)}</a>`).join('')}</div>`;
 };
 
 function layout({ title, desc, canon, body, lds, ogType = 'article' }) {
@@ -135,6 +140,16 @@ function appFaq(o) {
   return f;
 }
 
+/* {LIST} = đối tác theo chủ đề; {LIST:id1,id2} = đối tác chọn tay; {POSTS} = danh sách bài viết; {EMAIL}/{ZALO} = thông tin liên hệ */
+const byId = id => LIST.find(o => String(o.id) === String(id));
+const grid = (items, pos) => items.length ? `<div class="grid">${items.map(o => card(o, pos)).join('')}</div>` : '';
+const postList = () => `<div class="posts">${POSTS.map(b => `<a class="post" href="/${BLOG}/${b.slug}/"><small>${b.date.split('-').reverse().join('/')}</small><b>${b.h1}</b><span>${strip(b.lead).slice(0, 140)}…</span></a>`).join('')}</div>`;
+const fill = (html, items, pos) => html
+  .replace('{LIST}', () => grid(items || [], pos))
+  .replace(/\{LIST:([^}]+)\}/g, (m, ids) => grid(ids.split(',').map(byId).filter(Boolean), pos))
+  .replace('{POSTS}', postList)
+  .replace(/\{EMAIL\}/g, esc(CI.email || '')).replace(/\{ZALO\}/g, esc(CI.zalo || ''));
+
 const out = []; /* các thư mục đã tạo, để dọn trang cũ */
 function write(slug, html) {
   const dir = path.join(ROOT, slug); fs.mkdirSync(dir, { recursive: true });
@@ -174,11 +189,37 @@ for (const p of P) {
 <h1>${p.h1}</h1>
 <p class="upd">Cập nhật: ${DATE}</p>
 <p class="lead">${p.lead}</p>
-${p.body.replace('{LIST}', items.length ? `<div class="grid">${items.map(o => card(o, 'chu_de')).join('')}</div>` : '')}
+${fill(p.body, items, 'chu_de')}
 <h2>Câu hỏi thường gặp</h2><div class="faq">${faqHTML(p.faq)}</div>`;
   const lds = [crumbLD(crumbs), faqLD(p.faq)];
   if (items.length) lds.push({ '@type': 'ItemList', itemListElement: items.map((o, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + url(o), name: brand(o) })) });
   write(p.slug, layout({ title: p.title.replace('{MY}', MY), desc: p.desc, canon: `/${p.slug}/`, body, lds }));
+}
+
+/* ---- bài viết blog ---- */
+const BP = P.find(p => p.slug === BLOG);
+for (const b of POSTS) {
+  const u = `/${BLOG}/${b.slug}/`, crumbs = [['Trang chủ', '/'], [BP ? BP.nav : 'Blog', `/${BLOG}/`], [b.h1, u]];
+  const d = b.date.split('-').reverse().join('/');
+  const more = POSTS.filter(x => x !== b).slice(0, 3);
+  const body = `${crumbHTML(crumbs)}
+<h1>${b.h1}</h1>
+<p class="upd">Ban biên tập Có Tiền Ngay 30s · Đăng ngày ${d}${b.updated ? ` · Cập nhật ${b.updated.split('-').reverse().join('/')}` : ''}</p>
+<p class="lead">${b.lead}</p>
+${fill(b.body, [], 'bai_viet')}
+${b.faq ? `<h2>Câu hỏi thường gặp</h2><div class="faq">${faqHTML(b.faq)}</div>` : ''}
+${more.length ? `<h2>Bài viết khác</h2><div class="posts">${more.map(x => `<a class="post" href="/${BLOG}/${x.slug}/"><b>${x.h1}</b><span>${strip(x.lead).slice(0, 120)}…</span></a>`).join('')}</div>` : ''}`;
+  const lds = [crumbLD(crumbs), { '@type': 'Article', headline: strip(b.h1), description: b.desc, datePublished: b.date, dateModified: b.updated || b.date,
+    author: { '@type': 'Organization', name: 'Ban biên tập ' + NAME, url: SITE + '/gioi-thieu/' }, publisher: { '@type': 'Organization', name: NAME, url: SITE + '/' }, mainEntityOfPage: SITE + u }];
+  if (b.faq) lds.push(faqLD(b.faq));
+  write(`${BLOG}/${b.slug}`, layout({ title: b.title, desc: b.desc, canon: u, body, lds }));
+}
+
+/* ---- trang thông tin (giới thiệu, liên hệ, chính sách) ---- */
+for (const p of INFO) {
+  const crumbs = [['Trang chủ', '/'], [p.nav, `/${p.slug}/`]];
+  const body = `${crumbHTML(crumbs)}<h1>${p.h1}</h1><p class="upd">Cập nhật: ${DATE}</p>${fill(p.body, [], 'thong_tin')}`;
+  write(p.slug, layout({ title: `${p.h1} | ${NAME}`, desc: p.desc, canon: `/${p.slug}/`, body, lds: [crumbLD(crumbs)], ogType: 'website' }));
 }
 
 /* ---- trang chủ: chèn sẵn nội dung vào các khối <!--B:x-->…<!--/B:x--> ---- */
@@ -219,10 +260,11 @@ for (const d of old) if (!out.includes(d)) { fs.rmSync(path.join(ROOT, d), { rec
 fs.writeFileSync(MAN, JSON.stringify(out, null, 1));
 
 /* ---- sitemap ---- */
-const urls = ['/', ...P.map(p => `/${p.slug}/`), ...LIST.map(url)];
+const urls = ['/', ...P.map(p => `/${p.slug}/`), ...LIST.map(url), ...POSTS.map(b => `/${BLOG}/${b.slug}/`), ...INFO.map(p => `/${p.slug}/`)];
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${ISO}</lastmod></url>`).join('\n')}
 </urlset>
 `);
-console.log(`Xong: trang chủ + ${P.length} trang chủ đề + ${LIST.length} trang đối tác, sitemap ${urls.length} URL.`);
+console.log(`Xong: trang chủ + ${P.length} trang chủ đề + ${LIST.length} trang đối tác + ${POSTS.length} bài viết + ${INFO.length} trang thông tin, sitemap ${urls.length} URL.`);
+if ((W.INFO || []).length > INFO.length) console.log('Chưa tạo trang Liên hệ: điền email/zalo trong SITE_INFO (content.js).');

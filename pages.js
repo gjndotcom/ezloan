@@ -92,7 +92,8 @@ window.PAGES = [
  desc:"Kiến thức tài chính cá nhân cho người đi làm: lập ngân sách 50/30/20, quỹ khẩn cấp, cách tính lãi vay, khi nào nên vay và cách tránh bẫy nợ.",
  h1:"Tài chính cá nhân: quản lý chi tiêu và vay nợ thông minh",
  lead:"Vay tiền chỉ là một công cụ. Quản lý tài chính cá nhân tốt giúp bạn <b>ít phải vay hơn</b>, và khi cần vay thì chọn được khoản vay rẻ, trả đúng hạn, không rơi vào vòng nợ.",
- body:`<h2>1. Lập ngân sách theo quy tắc 50/30/20</h2>
+ body:`<h2>Bài viết mới</h2>{POSTS}
+<h2>1. Lập ngân sách theo quy tắc 50/30/20</h2>
 <p>Chia thu nhập hằng tháng thành 3 phần: <b>50%</b> cho nhu cầu thiết yếu (nhà ở, ăn uống, đi lại, hóa đơn), <b>30%</b> cho mong muốn cá nhân (giải trí, mua sắm), <b>20%</b> để tiết kiệm và trả nợ. Với thu nhập 10 triệu: 5 triệu thiết yếu, 3 triệu cá nhân, 2 triệu tiết kiệm.</p>
 <h2>2. Xây quỹ khẩn cấp trước</h2>
 <p>Quỹ khẩn cấp nên bằng <b>3 – 6 tháng chi phí thiết yếu</b>, để trong tài khoản dễ rút. Khi ốm đau, mất việc hay xe hỏng, bạn dùng quỹ này thay vì vay nóng lãi cao.</p>
