@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cotienngay30s.online/sitemap.xml
+Sitemap: https://www.cotienngay30s.online/sitemap.xml
