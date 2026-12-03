@@ -12,7 +12,7 @@ const ROOT = __dirname, SITE = 'https://www.cotienngay30s.online', NAME = 'Có T
 const ctx = { window: {} }; vm.createContext(ctx);
 for (const f of ['offers.js', 'i18n.js', 'seo.js', 'pages.js', 'content.js'])
   vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx, { filename: f });
-const W = ctx.window, T = W.I18N.vi, S = W.SEO, P = W.PAGES, CI = W.SITE_INFO || {};
+const W = ctx.window, T = W.I18N.vi, S = W.SEO, P = W.PAGES, CI = W.SITE_INFO || {}, PC = W.SEO_PC || {};
 /* trang thông tin: bỏ trang cần dữ liệu liên hệ khi chưa điền SITE_INFO */
 const INFO = (W.INFO || []).filter(p => !p.needs || p.needs.every(k => CI[k]));
 const POSTS = [...(W.POSTS || [])].sort((a, b) => b.date.localeCompare(a.date));
@@ -83,6 +83,7 @@ function layout({ title, desc, canon, body, lds, ogType = 'article' }) {
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:locale" content="vi_VN">
 <meta name="theme-color" content="#07070a">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 ${ICON}
 ${FONTS}
 ${CSS}
@@ -114,13 +115,26 @@ ${body}
 function guideHTML(o) {
   const g = o.guide || {}, b = esc(brand(o));
   let h = '';
-  if (g.info) h += `<h2>Thông tin chính về ${b}</h2><div class="info">${g.info.map(([a, v]) => `<div><small>${a}</small><b>${v}</b></div>`).join('')}</div>`;
-  h += `<h2>Điều kiện ${verb(o)} ${b}</h2><div class="req">${(g.req || T.req).map(r => `<span>✓ ${r.replace('{id}', 'CCCD')}</span>`).join('')}</div>`;
-  h += `<h2 id="huong-dan">Cách đăng ký ${b} từng bước</h2><ol class="timeline">${(g.steps || T.steps).map(([a, v], i) => `<li><span class="n">${i + 1}</span><h3 style="font-size:1rem;margin-bottom:4px">${a}</h3><p>${v}</p></li>`).join('')}</ol>`;
-  if (g.table) h += `<h2>${g.table.title}</h2><div class="gtable"><table><thead><tr>${g.table.head.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${g.table.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${g.table.note ? `<p class="gnote">${g.table.note}</p>` : ''}`;
+  const pc = PC[o.id];
+  if (g.info) h += `<h2 id="thong-tin">Thông tin chính về ${b}</h2><div class="info">${g.info.map(([a, v]) => `<div><small>${a}</small><b>${v}</b></div>`).join('')}</div>`;
+  if (pc) h += `<h2 id="uu-nhuoc">Ưu và nhược điểm của ${b}</h2><div class="pc"><div class="pro"><h3>👍 Ưu điểm</h3><ul>${pc.pros.map(x => `<li>${x}</li>`).join('')}</ul></div><div class="con"><h3>👎 Nhược điểm</h3><ul>${pc.cons.map(x => `<li>${x}</li>`).join('')}</ul></div></div>`;
+  h += `<h2 id="dieu-kien">Điều kiện ${verb(o)} ${b}</h2><div class="req">${(g.req || T.req).map(r => `<span>✓ ${r.replace('{id}', 'CCCD')}</span>`).join('')}</div>`;
+  h += `<h2 id="huong-dan">Cách đăng ký ${b} từng bước</h2><ol class="timeline">${(g.steps || T.steps).map(([a, v], i) => `<li><span class="n">${i + 1}</span><h3 style="font-size:1rem;margin-bottom:4px">${a}</h3><p>${v.replace(/trên thẻ này/g, 'ở đầu trang này')}</p></li>`).join('')}</ol>`;
+  if (g.table) h += `<h2 id="chi-phi">${g.table.title}</h2><div class="gtable"><table><thead><tr>${g.table.head.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${g.table.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${g.table.note ? `<p class="gnote">${g.table.note}</p>` : ''}`;
   if (g.hours) h += `<h2>${g.hours[0]}</h2><div class="info">${g.hours.slice(1).map(([a, v]) => `<div><small>${a}</small><b>${v}</b></div>`).join('')}</div>`;
-  if (g.notes) h += `<h2>${g.notesTitle || 'Lưu ý'}</h2><ul class="gnotes">${g.notes.map(n => `<li>${n}</li>`).join('')}</ul>`;
+  if (g.notes) h += `<h2 id="luu-y">${g.notesTitle || 'Lưu ý'}</h2><ul class="gnotes">${g.notes.map(n => `<li>${n}</li>`).join('')}</ul>`;
   return h;
+}
+
+function toc(o) {
+  const g = o.guide || {}, b = esc(brand(o)), it = [];
+  if (g.info) it.push(['thong-tin', 'Thông tin chính']);
+  if (PC[o.id]) it.push(['uu-nhuoc', 'Ưu và nhược điểm']);
+  it.push(['dieu-kien', 'Điều kiện ' + verb(o)], ['huong-dan', 'Cách đăng ký từng bước']);
+  if (g.table) it.push(['chi-phi', g.table.title]);
+  if (g.notes) it.push(['luu-y', g.notesTitle || 'Lưu ý']);
+  it.push(['faq', 'Câu hỏi thường gặp']);
+  return `<nav class="toc" aria-label="Mục lục"><b>Nội dung bài về ${b}</b><ol>${it.map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join('')}</ol></nav>`;
 }
 
 function appFaq(o) {
@@ -164,15 +178,16 @@ for (const o of LIST) {
   const rel = LIST.filter(x => x !== o && S[x.id].topics.some(tp => s.topics.includes(tp))).slice(0, 3);
   const body = `${crumbHTML(crumbs)}
 <div class="prow">${logoHTML(o)}<h1>${esc(b)}: điều kiện, lãi suất và cách đăng ký ${v}</h1></div>
-<p class="upd">Cập nhật: ${DATE}</p>
+<p class="upd">Cập nhật: ${DATE} · Ban biên tập Có Tiền Ngay 30s${PC[o.id] ? ` · Nguồn: website chính thức ${PC[o.id].site}` : ''}</p>
 <p class="lead">${s.about}</p>
 ${o.note ? `<p class="cnote">💬 ${o.note}</p>` : ''}
 <div class="tags" style="margin-top:12px">${(o.tags || []).map(x => `<span class="tag">${x}</span>`).join('')}</div>
 <div class="cta-row">${applyA(o, '', 'trang_app', T.m_go.replace('{n}', esc(s.short || b)))}<a class="btn btn-ghost" href="#huong-dan">Xem các bước</a></div>
+${toc(o)}
 ${guideHTML(o)}
 <div class="note">⚠ ${T.warn}</div>
 <div class="cta-row">${applyA(o, '', 'trang_app_cuoi', T.m_go.replace('{n}', esc(s.short || b)))}</div>
-<h2>Câu hỏi thường gặp về ${esc(b)}</h2><div class="faq">${faqHTML(faq)}</div>
+<h2 id="faq">Câu hỏi thường gặp về ${esc(b)}</h2><div class="faq">${faqHTML(faq)}</div>
 ${rel.length ? `<h2>Có thể bạn quan tâm</h2><div class="grid">${rel.map(x => card(x, 'lien_quan')).join('')}</div>` : ''}`;
   const ab = strip(s.about), desc = ab.length <= 158 ? ab : ab.slice(0, 155).replace(/[\s,;:–-]+\S*$/, '') + '…';
   write(s.slug, layout({

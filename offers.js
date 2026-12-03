@@ -40,22 +40,63 @@ window.OFFERS = [
      "<b>Phí tất toán trước hạn</b> (trả trước tối thiểu 2 triệu đồng): 5% số tiền trả trước nếu tất toán trong 12 tháng đầu, 3% từ tháng 13 đến 24, 1% sau 24 tháng.",
      "<b>Tất toán trên app VPBank NEO:</b> Khoản vay → chọn khoản vay → Quản lý → Tất toán → nhập thông tin theo yêu cầu."]
    }},
-  /* ---- MoneyCat: vay nhỏ online (Leadsmatcher/Crezu) — vị trí 1 ---- */
+  /* ---- MoneyCat (Crezu) — vị trí 1; thông tin tóm tắt từ money-cat.net (12/2026) ---- */
   {id:178,name:"MoneyCat (Top 1 dễ duyệt)",cc:"VN",from:"VN",pin:true,top:1,
-   note:"Con này nhận nợ xấu, vay được từ 500k - 5tr, duyệt lẹ lắm",
+   note:"Con này nhận nợ xấu, vay được từ 500k - 10tr, duyệt lẹ lắm",
    logo:"moneycat",
    epc:0,link:"https://track.crezu.net/click?pid=8527&offer_id=178",
-   tags:["Vay 500k – 5 triệu","Nhận nợ xấu","Đăng ký online"],
+   tags:["500k – 10 triệu","0% lãi khách mới*","Nợ xấu vẫn nộp hồ sơ","Giải ngân 24/7"],
    guide:{
-    info:[["Hạn mức vay","500.000đ – 5 triệu"],["Hồ sơ","Nhận cả khách hàng nợ xấu"],["Hình thức","Đăng ký 100% online"]]
+    info:[["Hạn mức vay","500.000đ – 10.000.000đ"],["Kỳ hạn","91 – 182 ngày, trả góp"],["Lãi suất","Do đối tác giải ngân quy định (ví dụ 18%/năm) + phí tư vấn, phí dịch vụ"],["Khách hàng mới","Ưu đãi 0% lãi suất*"],["Giải ngân","Nhanh nhất khoảng 5 phút, 24/7"],["Hotline","028 8889 9778 (8h – 18h T2 – T7, 8h – 17h CN)"]],
+    req:["Tuổi từ 22 đến 60","Sinh sống tại Việt Nam (mọi tỉnh thành)","CCCD còn hiệu lực","Có thu nhập ổn định","Số điện thoại và email đang dùng","Tài khoản ngân hàng chính chủ"],
+    steps:[
+     ["Chọn số tiền","Bấm nút Đăng ký trên thẻ này. Kéo thanh chọn số tiền (500k – 10 triệu), xem ngay số tiền phải trả và ngày thanh toán."],
+     ["Điền thông tin liên hệ","Họ tên đúng theo CCCD, số điện thoại và email, rồi bấm \"Đăng ký ngay\"."],
+     ["Hoàn thiện hồ sơ","Khai thông tin cá nhân, công việc, thu nhập và địa chỉ đúng thực tế."],
+     ["Xác minh eKYC và OTP","Chụp CCCD, xác thực khuôn mặt và nhập mã OTP gửi về điện thoại."],
+     ["Xem kết quả và ký hợp đồng","Khi được duyệt, đọc kỹ số tiền, lãi, phí tư vấn, phí dịch vụ và lịch trả rồi ký hợp đồng online. Số tiền duyệt có thể thấp hơn số bạn yêu cầu."],
+     ["Nhận tiền và theo dõi","Tiền chuyển vào tài khoản ngân hàng. Bạn tra cứu lịch thanh toán ngay trên web hoặc app MoneyCat."]
+    ],
+    table:{title:"Ví dụ chi phí thực tế (theo trang MoneyCat)",
+     head:["Khoản mục","Số tiền"],
+     rows:[["Số tiền vay","4.000.000đ"],["Kỳ hạn","4 tháng (trả 4 kỳ)"],["Tiền lãi (18%/năm, dư nợ giảm dần)","≈151.117đ"],["Phí tư vấn","585.000đ"],["Phí dịch vụ","630.000đ"],["<b>Tổng phải trả</b>","<b>≈5.366.117đ</b> (≈1,34 triệu/tháng)"]],
+     note:"Phí tư vấn và phí dịch vụ chiếm phần lớn chi phí: tổng chi phí ≈1,37 triệu cho khoản vay 4 triệu trong 4 tháng. Lãi, phí có thể thay đổi theo thời điểm đăng ký và kết quả đánh giá tín dụng. *Ưu đãi 0% áp dụng theo chương trình cho khách hàng mới."},
+    notesTitle:"Lưu ý trước khi vay",
+    notes:[
+     "<b>Nhìn tổng số tiền phải trả, không chỉ lãi suất.</b> Lãi 18%/năm nghe thấp, nhưng cộng phí tư vấn và phí dịch vụ thì chi phí thực tế cao hơn nhiều.",
+     "MoneyCat là nền tảng kết nối; khoản vay do <b>đối tác giải ngân</b> cung cấp. Thông tin công ty ghi trên website: Công ty TNHH Dịch vụ Cầm đồ Anh Tú (Quận 8, TP.HCM).",
+     "Trả nợ bằng chuyển khoản ngân hàng hoặc ví MoMo theo đúng thông tin trong hợp đồng. Không chuyển tiền cho tài khoản cá nhân lạ.",
+     "Có nợ xấu vẫn nộp được hồ sơ, nhưng thời gian duyệt có thể lâu hơn và cần cung cấp thêm thông tin.",
+     "Nếu cài app, chỉ tải từ trang chính thức money-cat.net."
+    ]
    }},
-  /* ---- VayVnd — vị trí 2 ---- */
+  /* ---- VayVnd (Crezu) — vị trí 2; thông tin tóm tắt từ vayvnd.net (12/2026) ---- */
   {id:187,name:"VayVnd (Top 2 dễ duyệt)",cc:"VN",from:"VN",pin:true,top:2,
    note:"Con này siêu dễ, duyệt lần đầu có thể được 5 - 15tr",
    logo:"vayvnd",epc:0.1297,link:"https://track.crezu.net/click?pid=8527&offer_id=187",
-   tags:["Lần đầu 5 – 15 triệu","Dễ duyệt","Đăng ký online"],
+   tags:["1 – 15 triệu","Đăng ký 1 lần, nhiều nhà đầu tư","Hủy trong 24h miễn phí","Giải ngân trong ngày"],
    guide:{
-    info:[["Khoản vay lần đầu","Có thể được 5 – 15 triệu"],["Hình thức","Đăng ký 100% online"]]
+    info:[["Số tiền","1.000.000đ – 15.000.000đ"],["Kỳ hạn","Từ 61 – 90 ngày, có thể tất toán sớm"],["Lãi suất (APR)","Tối đa 20%/năm + phí tư vấn, phí phần mềm"],["Giải ngân","Nhiều hồ sơ nhận tiền trong khoảng 5 phút sau khi duyệt"],["Quyền hủy","Hủy và hoàn trả trong 24 giờ sau giải ngân, không lãi phí"],["CSKH","1900 98 89 54 (8h – 21h T2 – T7, 8h – 17h CN)"]],
+    req:["Từ 18 tuổi trở lên","CCCD còn hiệu lực, ảnh chụp rõ 2 mặt","Tài khoản ngân hàng chính chủ","Số điện thoại đang dùng để nhận OTP","Thông tin cá nhân chính xác theo giấy tờ","Có thể được yêu cầu thêm sao kê lương, hợp đồng lao động hoặc bằng lái"],
+    steps:[
+     ["Điền thông tin vay","Bấm nút Đăng ký trên thẻ này. Chọn số tiền cần vay, nhập số điện thoại và thông tin cơ bản."],
+     ["Xác minh hồ sơ","Nhập OTP, chụp CCCD 2 mặt. Hệ thống xác minh online và gửi hồ sơ đến nhiều nhà đầu tư cùng lúc."],
+     ["Xem đề xuất và ký hợp đồng","Đọc kỹ số tiền được duyệt, lãi, phí tư vấn, phí phần mềm và tổng số tiền phải trả trước khi ký."],
+     ["Nhận tiền","Tiền chuyển vào tài khoản ngân hàng hoặc ví điện tử. Đổi ý thì có thể hủy, hoàn trả trong 24 giờ mà không mất lãi phí."]
+    ],
+    table:{title:"Ví dụ chi phí thực tế (theo trang VayVnd)",
+     head:["Khoản mục","Số tiền"],
+     rows:[["Số tiền vay","2.000.000đ"],["Thời gian vay","90 ngày"],["Phí tư vấn","320.000đ"],["Phí truy cập phần mềm","370.000đ"],["Tiền lãi (18%/năm)","≈61.000 – 88.770đ"],["<b>Tổng phải trả</b>","<b>≈2.751.000 – 2.778.770đ</b>"]],
+     note:"Trang VayVnd đưa ra hai ví dụ với tiền lãi hơi khác nhau. Phí tư vấn và phí phần mềm (690.000đ) là phần chi phí lớn nhất. Phí, lãi thay đổi theo thời điểm đăng ký và điểm tín dụng."},
+    hours:["Các gói vay tham khảo",["Cơ bản: 300.000đ – 2 triệu","Từ 61 ngày, có thể tất toán sau 7 – 14 ngày"],["Linh hoạt: 2 – 5 triệu","Từ 61 ngày, có thể tất toán sau 15 – 30 ngày"],["Mở rộng: 5 – 10 triệu","Từ 61 ngày, có thể tất toán sau 30 – 90 ngày"]],
+    notesTitle:"Lưu ý trước khi vay",
+    notes:[
+     "VayVnd là <b>nền tảng trung gian</b> do Công ty TNHH Flexio vận hành (MST 3703369156). Khoản vay do các đối tác, nhà đầu tư cấp; VayVnd không trực tiếp cho vay.",
+     "<b>Tận dụng quyền hủy 24 giờ:</b> nếu thấy tổng chi phí cao hơn dự tính, bạn có thể hủy và hoàn trả trong 24 giờ sau giải ngân mà không mất lãi phí (theo hợp đồng).",
+     "Khoản vay đầu thường ở mức thấp; hạn mức cao hơn tùy hồ sơ và lịch sử trả nợ.",
+     "Có nợ xấu vẫn được xem xét nhưng hạn mức thường thấp.",
+     "Chỉ thanh toán theo hướng dẫn chính thức trên vayvnd.net."
+    ]
    }},
   /* ---- MoneyVeo (GoodAff) — vị trí 3 ---- */
   {id:"moneyveo",name:"Money Veo (Top 3 dễ duyệt)",cc:"VN",from:"VN",pin:true,top:3,

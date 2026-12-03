@@ -28,8 +28,8 @@ a{color:inherit;text-decoration:none}
 body.loading main,body.loading header{opacity:0}
 main,header{transition:opacity .4s}
 
-nav{position:sticky;top:0;z-index:50;background:rgba(7,7,10,.8);backdrop-filter:blur(14px);border-bottom:1px solid rgba(212,175,55,.15)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+body>nav{position:sticky;top:0;z-index:50;background:rgba(7,7,10,.8);backdrop-filter:blur(14px);border-bottom:1px solid rgba(212,175,55,.15)}
+body>nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem}
 .logo-mark{width:38px;height:38px;border-radius:10px;background:var(--grad);display:grid;place-items:center;color:#111;font-family:'Be Vietnam Pro',sans-serif;font-weight:800;font-size:.95rem;letter-spacing:-.5px;box-shadow:0 0 24px rgba(212,175,55,.35)}
 .nav-links{display:flex;gap:28px;font-size:.95rem;color:var(--muted)}
@@ -193,6 +193,10 @@ footer{border-top:1px solid rgba(212,175,55,.15);padding:50px 0 30px;background:
 .posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:10px}
 .post{display:block;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--card);text-decoration:none!important;transition:.2s}.post:hover{border-color:var(--gold)}
 .post small{display:block;color:var(--muted);font-size:.76rem;margin-bottom:4px}.post b{display:block;color:var(--text);margin-bottom:6px;line-height:1.35}.post span{display:block;color:var(--muted);font-size:.85rem;line-height:1.5}
+.page [id]{scroll-margin-top:84px}
+.toc{margin:22px 0 6px;padding:16px 20px;border-radius:14px;border:1px solid var(--line);background:var(--card)}.toc b{color:var(--gold2);font-size:.92rem}.toc ol{margin:8px 0 0 20px;color:var(--muted);font-size:.9rem;line-height:1.9}.toc a{color:var(--text)!important;text-decoration:none!important}.toc a:hover{color:var(--gold2)!important}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pc>div{padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line)}.pc h3{font-size:.98rem;margin-bottom:8px}.pc ul{margin-left:18px;color:#d9d4c2;font-size:.9rem;line-height:1.6}.pc .pro{border-color:rgba(80,200,120,.35)}.pc .con{border-color:rgba(230,90,90,.35)}
+@media(max-width:620px){.pc{grid-template-columns:1fr}}
 .topics{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
 .topics a{font-size:.82rem;padding:6px 14px;border-radius:999px;border:1px solid rgba(212,175,55,.4);color:var(--gold2);background:rgba(212,175,55,.05)}
 .topics a:hover{background:rgba(212,175,55,.15)}
@@ -254,12 +258,12 @@ gtag('js',new Date());gtag('config','G-57MC072XZZ');
   </label>
   <div class="grid" id="grid"><!--B:cards--><div class="card pin" data-id="178">
     <div class="card-top"><div class="lg"><img src="/logos/moneycat.png" alt="Logo MoneyCat" loading="lazy"></div><div><h3>MoneyCat (Top 1 dễ duyệt)</h3></div></div>
-    <p class="cnote">💬 Con này nhận nợ xấu, vay được từ 500k - 5tr, duyệt lẹ lắm</p>
-    <div class="tags"><span class="tag">Vay 500k – 5 triệu</span><span class="tag">Nhận nợ xấu</span><span class="tag">Đăng ký online</span></div>
+    <p class="cnote">💬 Con này nhận nợ xấu, vay được từ 500k - 10tr, duyệt lẹ lắm</p>
+    <div class="tags"><span class="tag">500k – 10 triệu</span><span class="tag">0% lãi khách mới*</span><span class="tag">Nợ xấu vẫn nộp hồ sơ</span><span class="tag">Giải ngân 24/7</span></div>
     <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/moneycat/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="178" data-name="MoneyCat (Top 1 dễ duyệt)" data-pos="the" href="https://track.crezu.net/click?pid=8527&amp;offer_id=178" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="187">
     <div class="card-top"><div class="lg"><img src="/logos/vayvnd.png" alt="Logo VayVnd" loading="lazy"></div><div><h3>VayVnd (Top 2 dễ duyệt)</h3></div></div>
     <p class="cnote">💬 Con này siêu dễ, duyệt lần đầu có thể được 5 - 15tr</p>
-    <div class="tags"><span class="tag">Lần đầu 5 – 15 triệu</span><span class="tag">Dễ duyệt</span><span class="tag">Đăng ký online</span></div>
+    <div class="tags"><span class="tag">1 – 15 triệu</span><span class="tag">Đăng ký 1 lần, nhiều nhà đầu tư</span><span class="tag">Hủy trong 24h miễn phí</span><span class="tag">Giải ngân trong ngày</span></div>
     <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/vayvnd/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="187" data-name="VayVnd (Top 2 dễ duyệt)" data-pos="the" href="https://track.crezu.net/click?pid=8527&amp;offer_id=187" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="moneyveo">
     <div class="card-top"><div class="lg"><img src="/logos/moneyveo.png" alt="Logo Money Veo" loading="lazy"></div><div><h3>Money Veo (Top 3 dễ duyệt)</h3></div></div>
     <p class="cnote">💬 Nên đăng ký đầu tiên, dễ duyệt nhất trong các app. Dạng web nên không bị cày danh bạ, cứ yên tâm thôiii. App đang đông người đăng ký nên OTP chậm, mọi người kiên nhẫn chờ, đừng thoát app kẻo tạch hồ sơ nha</p>
@@ -339,7 +343,7 @@ gtag('js',new Date());gtag('config','G-57MC072XZZ');
 
 <div class="modal" id="modal"><div class="modal-box" id="mbox"></div></div>
 
-<script src="offers.js?v=22"></script>
+<script src="offers.js?v=23"></script>
 <script src="i18n.js?v=4"></script>
 <script src="seo.js?v=1"></script>
 <script>

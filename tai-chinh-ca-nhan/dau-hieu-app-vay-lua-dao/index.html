@@ -13,6 +13,7 @@
 <meta property="og:description" content="Cách nhận biết app vay lừa đảo: đòi phí trước, yêu cầu OTP, lãi không công khai, đe dọa đòi nợ… 7 dấu hiệu cần tránh và cách xử lý khi lỡ bị lừa.">
 <meta property="og:locale" content="vi_VN">
 <meta name="theme-color" content="#07070a">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f9e29c'/%3E%3Cstop offset='.5' stop-color='%23d4af37'/%3E%3Cstop offset='1' stop-color='%23a8841f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='24' text-anchor='middle' fill='%23111'%3E30s%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
@@ -28,8 +29,8 @@ a{color:inherit;text-decoration:none}
 body.loading main,body.loading header{opacity:0}
 main,header{transition:opacity .4s}
 
-nav{position:sticky;top:0;z-index:50;background:rgba(7,7,10,.8);backdrop-filter:blur(14px);border-bottom:1px solid rgba(212,175,55,.15)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+body>nav{position:sticky;top:0;z-index:50;background:rgba(7,7,10,.8);backdrop-filter:blur(14px);border-bottom:1px solid rgba(212,175,55,.15)}
+body>nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem}
 .logo-mark{width:38px;height:38px;border-radius:10px;background:var(--grad);display:grid;place-items:center;color:#111;font-family:'Be Vietnam Pro',sans-serif;font-weight:800;font-size:.95rem;letter-spacing:-.5px;box-shadow:0 0 24px rgba(212,175,55,.35)}
 .nav-links{display:flex;gap:28px;font-size:.95rem;color:var(--muted)}
@@ -193,6 +194,10 @@ footer{border-top:1px solid rgba(212,175,55,.15);padding:50px 0 30px;background:
 .posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:10px}
 .post{display:block;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--card);text-decoration:none!important;transition:.2s}.post:hover{border-color:var(--gold)}
 .post small{display:block;color:var(--muted);font-size:.76rem;margin-bottom:4px}.post b{display:block;color:var(--text);margin-bottom:6px;line-height:1.35}.post span{display:block;color:var(--muted);font-size:.85rem;line-height:1.5}
+.page [id]{scroll-margin-top:84px}
+.toc{margin:22px 0 6px;padding:16px 20px;border-radius:14px;border:1px solid var(--line);background:var(--card)}.toc b{color:var(--gold2);font-size:.92rem}.toc ol{margin:8px 0 0 20px;color:var(--muted);font-size:.9rem;line-height:1.9}.toc a{color:var(--text)!important;text-decoration:none!important}.toc a:hover{color:var(--gold2)!important}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pc>div{padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line)}.pc h3{font-size:.98rem;margin-bottom:8px}.pc ul{margin-left:18px;color:#d9d4c2;font-size:.9rem;line-height:1.6}.pc .pro{border-color:rgba(80,200,120,.35)}.pc .con{border-color:rgba(230,90,90,.35)}
+@media(max-width:620px){.pc{grid-template-columns:1fr}}
 .topics{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
 .topics a{font-size:.82rem;padding:6px 14px;border-radius:999px;border:1px solid rgba(212,175,55,.4);color:var(--gold2);background:rgba(212,175,55,.05)}
 .topics a:hover{background:rgba(212,175,55,.15)}
