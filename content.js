@@ -395,5 +395,59 @@ window.POSTS = [
   ["Sinh viên 18 tuổi có vay online được không?","Một số nơi nhận từ 18 tuổi như VayVnd, TNEX. Nhiều nơi khác yêu cầu từ 20 – 22 tuổi. Hồ sơ vẫn cần CCCD, tài khoản ngân hàng chính chủ và thông tin thu nhập."],
   ["Sinh viên nên vay ở đâu lãi thấp nhất?","Chương trình tín dụng ưu đãi cho học sinh, sinh viên qua Ngân hàng Chính sách xã hội có lãi thấp nhất. Vay online luôn đắt hơn nhiều."],
   ["Sinh viên không có thu nhập có vay được không?","Rất khó và không nên. Nếu vay, chỉ vay số nhỏ khi có nguồn trả rõ ràng, và ưu tiên nơi không yêu cầu chứng minh thu nhập."]]
+},
+{
+ slug:"vay-tien-nhan-tien-trong-ngay", date:"2026-12-04",
+ title:"Vay Tiền Online Nhận Tiền Trong Ngày: Nơi Nào Nhanh Nhất, Giờ Nào Nên Đăng Ký",
+ desc:"Cần tiền gấp hôm nay? So sánh thời gian giải ngân của các app và ngân hàng (từ 3 phút đến 24 giờ), khung giờ nên đăng ký và 6 mẹo để nhận tiền nhanh nhất.",
+ h1:"Vay tiền online nhận tiền trong ngày: nơi nào nhanh nhất?",
+ lead:"Khi cần tiền gấp, điều quan trọng nhất là <b>thời gian từ lúc đăng ký đến lúc tiền về tài khoản</b>. Tùy nơi, con số này có thể từ vài phút đến 24 giờ. Đăng ký <b>đúng giờ</b> và <b>chuẩn bị sẵn hồ sơ</b> giúp bạn nhận tiền nhanh hơn đáng kể.",
+ body:`<h2>Thời gian giải ngân của từng nơi</h2>
+<div class="gtable"><table><thead><tr><th>Nơi vay</th><th>Thời gian (theo công bố)</th><th>Ghi chú</th></tr></thead><tbody>
+<tr><td><a href="/max-vib/">MAX by VIB</a></td><td>Khoảng 3 phút</td><td>Vay nhanh đến 30 triệu, cần cài app</td></tr>
+<tr><td><a href="/moneycat/">MoneyCat</a></td><td>Nhanh nhất khoảng 5 phút, 24/7</td><td>Chú ý phí tư vấn, phí dịch vụ</td></tr>
+<tr><td><a href="/vayvnd/">VayVnd</a></td><td>Nhiều hồ sơ khoảng 5 phút sau khi duyệt</td><td>Hủy trong 24h không mất phí</td></tr>
+<tr><td><a href="/tnex/">TNEX</a></td><td>Duyệt và giải ngân khoảng 30 phút</td><td>Không cần chứng minh thu nhập</td></tr>
+<tr><td><a href="/vay-xanh/">Vay Xanh</a></td><td>15 phút – 24 giờ</td><td>Nhận về ATM hoặc ví MoMo</td></tr>
+<tr><td><a href="/credy/">Credy</a></td><td>Duyệt trước 15h có thể nhận trong ngày</td><td>Gửi chiều thứ Bảy thường nhận sáng thứ Hai</td></tr>
+<tr><td><a href="/vpbank-vay-tin-chap/">VPBank vay tín chấp</a></td><td>Giải ngân T2 – T6: 7:00 – 19:50, T7: 7:00 – 14:00</td><td>Khách mới cần gọi video xác minh</td></tr>
+</tbody></table></div>
+<p class="gnote">Thời gian thực tế tùy hồ sơ, giờ đăng ký và hệ thống ngân hàng nhận tiền. \"Duyệt nhanh\" không có nghĩa là chắc chắn được duyệt.</p>
+{LIST:maxvib,178,187,tnex}
+<h2>Đăng ký giờ nào để nhận tiền nhanh nhất?</h2>
+<ul class="gnotes"><li><b>Sáng đến đầu giờ chiều ngày thường</b> (khoảng 8h – 15h, thứ Hai đến thứ Sáu) là lúc nhanh nhất: bộ phận xét duyệt và hệ thống ngân hàng đều hoạt động.</li><li><b>Tối muộn, cuối tuần, ngày lễ</b>: một số nơi vẫn duyệt tự động, nhưng bước gọi xác minh hoặc chuyển tiền có thể dời sang ngày làm việc tiếp theo.</li><li>Với ngân hàng, xem kỹ <b>khung giờ gọi video và giải ngân</b> (ví dụ VPBank).</li></ul>
+<h2>6 mẹo để tiền về nhanh</h2>
+<ul class="gnotes"><li><b>Chuẩn bị sẵn</b> CCCD gắn chip, số tài khoản ngân hàng chính chủ, thông tin công việc và người tham chiếu trước khi bắt đầu.</li><li><b>Chụp CCCD và selfie rõ nét</b> ngay lần đầu: chụp lại nhiều lần có thể bị tạm khóa vài giờ.</li><li><b>Tên tài khoản ngân hàng phải trùng tên trên CCCD</b>, nếu không tiền sẽ bị trả về.</li><li><b>Nghe máy</b> khi có cuộc gọi xác minh; giữ điện thoại có sóng, đủ pin.</li><li><b>Không thoát trang</b> khi đang chờ OTP hoặc đang ký hợp đồng.</li><li>Có thể đăng ký <b>2 – 3 nơi</b> cùng lúc để tăng cơ hội, nhưng chỉ nhận khoản bạn trả được.</li></ul>
+<h2>Cẩn thận \"giải ngân ngay sau khi đóng phí\"</h2>
+<p>Không đơn vị hợp pháp nào bắt bạn chuyển phí trước để \"mở khóa giải ngân\". Gặp yêu cầu này là lừa đảo, xem <a href="/tai-chinh-ca-nhan/dau-hieu-app-vay-lua-dao/">7 dấu hiệu app vay lừa đảo</a>.</p>`,
+ faq:[
+  ["Vay online bao lâu có tiền?","Tùy nơi: nhanh nhất khoảng 3 – 5 phút (MAX by VIB, MoneyCat), phổ biến từ 15 phút đến vài giờ, chậm nhất khoảng 24 giờ hoặc sang ngày làm việc tiếp theo nếu đăng ký vào cuối tuần, ngày lễ."],
+  ["Vay buổi tối có nhận tiền ngay không?","Một số nơi duyệt và giải ngân tự động 24/7, nhưng nhiều nơi cần xác minh hoặc chuyển khoản trong giờ làm việc. Đăng ký sáng ngày thường thường nhanh nhất."],
+  ["Vì sao đã duyệt mà chưa nhận được tiền?","Thường do tên tài khoản không khớp CCCD, sai số tài khoản, ngân hàng nhận đang bảo trì hoặc đăng ký ngoài giờ. Hãy kiểm tra thông tin và liên hệ tổng đài chính thức của bên cho vay."]]
+},
+{
+ slug:"cach-tang-han-muc-vay", date:"2026-12-04",
+ title:"Vì Sao Khoản Vay Đầu Thấp? 7 Cách Tăng Hạn Mức Vay Online",
+ desc:"Đăng ký 10 triệu nhưng chỉ được duyệt 1 – 2 triệu? Lý do khoản vay đầu thường thấp và 7 cách tăng hạn mức ở lần vay sau: trả đúng hạn, khai đúng thu nhập, giữ CIC tốt.",
+ h1:"Vì sao khoản vay đầu thấp? 7 cách tăng hạn mức vay",
+ lead:"Nhiều người chọn vay 10 – 15 triệu nhưng chỉ được duyệt 1 – 3 triệu ở lần đầu. Điều này rất phổ biến: bên cho vay <b>chưa có lịch sử trả nợ của bạn</b> nên cho vay thử số nhỏ. Tin tốt là hạn mức thường <b>tăng dần</b> nếu bạn trả đúng hạn.",
+ body:`<h2>Vì sao khoản vay đầu thường thấp?</h2>
+<ul class="gnotes"><li>Bên cho vay chưa biết thói quen trả nợ của bạn.</li><li>Hồ sơ online chủ yếu dựa vào thông tin bạn khai, ít giấy tờ chứng minh.</li><li>Nhiều nơi nói rõ số tiền duyệt <b>có thể thấp hơn</b> số bạn chọn, ví dụ <a href="/moneycat/">MoneyCat</a>, <a href="/vayvnd/">VayVnd</a>.</li></ul>
+<h2>7 cách tăng hạn mức</h2>
+<ol class="timeline">
+<li><span class="n">1</span><h3 style="font-size:1rem">Trả đúng hạn hoặc trả sớm</h3><p>Đây là yếu tố quan trọng nhất. Ví dụ <a href="/money-veo/">Money Veo</a> khuyên thanh toán đúng hoặc trước hạn để được nâng hạn mức; <a href="/credy/">Credy</a> có chương trình khách hàng thân thiết, trả đúng hạn có thể được vay thêm lần sau.</p></li>
+<li><span class="n">2</span><h3 style="font-size:1rem">Vay lại tại cùng một nơi</h3><p>Khách hàng cũ có lịch sử tốt thường được ưu tiên hạn mức cao hơn và ưu đãi phí. <a href="/vay-xanh/">Vay Xanh</a> miễn phí dịch vụ cho khoản vay lại nếu tất toán trong 2 ngày đầu.</p></li>
+<li><span class="n">3</span><h3 style="font-size:1rem">Khai đầy đủ, đúng thông tin công việc và thu nhập</h3><p>Hồ sơ thiếu thông tin thường bị xếp hạn mức thấp nhất. Khai đúng thực tế, không thổi phồng.</p></li>
+<li><span class="n">4</span><h3 style="font-size:1rem">Giữ lịch sử tín dụng CIC sạch</h3><p>Không để khoản nào quá hạn, kể cả thẻ tín dụng, trả góp điện thoại. <a href="/tai-chinh-ca-nhan/tra-cuu-no-xau-cic/">Tra cứu CIC</a> định kỳ.</p></li>
+<li><span class="n">5</span><h3 style="font-size:1rem">Không vay quá nhiều nơi cùng lúc</h3><p>Đang có nhiều khoản vay chưa trả khiến bên cho vay đánh giá rủi ro cao hơn và giảm hạn mức.</p></li>
+<li><span class="n">6</span><h3 style="font-size:1rem">Dùng tài khoản ngân hàng, số điện thoại chính chủ lâu năm</h3><p>Thông tin ổn định giúp hồ sơ được chấm điểm tốt hơn.</p></li>
+<li><span class="n">7</span><h3 style="font-size:1rem">Cần số tiền lớn: chuyển sang ngân hàng</h3><p>Nếu có thu nhập ổn định và không nợ xấu, <a href="/vay-ngan-hang/">vay ngân hàng</a> cho hạn mức cao hơn nhiều (ví dụ VPBank 10 – 100 triệu) với lãi thấp hơn app.</p></li>
+</ol>
+<h2>Không nên làm gì?</h2>
+<ul class="gnotes"><li>Không vay chỗ khác để trả đúng hạn chỗ này: nợ sẽ tăng nhanh.</li><li>Không trả phí cho dịch vụ \"nâng hạn mức\" hay \"đẩy hồ sơ\": đều là lừa đảo.</li><li>Không nhận khoản vay lớn hơn khả năng trả chỉ vì được duyệt.</li></ul>`,
+ faq:[
+  ["Vì sao đăng ký 10 triệu mà chỉ được duyệt 2 triệu?","Khoản vay đầu thường thấp vì bên cho vay chưa có lịch sử trả nợ của bạn. Trả đúng hạn khoản đầu là cách nhanh nhất để được nâng hạn mức."],
+  ["Bao lâu thì được tăng hạn mức?","Thường sau 1 – 2 khoản vay trả đúng hạn, tùy chính sách từng nơi."],
+  ["Trả nợ sớm có giúp tăng hạn mức không?","Có. Trả đúng hoặc trước hạn giúp cải thiện lịch sử tín dụng và được nhiều nơi ưu tiên khi xét hạn mức lần sau. Kiểm tra trước xem có phí trả trước hạn không."]]
 }
 ];
