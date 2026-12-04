@@ -114,7 +114,7 @@ ${body}
   <div class="disclaimer">${T.disc}</div>
   <div class="foot-bottom"><span>© ${now.getFullYear()} <a href="/">cotienngay30s.online</a></span><span>18+</span></div>
 </div></footer>
-<script src="/site.js?v=1"></script>
+<script src="/site.js?v=2"></script>
 </body>
 </html>
 `;
@@ -324,6 +324,10 @@ const MAN = path.join(ROOT, '.generated.json');
 const old = fs.existsSync(MAN) ? JSON.parse(fs.readFileSync(MAN, 'utf8')) : [];
 for (const d of old) if (!out.includes(d)) { fs.rmSync(path.join(ROOT, d), { recursive: true, force: true }); console.log('Đã xóa trang cũ /' + d + '/'); }
 fs.writeFileSync(MAN, JSON.stringify(out, null, 1));
+
+/* ---- danh sách id hợp lệ cho hàm đếm lượt bấm (api/click.js, api/stats.js) ---- */
+fs.mkdirSync(path.join(ROOT, 'api'), { recursive: true });
+fs.writeFileSync(path.join(ROOT, 'api', '_offers.json'), JSON.stringify(Object.fromEntries(LIST.map(o => [String(o.id), brand(o)])), null, 1));
 
 /* ---- sitemap ---- */
 const urls = ['/', ...P.map(p => `/${p.slug}/`), ...LIST.map(url), ...AMOUNTS.filter(m => m !== 5).map(amtUrl), ...POSTS.map(b => `/${BLOG}/${b.slug}/`), ...INFO.map(p => `/${p.slug}/`)];

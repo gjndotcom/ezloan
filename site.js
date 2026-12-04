@@ -1,8 +1,9 @@
-/* Dùng cho các trang con: ghi sự kiện bấm Đăng ký lên GA4 + thanh thông báo cookie (giống trang chủ) */
+/* Dùng cho các trang con: ghi sự kiện bấm Đăng ký lên GA4 và bộ đếm riêng (/api/click/) + thanh thông báo cookie (giống trang chủ) */
 (function(){
   document.addEventListener('click',function(e){
-    var a=e.target.closest&&e.target.closest('a[data-offer]'); if(!a||!window.gtag) return;
-    gtag('event','dang_ky_click',{offer_name:a.getAttribute('data-name'),offer_id:a.getAttribute('data-offer'),vi_tri:a.getAttribute('data-pos'),transport_type:'beacon'});
+    var a=e.target.closest&&e.target.closest('a[data-offer]'); if(!a) return;
+    try{ navigator.sendBeacon('/api/click/',new Blob([JSON.stringify({o:a.getAttribute('data-offer'),p:a.getAttribute('data-pos')})],{type:'text/plain'})); }catch(err){}
+    if(window.gtag) gtag('event','dang_ky_click',{offer_name:a.getAttribute('data-name'),offer_id:a.getAttribute('data-offer'),vi_tri:a.getAttribute('data-pos'),transport_type:'beacon'});
   });
   if(localStorage.getItem('ck')) return;
   var b=document.createElement('div'); b.className='ckbar';

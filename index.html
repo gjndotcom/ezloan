@@ -348,7 +348,7 @@ gtag('js',new Date());gtag('config','G-57MC072XZZ');
 
 <div class="modal" id="modal"><div class="modal-box" id="mbox"></div></div>
 
-<script src="offers.js?v=24"></script>
+<script src="offers.js?v=25"></script>
 <script src="i18n.js?v=4"></script>
 <script src="seo.js?v=1"></script>
 <script>
@@ -416,7 +416,8 @@ qClear.onclick=()=>{ q.value=''; renderOffers(); q.focus(); };
 /* GA4: mỗi lần bấm nút Đăng ký (trên thẻ hoặc trong hướng dẫn) gửi sự kiện dang_ky_click kèm tên đối tác */
 document.addEventListener('click',e=>{ const a=e.target.closest('a[data-offer]'); if(!a) return;
   const o=O.find(x=>String(x.id)===a.dataset.offer); if(!o) return;
-  gtag('event','dang_ky_click',{offer_name:o.name,offer_id:String(o.id),vi_tri:a.dataset.pos,transport_type:'beacon'}); });
+  gtag('event','dang_ky_click',{offer_name:o.name,offer_id:String(o.id),vi_tri:a.dataset.pos,transport_type:'beacon'});
+  try{ navigator.sendBeacon('/api/click/',new Blob([JSON.stringify({o:String(o.id),p:a.dataset.pos})],{type:'text/plain'})); }catch(err){} });
 renderStatic(); renderOffers();
 /* thông báo cookie (Nghị định 13/2023): mặc định bật thống kê, người xem có thể từ chối */
 if(!localStorage.getItem('ck')){ const b=document.createElement('div'); b.className='ckbar';
