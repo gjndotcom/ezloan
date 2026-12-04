@@ -345,5 +345,55 @@ window.POSTS = [
  faq:[
   ["Cash Space và Crezu có phải một công ty không?","Có. Cả hai là thương hiệu của Fininity OÜ (Estonia, số đăng ký 14523902), theo thông tin công khai trên website của họ."],
   ["Cash Space và Crezu có cho vay trực tiếp không?","Không. Cả hai chỉ là trang so sánh, kết nối bạn với các bên cho vay; hồ sơ và hợp đồng làm trên trang của bên cho vay."]]
+},
+{
+ slug:"app-vay-khong-doi-danh-ba", date:"2026-12-04",
+ title:"App Vay Tiền Không Đòi Danh Bạ: Lựa Chọn An Toàn Và Cách Kiểm Tra Quyền",
+ desc:"Sợ app vay đọc danh bạ rồi gọi làm phiền người thân? Danh sách nơi vay đăng ký trên web, không cần cài app, cách kiểm tra và thu hồi quyền danh bạ trên Android, iPhone.",
+ h1:"App vay tiền không đòi danh bạ: chọn nơi nào, kiểm tra thế nào?",
+ lead:"Nỗi lo lớn nhất khi vay online là bị <b>đọc danh bạ</b> rồi gọi điện làm phiền người thân, đồng nghiệp. Cách an toàn nhất là chọn nơi <b>đăng ký ngay trên web</b>, không cần cài app, và biết cách kiểm tra quyền mà ứng dụng xin trên điện thoại.",
+ body:`<h2>Vì sao app vay \"đen\" hay đòi danh bạ?</h2>
+<p>Các app cho vay nặng lãi thường xin quyền danh bạ, ảnh, tin nhắn để <b>gây áp lực đòi nợ</b>: nhắn tin, gọi điện cho người thân khi bạn trả chậm. Theo chính sách của Google Play, ứng dụng cho vay cá nhân không được phép truy cập danh bạ hay ảnh của người dùng. App nào vẫn đòi quyền này là dấu hiệu đáng ngờ.</p>
+<h2>Nơi vay đăng ký trên web, không cần cài app</h2>
+{LIST:moneyveo,1178,187,dong247,1011,412}
+<p class="gnote">Đăng ký trên trình duyệt thì website không thể đọc danh bạ trong điện thoại của bạn. <a href="/money-veo/">Money Veo</a> đăng ký hoàn toàn trên web; các trang so sánh như Dong247, Vay Mèo, Cash Space chuyển bạn sang trang của đối tác — hãy để ý nếu đối tác yêu cầu cài app.</p>
+<h2>Khác biệt giữa danh bạ và người tham chiếu</h2>
+<p>Nhiều nơi hợp pháp vẫn hỏi <b>1 – 2 người tham chiếu</b> (người thân, đồng nghiệp). Đây là thông tin bạn <b>tự nhập và tự chọn</b>, khác với việc app tự đọc toàn bộ danh bạ. Hãy báo trước cho người bạn ghi tên.</p>
+<h2>Cách kiểm tra và thu hồi quyền danh bạ</h2>
+<ul class="gnotes"><li><b>Android:</b> Cài đặt → Ứng dụng → chọn app → Quyền → Danh bạ → chọn <b>Không cho phép</b>. Làm tương tự với Ảnh, Tin nhắn, Vị trí nếu không cần.</li><li><b>iPhone:</b> Cài đặt → Quyền riêng tư & Bảo mật → Danh bạ → tắt app vay khỏi danh sách.</li><li>Trước khi cài, đọc mục <b>\"Quyền\"</b> hoặc <b>\"An toàn dữ liệu\"</b> trên CH Play / App Store.</li><li>Chỉ cài app từ cửa hàng chính thức, <b>không cài file .apk</b> do người lạ gửi.</li></ul>
+<h2>Lỡ bị app đọc danh bạ và làm phiền người thân?</h2>
+<ul class="gnotes"><li>Thu hồi quyền ngay theo hướng dẫn trên và gỡ app.</li><li>Lưu lại tin nhắn, cuộc gọi đe dọa làm bằng chứng.</li><li>Báo cho người thân không chuyển tiền hay cung cấp thông tin cho số lạ.</li><li>Trình báo công an nếu bị đe dọa, bôi nhọ. Xem thêm <a href="/tai-chinh-ca-nhan/dau-hieu-app-vay-lua-dao/">dấu hiệu app vay lừa đảo</a>.</li></ul>`,
+ faq:[
+  ["App vay nào không đòi danh bạ?","Cách chắc chắn nhất là chọn nơi đăng ký trên web như Money Veo hoặc các trang so sánh, vì trình duyệt không cho website đọc danh bạ. Với app, kiểm tra mục Quyền trước khi cài và từ chối quyền danh bạ."],
+  ["Từ chối quyền danh bạ có vay được không?","Với đơn vị hợp pháp thì có. Họ hỏi người tham chiếu do bạn tự nhập, không cần đọc toàn bộ danh bạ."],
+  ["App vay gọi điện cho người thân có vi phạm không?","Thu thập và dùng dữ liệu cá nhân của người khác mà không có sự đồng ý có thể vi phạm quy định bảo vệ dữ liệu cá nhân. Hãy lưu bằng chứng và trình báo cơ quan chức năng khi bị đe dọa, làm phiền."]]
+},
+{
+ slug:"vay-tien-cho-sinh-vien", date:"2026-12-04",
+ title:"Vay Tiền Cho Sinh Viên: Lựa Chọn An Toàn, Điều Kiện Và Lưu Ý",
+ desc:"Sinh viên cần tiền đóng học phí, sinh hoạt nên vay ở đâu? Vay ưu đãi Ngân hàng Chính sách xã hội, app vay nhận từ 18 tuổi, điều kiện, chi phí và cách tránh bẫy nợ.",
+ h1:"Vay tiền cho sinh viên: nên vay ở đâu cho an toàn?",
+ lead:"Sinh viên thường cần tiền gấp cho học phí, tiền trọ, laptop. Nhưng thu nhập chưa ổn định nên rất dễ rơi vào bẫy nợ nếu chọn sai nơi vay. Bài này xếp các lựa chọn theo thứ tự <b>nên ưu tiên</b>.",
+ body:`<h2>1. Ưu tiên: vay ưu đãi cho học sinh, sinh viên</h2>
+<p>Nhà nước có chương trình <b>tín dụng ưu đãi cho học sinh, sinh viên</b> có hoàn cảnh khó khăn, thực hiện qua <b>Ngân hàng Chính sách xã hội</b>. Lãi suất thấp hơn rất nhiều so với vay online, và thường được trả nợ sau khi ra trường. Hồ sơ làm qua gia đình tại địa phương (tổ tiết kiệm và vay vốn ở xã, phường). Hãy hỏi phòng công tác sinh viên của trường hoặc Ngân hàng Chính sách xã hội nơi gia đình cư trú để biết mức vay và điều kiện hiện hành.</p>
+<h2>2. Hỏi trường về học bổng, miễn giảm, trả học phí nhiều đợt</h2>
+<p>Nhiều trường cho <b>gia hạn hoặc chia nhỏ học phí</b>, có quỹ hỗ trợ sinh viên khó khăn. Đây là cách không tốn lãi.</p>
+<h2>3. Nếu cần vay online: chọn nơi nhận đúng độ tuổi</h2>
+<div class="gtable"><table><thead><tr><th>Nơi vay</th><th>Độ tuổi</th><th>Số tiền</th></tr></thead><tbody>
+<tr><td><a href="/vayvnd/">VayVnd</a></td><td>Từ 18</td><td>1 – 15 triệu</td></tr>
+<tr><td><a href="/tnex/">TNEX</a></td><td>18 – 50</td><td>Đến 30 triệu, không cần chứng minh thu nhập</td></tr>
+<tr><td><a href="/money-veo/">Money Veo</a></td><td>20 – 80</td><td>500k – 30 triệu</td></tr>
+<tr><td><a href="/moneycat/">MoneyCat</a>, <a href="/vay-xanh/">Vay Xanh</a></td><td>Từ 22</td><td>Không phù hợp đa số sinh viên năm 1 – 3</td></tr>
+</tbody></table></div>
+{LIST:187,tnex,moneyveo}
+<h2>Quy tắc vay an toàn cho sinh viên</h2>
+<ul class="gnotes"><li><b>Chỉ vay số nhỏ</b> và có nguồn trả rõ ràng (tiền gia đình gửi, lương làm thêm).</li><li>Xem <b>tổng số tiền phải trả</b> gồm cả phí: khoản 2 triệu có thể phải trả 2,7 – 2,8 triệu sau 3 tháng.</li><li><b>Không vay để mua sắm</b>, chơi game, đầu tư theo hội nhóm.</li><li><b>Không vay chỗ này trả chỗ kia</b>: đây là cách nợ tăng nhanh nhất.</li><li>Không cho bạn bè mượn CCCD, không đứng tên vay hộ.</li></ul>
+<h2>Cảnh giác các chiêu lừa nhắm vào sinh viên</h2>
+<ul class="gnotes"><li>\"Vay không cần giấy tờ, chỉ cần thẻ sinh viên\" kèm yêu cầu chuyển phí trước: lừa đảo.</li><li>Việc làm thêm online đòi nạp tiền để nhận nhiệm vụ: lừa đảo.</li><li>Người lạ mượn CCCD, tài khoản ngân hàng để \"nhận hộ tiền\": có thể khiến bạn liên quan đến hành vi phạm pháp.</li></ul>
+<p>Xem thêm <a href="/tai-chinh-ca-nhan/">kiến thức tài chính cá nhân</a> để lập ngân sách tháng và xây quỹ khẩn cấp nhỏ.</p>`,
+ faq:[
+  ["Sinh viên 18 tuổi có vay online được không?","Một số nơi nhận từ 18 tuổi như VayVnd, TNEX. Nhiều nơi khác yêu cầu từ 20 – 22 tuổi. Hồ sơ vẫn cần CCCD, tài khoản ngân hàng chính chủ và thông tin thu nhập."],
+  ["Sinh viên nên vay ở đâu lãi thấp nhất?","Chương trình tín dụng ưu đãi cho học sinh, sinh viên qua Ngân hàng Chính sách xã hội có lãi thấp nhất. Vay online luôn đắt hơn nhiều."],
+  ["Sinh viên không có thu nhập có vay được không?","Rất khó và không nên. Nếu vay, chỉ vay số nhỏ khi có nguồn trả rõ ràng, và ưu tiên nơi không yêu cầu chứng minh thu nhập."]]
 }
 ];

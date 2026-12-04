@@ -6,7 +6,8 @@
    - Chèn sẵn nội dung vào index.html (thẻ, FAQ, tiêu đề…) để Google đọc được mà không cần chạy JavaScript
    - Ghi sitemap.xml
    Chạy lại mỗi khi sửa offers.js, seo.js, pages.js hoặc i18n.js. */
-const fs = require('fs'), path = require('path'), vm = require('vm');
+const fs = require('fs'), path = require('path'), vm = require('vm'), crypto = require('crypto');
+const hash = t => crypto.createHash('md5').update(t).digest('hex').slice(0, 8);
 const ROOT = __dirname, SITE = 'https://www.cotienngay30s.online', NAME = 'Có Tiền Ngay 30s';
 
 const ctx = { window: {} }; vm.createContext(ctx);
@@ -59,7 +60,7 @@ const IDX = path.join(ROOT, 'index.html');
 let SRC = fs.readFileSync(IDX, 'utf8');
 const CSS = SRC.match(/<style>[\s\S]*?<\/style>/)[0];
 const ICON = SRC.match(/<link rel="icon"[^>]*>/)[0];
-const FONTS = SRC.match(/<link rel="preconnect"[^>]*>\s*<link href="https:\/\/fonts[^>]*>/)[0];
+const FONTS = SRC.match(/<!--fonts-->[\s\S]*?<!--\/fonts-->/)[0];
 const GA = SRC.slice(SRC.indexOf('<!-- Google Analytics'), SRC.indexOf('</head>'));
 
 const topicLinks = () => [`<a href="/">Vay app</a>`, ...P.map(p => `<a href="/${p.slug}/">${esc(p.nav)}</a>`)].join('');
@@ -114,7 +115,7 @@ ${body}
   <div class="disclaimer">${T.disc}</div>
   <div class="foot-bottom"><span>© ${now.getFullYear()} <a href="/">cotienngay30s.online</a></span><span>18+</span></div>
 </div></footer>
-<script src="/site.js?v=2"></script>
+<script src="/site.js?v=${hash(fs.readFileSync(path.join(ROOT, 'site.js'), 'utf8'))}"></script>
 </body>
 </html>
 `;
@@ -287,6 +288,21 @@ for (const m of AMOUNTS.filter(m => m !== 5)) {
   write(`vay-${m}-trieu`, layout({ title: `Vay ${m} Triệu Online: ${items.length} Nơi Cho Vay, Lãi Suất & Điều Kiện (${MY})`, desc: `Cần vay ${m} triệu gấp? So sánh ${items.length} app và ngân hàng cho vay ${m} triệu online: điều kiện, lãi suất, chi phí ước tính và cách đăng ký nhanh.`, canon: u, body, lds }));
 }
 
+/* ---- file JS gọn cho trang chủ (chỉ đối tác VN + tiếng Việt), tên kèm mã băm nội dung để trình duyệt tự tải bản mới ---- */
+const JSF = {
+  'offers.vn.js': `/* TẠO TỰ ĐỘNG bởi build.js từ offers.js — đừng sửa file này */
+window.OFFERS=${JSON.stringify(O)};
+window.COUNTRIES=${JSON.stringify({ VN: W.COUNTRIES.VN })};
+`,
+  'i18n.vi.js': `/* TẠO TỰ ĐỘNG bởi build.js từ i18n.js — đừng sửa file này */
+window.I18N=${JSON.stringify({ vi: T })};
+`,
+  'seo.vn.js': `/* TẠO TỰ ĐỘNG bởi build.js từ seo.js — đừng sửa file này */
+window.SEO=${JSON.stringify(Object.fromEntries(O.map(o => [o.id, { slug: S[o.id].slug }])))};
+`
+};
+for (const [f, t] of Object.entries(JSF)) fs.writeFileSync(path.join(ROOT, f), t);
+
 /* ---- trang chủ: chèn sẵn nội dung vào các khối <!--B:x-->…<!--/B:x--> ---- */
 const block = (name, html) => {
   const re = new RegExp(`<!--B:${name}-->[\\s\\S]*?<!--/B:${name}-->`);
@@ -301,6 +317,7 @@ block('req', T.req.map(r => `<li>${r.replace('{id}', 'CCCD')}</li>`).join(''));
 block('tips', T.tips.map(r => `<li>${r}</li>`).join(''));
 block('faq', faqHTML(T.faq));
 block('flinks', flinks());
+block('js', Object.entries(JSF).map(([f, t]) => `<script src="${f}?v=${hash(t)}"></script>`).join(''));
 SRC = SRC.replace(/(<(\w+)\b[^>]*\bdata-t="([^"]+)"[^>]*>)([^<]*)(<\/\2>)/g, (m, open, tag, key, _, close) => {
   const v = tget(key); return typeof v === 'string' ? open + esc(v) + close : m;
 });

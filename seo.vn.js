@@ -1,0 +1,2 @@
+/* TẠO TỰ ĐỘNG bởi build.js từ seo.js — đừng sửa file này */
+window.SEO={"178":{"slug":"moneycat"},"187":{"slug":"vayvnd"},"239":{"slug":"crezu"},"412":{"slug":"cashspace"},"1011":{"slug":"vaymeo"},"1178":{"slug":"vay-xanh"},"vpbank":{"slug":"vpbank-vay-tin-chap"},"moneyveo":{"slug":"money-veo"},"vpbankcard":{"slug":"vpbank-the-tin-dung"},"fecredit":{"slug":"fe-credit"},"tnex":{"slug":"tnex"},"maxvib":{"slug":"max-vib"},"credy":{"slug":"credy"},"dong247":{"slug":"dong247"}};
