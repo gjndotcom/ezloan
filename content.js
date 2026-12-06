@@ -449,5 +449,68 @@ window.POSTS = [
   ["Vì sao đăng ký 10 triệu mà chỉ được duyệt 2 triệu?","Khoản vay đầu thường thấp vì bên cho vay chưa có lịch sử trả nợ của bạn. Trả đúng hạn khoản đầu là cách nhanh nhất để được nâng hạn mức."],
   ["Bao lâu thì được tăng hạn mức?","Thường sau 1 – 2 khoản vay trả đúng hạn, tùy chính sách từng nơi."],
   ["Trả nợ sớm có giúp tăng hạn mức không?","Có. Trả đúng hoặc trước hạn giúp cải thiện lịch sử tín dụng và được nhiều nơi ưu tiên khi xét hạn mức lần sau. Kiểm tra trước xem có phí trả trước hạn không."]]
+},
+{slug:"vay-tien-ve-vi-momo-atm",
+ date:"2026-12-06",
+ title:"Vay Tiền Nhận Qua Ví MoMo Hay Về ATM? Lưu Ý Trước Khi Vay",
+ desc:"Muốn vay tiền nhận qua ví MoMo hay về thẻ ATM? Nơi nào cho chọn ví điện tử, vì sao cần tài khoản chính chủ, cách tránh lừa đảo và lỗi làm tiền về chậm.",
+ h1:"Vay tiền nhận qua ví MoMo hay về ATM: nên chọn cách nào?",
+ lead:"Phần lớn app vay online giải ngân về <b>tài khoản ngân hàng chính chủ</b> (thẻ ATM); chỉ một số nơi cho chọn thêm <b>ví điện tử như MoMo</b>. Dù nhận tiền qua đâu, tài khoản phải đứng tên bạn, và <b>không bao giờ chuyển phí trước</b> để được giải ngân.",
+ body:`<h2>Nhận tiền vay qua MoMo và qua ATM khác nhau thế nào?</h2>
+<p>"Về ATM" thực chất là tiền chuyển vào <b>tài khoản ngân hàng</b> gắn với thẻ ATM của bạn. "Về MoMo" là tiền chuyển vào <b>ví điện tử</b> đã liên kết với số điện thoại của bạn. Khoản vay, lãi và phí như nhau; chỉ khác nơi nhận tiền.</p>
+<div class="gtable"><table>
+<thead><tr><th>Tiêu chí</th><th>Tài khoản ngân hàng (ATM)</th><th>Ví điện tử (MoMo)</th></tr></thead>
+<tbody>
+<tr><td>Mức độ phổ biến</td><td>Gần như nơi nào cũng nhận</td><td>Chỉ một số nơi cho chọn</td></tr>
+<tr><td>Rút tiền mặt</td><td>Rút trực tiếp tại cây ATM</td><td>Phải chuyển về ngân hàng trước hoặc dùng để thanh toán</td></tr>
+<tr><td>Yêu cầu</td><td>Tài khoản đứng tên bạn</td><td>Ví đã xác thực, đứng tên bạn</td></tr>
+<tr><td>Phù hợp khi</td><td>Cần rút tiền mặt hoặc chuyển khoản lớn</td><td>Chi tiêu, thanh toán hóa đơn ngay trên điện thoại</td></tr>
+</tbody></table></div>
+<p class="gnote">Phí rút tiền, phí chuyển từ ví về ngân hàng (nếu có) do ngân hàng hoặc ví quy định và có thể thay đổi. Hãy xem biểu phí trong app của bạn.</p>
+<h2>Nơi nào cho chọn nhận tiền qua ví điện tử?</h2>
+<p>Theo thông tin công bố của từng đơn vị (chúng tôi tổng hợp trên trang đối tác):</p>
+<ul class="gnotes">
+<li><a href="/vay-xanh/">Vay Xanh</a>: khi điền hồ sơ có bước <b>chọn nơi nhận tiền</b> là thẻ ATM (tài khoản ngân hàng chính chủ) hoặc ví MoMo. Tiền về trong khoảng 15 phút đến 24 giờ nếu được duyệt.</li>
+<li><a href="/vayvnd/">VayVnd</a>: tiền chuyển vào tài khoản ngân hàng hoặc ví điện tử; có quyền hủy và hoàn trả trong 24 giờ sau giải ngân mà không mất lãi phí (theo hợp đồng).</li>
+<li><a href="/moneycat/">MoneyCat</a> và <a href="/money-veo/">Money Veo</a>: giải ngân về <b>tài khoản ngân hàng</b>. MoneyCat cho trả nợ bằng chuyển khoản hoặc ví MoMo theo thông tin trong hợp đồng.</li>
+<li><a href="/tnex/">TNEX</a>: khoản vay giải ngân trên app TNEX; tài khoản TNEX cho phép rút tiền, chuyển khoản 24/7.</li>
+</ul>
+<p>Danh sách hình thức nhận tiền có thể thay đổi. Hãy xem lại lựa chọn hiện có ngay ở bước điền hồ sơ.</p>
+{LIST:1178,187,178,moneyveo}
+<h2>Vì sao tài khoản nhận tiền phải chính chủ?</h2>
+<ul class="gnotes">
+<li>Bên cho vay đối chiếu <b>tên chủ tài khoản hoặc chủ ví</b> với họ tên trên CCCD. Không khớp thì hồ sơ thường bị treo hoặc bị từ chối.</li>
+<li>Dùng tài khoản của người khác vừa làm chậm giải ngân, vừa dễ phát sinh tranh chấp khi trả nợ.</li>
+<li>Ví MoMo nên được <b>xác thực đầy đủ</b> và liên kết ngân hàng trước khi vay, để nhận và chuyển tiền không bị giới hạn.</li>
+</ul>
+<h2>Các bước nhận tiền vay về MoMo hoặc ATM</h2>
+<ol class="timeline">
+<li><span class="n">1</span><h3 style="font-size:1rem">Chuẩn bị tài khoản</h3><p>Kiểm tra số tài khoản, tên ngân hàng, hoặc ví MoMo đã xác thực, đứng tên bạn và trùng số điện thoại đăng ký vay nếu có thể.</p></li>
+<li><span class="n">2</span><h3 style="font-size:1rem">Điền hồ sơ và chọn nơi nhận tiền</h3><p>Ở bước thông tin thanh toán, chọn ngân hàng hoặc ví điện tử (nếu nơi đó hỗ trợ). Nhập lại số tài khoản hai lần để chắc chắn đúng.</p></li>
+<li><span class="n">3</span><h3 style="font-size:1rem">Đọc kỹ hợp đồng trước khi ký</h3><p>Xem số tiền thực nhận, lãi, phí và <b>tổng số tiền phải trả</b>. Xem thêm <a href="/tai-chinh-ca-nhan/cach-tinh-lai-vay/">cách tính lãi vay</a>.</p></li>
+<li><span class="n">4</span><h3 style="font-size:1rem">Nhận tiền và lưu chứng từ</h3><p>Khi tiền về, chụp lại lịch sử giao dịch và lưu hợp đồng, lịch trả nợ để đối chiếu sau này.</p></li>
+</ol>
+<h2>Tiền chưa về: nguyên nhân hay gặp</h2>
+<ul class="gnotes">
+<li>Sai số tài khoản, sai tên ngân hàng hoặc tên chủ tài khoản không khớp CCCD.</li>
+<li>Ví điện tử chưa xác thực, bị giới hạn nhận tiền.</li>
+<li>Hồ sơ duyệt ngoài giờ làm việc hoặc cuối tuần (mỗi nơi có khung giờ giải ngân riêng). Xem thêm <a href="/tai-chinh-ca-nhan/vay-tien-nhan-tien-trong-ngay/">vay nhận tiền trong ngày</a>.</li>
+<li>Hồ sơ chưa ký hợp đồng điện tử hoặc chưa hoàn tất xác minh khuôn mặt.</li>
+</ul>
+<p>Khi chờ quá lâu, hãy liên hệ <b>hotline chính thức</b> ghi trên website của đơn vị, không liên hệ qua số lạ tự gọi đến.</p>
+<h2>Cảnh giác lừa đảo "vay qua MoMo"</h2>
+<p>Kẻ gian hay mạo danh với lời mời "vay nhanh qua MoMo, không cần thẩm định" rồi yêu cầu chuyển <b>phí hồ sơ, phí bảo hiểm, phí mở khóa khoản vay</b> trước. Đơn vị cho vay hợp pháp trừ phí (nếu có) theo hợp đồng, <b>không đòi bạn chuyển tiền trước khi giải ngân</b>.</p>
+<ul class="gnotes">
+<li>Không chuyển tiền vào ví hay tài khoản cá nhân tự xưng là nhân viên.</li>
+<li>Không cung cấp mã OTP, mật khẩu ví, mật khẩu ngân hàng cho bất kỳ ai.</li>
+<li>Không cài app vay ngoài App Store, CH Play hoặc website chính thức.</li>
+</ul>
+<p>Đọc thêm <a href="/tai-chinh-ca-nhan/dau-hieu-app-vay-lua-dao/">7 dấu hiệu app vay lừa đảo</a>.</p>
+<h2>Trả nợ: dùng kênh nào?</h2>
+<p>Trả nợ đúng kênh ghi trong hợp đồng hoặc trong tài khoản của bạn trên web/app chính thức: chuyển khoản ngân hàng, ví điện tử (nếu đơn vị hỗ trợ) hoặc tại quầy. Ghi đúng nội dung chuyển khoản theo hướng dẫn để khoản trả được ghi nhận. Vay là phải trả: hãy chỉ vay số tiền bạn chắc chắn trả được đúng hạn.</p>`,
+ faq:[
+  ["Có vay tiền nhận thẳng về ví MoMo được không?","Được ở một số nơi cho chọn ví điện tử khi điền hồ sơ, ví dụ Vay Xanh (ATM hoặc MoMo), VayVnd (ngân hàng hoặc ví điện tử). Phần lớn nơi khác chỉ giải ngân về tài khoản ngân hàng."],
+  ["Dùng tài khoản ngân hàng của người thân để nhận tiền vay được không?","Không nên. Hầu hết bên cho vay yêu cầu tài khoản chính chủ, tên phải khớp CCCD; dùng tài khoản người khác dễ bị từ chối hoặc giải ngân chậm."],
+  ["Bị yêu cầu chuyển phí qua MoMo để được giải ngân thì sao?","Đó là dấu hiệu lừa đảo. Dừng giao dịch, không chuyển tiền và chỉ liên hệ hotline chính thức của đơn vị."]]
 }
 ];
