@@ -512,5 +512,54 @@ window.POSTS = [
   ["Có vay tiền nhận thẳng về ví MoMo được không?","Được ở một số nơi cho chọn ví điện tử khi điền hồ sơ, ví dụ Vay Xanh (ATM hoặc MoMo), VayVnd (ngân hàng hoặc ví điện tử). Phần lớn nơi khác chỉ giải ngân về tài khoản ngân hàng."],
   ["Dùng tài khoản ngân hàng của người thân để nhận tiền vay được không?","Không nên. Hầu hết bên cho vay yêu cầu tài khoản chính chủ, tên phải khớp CCCD; dùng tài khoản người khác dễ bị từ chối hoặc giải ngân chậm."],
   ["Bị yêu cầu chuyển phí qua MoMo để được giải ngân thì sao?","Đó là dấu hiệu lừa đảo. Dừng giao dịch, không chuyển tiền và chỉ liên hệ hotline chính thức của đơn vị."]]
+},
+{slug:"gia-han-khoan-vay-online",date:"2026-12-07",
+ title:"Gia hạn khoản vay online: có nên không và tốn bao nhiêu?",
+ desc:"Gia hạn khoản vay online giúp lùi ngày trả nhưng làm tăng tiền lãi, phí. Cách tính chi phí gia hạn, khi nào nên gia hạn, khi nào không và những lưu ý cần biết.",
+ h1:"Gia hạn khoản vay online: khi nào nên, chi phí ra sao?",
+ lead:"<b>Gia hạn khoản vay là lùi ngày trả nợ, đổi lại bạn trả thêm tiền lãi (và phí gia hạn nếu đơn vị có thu).</b> Đây là lựa chọn tốt hơn để nợ quá hạn khi bạn chỉ thiếu tiền tạm thời, nhưng không nên dùng thường xuyên vì tổng số tiền phải trả sẽ tăng lên sau mỗi lần gia hạn.",
+ body:`<h2>Gia hạn khoản vay online là gì?</h2>
+<p>Gia hạn (có nơi gọi là kéo dài kỳ hạn) là việc bạn đề nghị đơn vị cho vay <b>dời ngày đến hạn</b> sang một mốc muộn hơn. Thông thường bạn vẫn phải trả đủ gốc, nhưng thời gian vay dài ra nên tiền lãi cũng tăng theo số ngày. Một số nơi yêu cầu trả trước phần lãi đã phát sinh hoặc thu thêm một khoản phí cho mỗi lần gia hạn.</p>
+<p>Không phải đơn vị nào cũng cho gia hạn, và điều kiện mỗi nơi khác nhau. Ví dụ, <a href="/money-veo/">Money Veo</a> ghi rõ có thể gia hạn khoản vay trên web nếu chưa kịp trả. Với các đơn vị khác, hãy đọc hợp đồng hoặc hỏi hotline chính thức trước khi đến hạn.</p>
+<h2>Chi phí gia hạn được tính thế nào?</h2>
+<p>Chi phí thường gồm hai phần: <b>tiền lãi cho số ngày kéo dài thêm</b> và <b>phí gia hạn</b> (nếu hợp đồng có). Với khoản vay tính lãi theo ngày, bạn có thể tự ước tính phần lãi: <i>Lãi thêm = Số tiền gốc × Lãi suất/ngày × Số ngày gia hạn</i>. Cách tính lãi chi tiết xem ở bài <a href="/tai-chinh-ca-nhan/cach-tinh-lai-vay/">cách tính lãi vay</a>.</p>
+<p>Ví dụ minh họa với mức lãi 18,25%/năm (≈0,05%/ngày, mức Money Veo công bố), vay 2.000.000đ, giả định lãi suất giữ nguyên khi gia hạn và <b>chưa tính phí gia hạn nếu có</b>:</p>
+<div class="gtable"><table>
+<thead><tr><th>Trường hợp</th><th>Số ngày vay thực tế</th><th>Tiền lãi</th><th>Tổng phải trả</th></tr></thead>
+<tbody>
+<tr><td>Trả đúng hạn</td><td>62 ngày</td><td>62.000đ</td><td>2.062.000đ</td></tr>
+<tr><td>Gia hạn 1 lần, thêm 30 ngày</td><td>92 ngày</td><td>92.000đ</td><td>2.092.000đ</td></tr>
+<tr><td>Gia hạn 2 lần, thêm 60 ngày</td><td>122 ngày</td><td>122.000đ</td><td>2.122.000đ</td></tr>
+</tbody></table></div>
+<p class="gnote">Số liệu chỉ để minh họa cách tính. Lãi, phí và số ngày được gia hạn thực tế do hợp đồng của bạn quy định; với khoản vay có phí dịch vụ, phí tư vấn, chi phí gia hạn có thể cao hơn nhiều so với bảng trên.</p>
+<h2>Khi nào nên gia hạn?</h2>
+<ul class="gnotes">
+<li><b>Thiếu tiền tạm thời và biết chắc ngày có tiền</b>, ví dụ lương về chậm vài ngày. Gia hạn giúp tránh bị tính là nợ quá hạn.</li>
+<li><b>Chi phí gia hạn thấp hơn chi phí trễ hạn.</b> Trễ hạn thường kèm lãi, phí phạt theo hợp đồng và có thể ảnh hưởng lịch sử tín dụng; xem cách <a href="/tai-chinh-ca-nhan/tra-cuu-no-xau-cic/">tra cứu nợ xấu CIC</a>.</li>
+<li><b>Đơn vị cho vay xác nhận gia hạn bằng văn bản</b> (trong tài khoản, email hoặc tin nhắn chính thức) với ngày đến hạn mới và số tiền cụ thể.</li>
+</ul>
+<h2>Khi nào không nên gia hạn?</h2>
+<ul class="gnotes">
+<li><b>Bạn chưa biết lấy tiền ở đâu để trả</b> ngay cả sau khi gia hạn. Lúc đó gia hạn chỉ làm khoản nợ lớn dần.</li>
+<li><b>Gia hạn liên tục nhiều lần.</b> Tiền lãi cộng dồn có thể vượt xa số tiền bạn cần trả thêm nếu tìm cách xoay sớm.</li>
+<li><b>Vay khoản mới để trả khoản cũ</b> thay cho gia hạn: dễ rơi vào vòng nợ nhiều app. Nếu đã có nhiều khoản, hãy liệt kê lại và ưu tiên trả khoản lãi cao.</li>
+</ul>
+<h2>Các bước gia hạn an toàn</h2>
+<ol class="timeline">
+<li><span class="n">1</span><h3 style="font-size:1rem">Làm trước ngày đến hạn</h3><p>Đăng nhập tài khoản trên web/app chính thức vài ngày trước hạn để xem có tùy chọn gia hạn không. Để sát hạn dễ bị tính trễ.</p></li>
+<li><span class="n">2</span><h3 style="font-size:1rem">Xem rõ chi phí</h3><p>Ghi lại số tiền cần trả để gia hạn, ngày đến hạn mới và tổng số tiền phải trả sau gia hạn. So sánh với việc cố trả đủ đúng hạn.</p></li>
+<li><span class="n">3</span><h3 style="font-size:1rem">Thanh toán đúng kênh</h3><p>Chỉ chuyển tiền theo thông tin trong tài khoản hoặc hợp đồng của bạn, ghi đúng nội dung chuyển khoản.</p></li>
+<li><span class="n">4</span><h3 style="font-size:1rem">Giữ xác nhận</h3><p>Chụp màn hình hoặc lưu email xác nhận gia hạn, đề phòng có sai lệch về sau.</p></li>
+</ol>
+<h2>Cảnh giác lừa đảo "hỗ trợ gia hạn"</h2>
+<p>Kẻ gian có thể gọi điện, nhắn tin tự xưng nhân viên, đề nghị "gia hạn giúp" và yêu cầu chuyển tiền vào <b>tài khoản cá nhân</b> hoặc đọc mã OTP. Đơn vị hợp pháp không làm vậy. Không chuyển phí cho người lạ, không cung cấp OTP, và chỉ liên hệ hotline ghi trên website chính thức. Xem thêm <a href="/tai-chinh-ca-nhan/dau-hieu-app-vay-lua-dao/">dấu hiệu app vay lừa đảo</a>.</p>
+<h2>Chọn khoản vay vừa sức để không phải gia hạn</h2>
+<p>Cách tốt nhất là chọn số tiền và kỳ hạn bạn chắc chắn trả được ngay từ đầu, và xem tổng số tiền phải trả trước khi ký. Trả đúng hoặc trước hạn còn giúp bạn có cơ hội được duyệt hạn mức cao hơn ở lần sau (xem <a href="/tai-chinh-ca-nhan/cach-tang-han-muc-vay/">cách tăng hạn mức vay</a>). Dưới đây là một số đơn vị công khai lãi suất và ví dụ chi phí; điều kiện gia hạn từng nơi hãy kiểm tra trong hợp đồng:</p>
+{LIST:moneyveo,1178,178,187}
+<p>Vay là phải trả. Không đơn vị nào đảm bảo chắc chắn duyệt hồ sơ hay chấp nhận gia hạn, và bạn không nên chuyển bất kỳ khoản phí nào trước khi nhận tiền. Xem thêm các lựa chọn <a href="/vay-tin-chap/">vay tín chấp</a> nếu cần kỳ hạn dài hơn.</p>`,
+ faq:[
+  ["Gia hạn khoản vay có bị tính là nợ xấu không?","Nếu đơn vị cho vay chấp nhận gia hạn và bạn trả đúng ngày đến hạn mới, khoản vay thường không bị coi là quá hạn. Cách ghi nhận cụ thể tùy đơn vị, nên hỏi rõ khi gia hạn."],
+  ["Gia hạn khoản vay mất bao nhiêu tiền?","Tùy hợp đồng: thường gồm lãi cho số ngày kéo dài thêm và phí gia hạn (nếu có). Ví dụ 2 triệu với lãi 0,05%/ngày, gia hạn 30 ngày thì lãi thêm 30.000đ, chưa tính phí khác."],
+  ["Có được gia hạn nhiều lần không?","Mỗi đơn vị có giới hạn riêng. Dù được phép, gia hạn nhiều lần làm tổng chi phí tăng nhanh, nên chỉ dùng khi thiếu tiền tạm thời."]]
 }
 ];
