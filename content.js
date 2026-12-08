@@ -561,5 +561,59 @@ window.POSTS = [
   ["Gia hạn khoản vay có bị tính là nợ xấu không?","Nếu đơn vị cho vay chấp nhận gia hạn và bạn trả đúng ngày đến hạn mới, khoản vay thường không bị coi là quá hạn. Cách ghi nhận cụ thể tùy đơn vị, nên hỏi rõ khi gia hạn."],
   ["Gia hạn khoản vay mất bao nhiêu tiền?","Tùy hợp đồng: thường gồm lãi cho số ngày kéo dài thêm và phí gia hạn (nếu có). Ví dụ 2 triệu với lãi 0,05%/ngày, gia hạn 30 ngày thì lãi thêm 30.000đ, chưa tính phí khác."],
   ["Có được gia hạn nhiều lần không?","Mỗi đơn vị có giới hạn riêng. Dù được phép, gia hạn nhiều lần làm tổng chi phí tăng nhanh, nên chỉ dùng khi thiếu tiền tạm thời."]]
-}
+},
+  {slug:"tra-no-truoc-han",date:"2026-12-08",
+   title:"Trả nợ trước hạn có lợi không? Phí tất toán sớm và cách tính",
+   desc:"Trả nợ trước hạn giúp giảm tiền lãi nhưng có thể mất phí tất toán sớm. Cách tính lợi – thiệt, ví dụ cụ thể với vay online, vay ngân hàng và lưu ý trước khi trả.",
+   h1:"Trả nợ trước hạn có lợi không? Cách tính phí tất toán sớm",
+   lead:"<b>Trả nợ trước hạn thường có lợi khi khoản vay tính lãi theo số ngày thực tế và không có phí tất toán sớm, hoặc phí đó nhỏ hơn số tiền lãi bạn tiết kiệm được.</b> Với khoản vay có phí cố định (phí tư vấn, phí dịch vụ) hoặc phí trả trước hạn theo %, bạn cần tính ra con số cụ thể trước khi quyết định.",
+   body:`<h2>Trả nợ trước hạn (tất toán sớm) là gì?</h2>
+<p>Trả nợ trước hạn là việc bạn trả hết (tất toán) hoặc trả bớt một phần tiền gốc <b>trước ngày đến hạn</b> ghi trong hợp đồng. Lợi ích chính là giảm số ngày bạn phải chịu lãi trên phần gốc đã trả. Đổi lại, một số đơn vị thu <b>phí trả nợ trước hạn</b> để bù phần lãi họ không thu được nữa.</p>
+<p>Lợi hay thiệt phụ thuộc vào ba yếu tố: cách tính lãi (theo ngày, theo tháng, dư nợ giảm dần hay dư nợ ban đầu), có phí trả trước hạn hay không, và các khoản phí cố định có được giảm khi trả sớm hay không. Nếu chưa rõ cách tính lãi, xem bài <a href="/tai-chinh-ca-nhan/cach-tinh-lai-vay/">cách tính lãi vay</a>.</p>
+<h2>Khi nào trả trước hạn có lợi rõ ràng?</h2>
+<ul class="gnotes">
+<li><b>Lãi tính theo ngày thực tế, không có phí trả trước.</b> Ví dụ <a href="/money-veo/">Money Veo</a> công bố lãi 18,25%/năm (≈0,05%/ngày) và ghi chú trả sớm thì tiền lãi ít hơn.</li>
+<li><b>Có ưu đãi khi tất toán sớm.</b> <a href="/vay-xanh/">Vay Xanh</a> công bố khoản vay đầu được 0% lãi và phí nếu tất toán trong 7 ngày; khoản vay lại tất toán đủ trong 2 ngày đầu sau giải ngân thì không mất phí dịch vụ.</li>
+<li><b>Có quyền hủy sau giải ngân.</b> <a href="/vayvnd/">VayVnd</a> ghi rằng bạn có thể hủy và hoàn trả trong 24 giờ sau giải ngân mà không mất lãi phí (theo hợp đồng) – hữu ích nếu bạn đổi ý hoặc thấy chi phí cao hơn dự tính.</li>
+</ul>
+<h2>Khi nào trả trước hạn có thể không đáng?</h2>
+<ul class="gnotes">
+<li><b>Phí cố định không được giảm.</b> Nhiều khoản vay online có phí tư vấn, phí dịch vụ hoặc phí phần mềm chiếm phần lớn chi phí. Nếu các phí này vẫn thu đủ khi tất toán sớm, bạn chỉ tiết kiệm được phần lãi – thường khá nhỏ. Hãy hỏi rõ trước khi trả.</li>
+<li><b>Có phí trả trước hạn theo %.</b> Ví dụ <a href="/vpbank-vay-tin-chap/">VPBank vay tín chấp</a> thu phí tất toán trước hạn (khi trả trước tối thiểu 2 triệu đồng) là 5% số tiền trả trước trong 12 tháng đầu, 3% từ tháng 13 đến 24 và 1% sau 24 tháng.</li>
+<li><b>Trả sớm làm bạn cạn tiền dự phòng.</b> Nếu dồn hết tiền để tất toán rồi lại phải vay khoản mới với chi phí cao hơn, bạn sẽ thiệt hơn.</li>
+</ul>
+<h2>Ví dụ 1: khoản vay online tính lãi theo ngày</h2>
+<p>Vay 2.000.000đ với lãi 18,25%/năm (≈0,05%/ngày), kỳ hạn 100 ngày. Theo ví dụ của Money Veo, trả đúng hạn thì tiền lãi là 100.000đ, tổng phải trả 2.100.000đ. Nếu được tính lãi theo số ngày thực tế và bạn tất toán ở ngày thứ 62:</p>
+<div class="gtable"><table>
+<thead><tr><th>Trường hợp</th><th>Số ngày chịu lãi</th><th>Tiền lãi</th><th>Tổng phải trả</th></tr></thead>
+<tbody>
+<tr><td>Trả đúng hạn</td><td>100 ngày</td><td>100.000đ</td><td>2.100.000đ</td></tr>
+<tr><td>Tất toán sớm</td><td>62 ngày</td><td>62.000đ</td><td>2.062.000đ</td></tr>
+<tr><td><b>Tiết kiệm</b></td><td>38 ngày</td><td><b>38.000đ</b></td><td></td></tr>
+</tbody></table></div>
+<p class="gnote">Ví dụ minh họa, giả định không có phí khác và lãi tính đúng theo số ngày thực tế. Cách tính khi trả sớm do hợp đồng của bạn quy định, hãy xem số tiền tất toán hiển thị trong tài khoản.</p>
+<h2>Ví dụ 2: khoản vay ngân hàng có phí tất toán 5%</h2>
+<p>Giả sử bạn còn dư nợ 50.000.000đ, đang ở năm đầu nên phí tất toán là 5% × 50.000.000đ = <b>2.500.000đ</b>. Để so sánh, giả định lãi suất <b>20%/năm, trả góp đều theo dư nợ giảm dần</b> (con số giả định để minh họa, không phải lãi suất của ngân hàng nào). Tiền lãi bạn tránh được nếu tất toán ngay, so với phí phải trả:</p>
+<div class="gtable"><table>
+<thead><tr><th>Số tháng còn lại</th><th>Lãi còn phải trả nếu trả đúng lịch</th><th>Phí tất toán 5%</th><th>Kết quả nếu tất toán</th></tr></thead>
+<tbody>
+<tr><td>3 tháng</td><td>≈1.675.849đ</td><td>2.500.000đ</td><td>Thiệt ≈824.151đ</td></tr>
+<tr><td>6 tháng</td><td>≈2.956.835đ</td><td>2.500.000đ</td><td>Lợi ≈456.835đ</td></tr>
+<tr><td>12 tháng</td><td>≈5.580.704đ</td><td>2.500.000đ</td><td>Lợi ≈3.080.704đ</td></tr>
+<tr><td>24 tháng</td><td>≈11.074.963đ</td><td>2.500.000đ</td><td>Lợi ≈8.574.963đ</td></tr>
+</tbody></table></div>
+<p class="gnote">Quy tắc rút ra: <b>khoản vay còn càng dài thì trả trước càng có lợi</b>; khi chỉ còn vài kỳ, phí tất toán có thể lớn hơn phần lãi tiết kiệm. Hãy dùng lãi suất và lịch trả nợ trong hợp đồng của bạn để tính lại.</p>
+<h2>Các bước trả nợ trước hạn an toàn</h2>
+<ol class="timeline">
+<li><span class="n">1</span><h3 style="font-size:1rem">Đọc điều khoản trả trước hạn</h3><p>Tìm mục "trả nợ trước hạn" hoặc "tất toán" trong hợp đồng: có phí không, tính theo % số tiền nào, các phí tư vấn/dịch vụ có được giảm không.</p></li>
+<li><span class="n">2</span><h3 style="font-size:1rem">Xin số tiền tất toán chính xác</h3><p>Xem trong app/web chính thức hoặc hỏi hotline: tổng số tiền cần trả nếu tất toán vào một ngày cụ thể (gồm gốc, lãi đến ngày đó và phí nếu có).</p></li>
+<li><span class="n">3</span><h3 style="font-size:1rem">So sánh lợi – thiệt</h3><p>Lấy tổng tiền còn phải trả nếu đi đúng lịch trừ đi số tiền tất toán. Nếu chênh lệch nhỏ, cân nhắc giữ tiền làm quỹ dự phòng.</p></li>
+<li><span class="n">4</span><h3 style="font-size:1rem">Thanh toán đúng kênh và lưu xác nhận</h3><p>Chỉ chuyển theo thông tin trong tài khoản hoặc hợp đồng, ghi đúng nội dung. Lưu biên nhận và xác nhận đã tất toán (khoản vay ở trạng thái "đã đóng").</p></li>
+</ol>
+<h2>Trả trước hạn có giúp lần sau dễ vay hơn?</h2>
+<p>Trả đúng hoặc trước hạn giúp bạn có lịch sử trả nợ tốt với đơn vị cho vay; một số nơi như Money Veo nhắc rằng trả đúng hoặc trước hạn để được nâng hạn mức ở lần sau. Tuy vậy không nơi nào đảm bảo chắc chắn duyệt hay tăng hạn mức. Xem thêm <a href="/tai-chinh-ca-nhan/cach-tang-han-muc-vay/">cách tăng hạn mức vay</a>. Nếu chưa đủ tiền trả, so sánh với phương án <a href="/tai-chinh-ca-nhan/gia-han-khoan-vay-online/">gia hạn khoản vay</a> thay vì để quá hạn.</p>
+<p>Dưới đây là một số đơn vị công khai lãi suất, ví dụ chi phí hoặc điều kiện tất toán sớm. Hãy đọc kỹ hợp đồng trước khi ký:</p>
+{LIST:moneyveo,1178,187,vpbank}
+<p>Vay là phải trả. Trước khi vay, xem tổng số tiền phải trả và điều khoản trả trước hạn; không chuyển bất kỳ khoản phí nào trước khi nhận tiền. Cần kỳ hạn dài hơn, xem thêm các lựa chọn <a href="/vay-tin-chap/">vay tín chấp</a>.</p>`,
+   faq:[["Trả nợ trước hạn có bị phạt không?","Tùy hợp đồng. Có nơi không thu phí, có nơi thu theo % số tiền trả trước (ví dụ VPBank vay tín chấp 1% – 5% tùy thời điểm). Hãy đọc mục trả nợ trước hạn trong hợp đồng."],["Tất toán sớm khoản vay online có được giảm phí dịch vụ không?","Không phải lúc nào cũng được. Phần lãi tính theo ngày thường giảm, còn phí tư vấn, phí dịch vụ có thể vẫn thu đủ. Hỏi số tiền tất toán chính xác trước khi trả."],["Nên trả trước hạn hay giữ tiền dự phòng?","Nếu phần tiết kiệm nhỏ hoặc bạn không còn tiền cho chi tiêu thiết yếu, nên giữ một khoản dự phòng. Trả sớm có lợi nhất khi khoản vay còn dài và không có phí tất toán cao."]]}
 ];
