@@ -616,4 +616,51 @@ window.POSTS = [
 {LIST:moneyveo,1178,187,vpbank}
 <p>Vay là phải trả. Trước khi vay, xem tổng số tiền phải trả và điều khoản trả trước hạn; không chuyển bất kỳ khoản phí nào trước khi nhận tiền. Cần kỳ hạn dài hơn, xem thêm các lựa chọn <a href="/vay-tin-chap/">vay tín chấp</a>.</p>`,
    faq:[["Trả nợ trước hạn có bị phạt không?","Tùy hợp đồng. Có nơi không thu phí, có nơi thu theo % số tiền trả trước (ví dụ VPBank vay tín chấp 1% – 5% tùy thời điểm). Hãy đọc mục trả nợ trước hạn trong hợp đồng."],["Tất toán sớm khoản vay online có được giảm phí dịch vụ không?","Không phải lúc nào cũng được. Phần lãi tính theo ngày thường giảm, còn phí tư vấn, phí dịch vụ có thể vẫn thu đủ. Hỏi số tiền tất toán chính xác trước khi trả."],["Nên trả trước hạn hay giữ tiền dự phòng?","Nếu phần tiết kiệm nhỏ hoặc bạn không còn tiền cho chi tiêu thiết yếu, nên giữ một khoản dự phòng. Trả sớm có lợi nhất khi khoản vay còn dài và không có phí tất toán cao."]]}
+ ,{slug:"apr-la-gi",date:"2026-12-09",title:"APR là gì? Cách đọc lãi suất năm khi vay tiền online",desc:"APR là gì và vì sao lãi 18%/năm vẫn có thể thành khoản vay đắt? Cách đổi lãi ngày, tháng sang năm, cộng phí để ra chi phí thật, kèm ví dụ tính sẵn dễ hiểu.",h1:"APR là gì? Cách đọc lãi suất năm để không vay đắt",
+   lead:`<b>APR (Annual Percentage Rate) là lãi suất tính theo năm</b>, giúp bạn so sánh các khoản vay trên cùng một thước đo. Nhưng <b>con số APR quảng cáo chưa chắc đã gồm phí tư vấn, phí dịch vụ</b>, nên muốn biết khoản vay đắt hay rẻ, hãy luôn nhìn <b>tổng số tiền phải trả</b> trong hợp đồng.`,
+   body:`<h2>APR là gì?</h2>
+<p>APR là viết tắt của <b>Annual Percentage Rate</b>, tạm hiểu là "lãi suất phần trăm theo năm". Các app và trang vay online hay ghi "APR 0% – 36%/năm" hoặc "APR tối đa 20%/năm" để người vay dễ so sánh, vì mỗi nơi lại báo lãi theo một đơn vị khác nhau: theo ngày, theo tháng hoặc theo năm.</p>
+<p>Điểm cần nhớ: định nghĩa APR ở mỗi nơi <b>không hoàn toàn giống nhau</b>. Có nơi APR chỉ là lãi suất danh nghĩa, còn các khoản phí ghi riêng. Vì vậy APR là điểm bắt đầu để so sánh, không phải con số cuối cùng.</p>
+<h2>Đổi lãi ngày, lãi tháng sang lãi năm</h2>
+<p>Muốn so sánh hai khoản vay, trước hết đưa lãi suất về cùng đơn vị năm. Cách đổi đơn giản (lãi đơn, không tính lãi kép):</p>
+<div class="gtable"><table>
+<thead><tr><th>Lãi suất được báo</th><th>Cách đổi</th><th>Tương đương theo năm</th></tr></thead>
+<tbody>
+<tr><td>0,05%/ngày</td><td>0,05% × 365</td><td>18,25%/năm</td></tr>
+<tr><td>1,5%/tháng</td><td>1,5% × 12</td><td>18%/năm</td></tr>
+<tr><td>0,92%/tháng</td><td>0,92% × 12</td><td>≈11%/năm</td></tr>
+<tr><td>2,79%/tháng</td><td>2,79% × 12</td><td>≈33,5%/năm</td></tr>
+</tbody></table></div>
+<p class="gnote">Ví dụ thực tế: <a href="/money-veo/">Money Veo</a> báo 18,25%/năm (≈0,05%/ngày); <a href="/max-vib/">MAX by VIB</a> báo lãi vay "từ 0,92%/tháng" (mức thấp nhất, tùy hồ sơ). Một con số nhỏ theo ngày hoặc theo tháng có thể là con số không nhỏ khi quy ra năm.</p>
+<h2>Vì sao APR thấp mà khoản vay vẫn đắt?</h2>
+<p>Lý do hay gặp nhất là <b>phí</b>. Nhiều khoản vay online ngoài tiền lãi còn có phí tư vấn, phí dịch vụ hoặc phí phần mềm. Thử xem hai ví dụ do chính các đơn vị công bố:</p>
+<div class="gtable"><table>
+<thead><tr><th>Ví dụ</th><th>Lãi suất ghi</th><th>Tiền lãi</th><th>Phí</th><th>Tổng chi phí</th></tr></thead>
+<tbody>
+<tr><td><a href="/moneycat/">MoneyCat</a>: vay 4.000.000đ, 4 tháng</td><td>18%/năm</td><td>≈151.117đ</td><td>1.215.000đ (tư vấn + dịch vụ)</td><td>≈1.366.117đ</td></tr>
+<tr><td><a href="/vayvnd/">VayVnd</a>: vay 2.000.000đ, 90 ngày</td><td>18%/năm</td><td>≈61.000 – 88.770đ</td><td>690.000đ (tư vấn + phần mềm)</td><td>≈751.000 – 778.770đ</td></tr>
+<tr><td><a href="/money-veo/">Money Veo</a>: vay 2.000.000đ, 100 ngày</td><td>18,25%/năm</td><td>100.000đ</td><td>Không ghi thêm trong ví dụ</td><td>100.000đ</td></tr>
+</tbody></table></div>
+<p>Cả ba đều ghi lãi khoảng 18%/năm, nhưng chi phí thực tế chênh nhau rất xa. Với ví dụ MoneyCat, tổng chi phí ≈1,37 triệu, tức khoảng <b>34% số tiền vay chỉ trong 4 tháng</b>. Nếu tạm giả định trả 4 kỳ đều nhau (≈1,34 triệu/kỳ) rồi quy toàn bộ lãi và phí ra năm, chi phí thực tế ước tính vào khoảng <b>12,9%/tháng, tương đương hơn 150%/năm</b> (cách tính lãi đơn ×12) – gấp nhiều lần con số 18%.</p>
+<p class="gnote">Đây là phép ước tính minh họa từ ví dụ công khai, giả định trả góp đều và không phát sinh phí khác. Lãi, phí thực tế thay đổi theo thời điểm và hồ sơ; số liệu đúng là số trong hợp đồng của bạn.</p>
+<h2>Lãi tính trên dư nợ giảm dần hay dư nợ gốc ban đầu?</h2>
+<p>Cùng một mức lãi suất năm, cách tính khác nhau cho ra số tiền khác nhau. Ví dụ vay 10.000.000đ, 12 tháng, lãi 24%/năm:</p>
+<ul class="gnotes">
+<li><b>Dư nợ giảm dần</b> (lãi tính trên số gốc còn lại, trả góp đều): mỗi tháng ≈945.596đ, tổng tiền lãi ≈1.347.152đ.</li>
+<li><b>Dư nợ gốc ban đầu</b> (lãi tính trên 10 triệu suốt 12 tháng): tổng tiền lãi 2.400.000đ, mỗi tháng ≈1.033.333đ. Nếu quy về cách tính dư nợ giảm dần, mức này tương đương khoảng <b>41,7%/năm</b>.</li>
+</ul>
+<p>Một số sản phẩm ghi rõ cách tính, ví dụ khoản vay tiền mặt của <a href="/tnex/">TNEX</a> công bố lãi 24,4% – 32,5%/năm tính trên dư nợ gốc ban đầu. Xem chi tiết hai cách tính trong bài <a href="/tai-chinh-ca-nhan/cach-tinh-lai-vay/">cách tính lãi vay</a>.</p>
+<h2>4 bước đọc lãi suất trước khi ký hợp đồng</h2>
+<ol class="timeline">
+<li><span class="n">1</span><h3 style="font-size:1rem">Xem lãi suất theo đơn vị nào</h3><p>Ngày, tháng hay năm? Đổi hết về năm để so sánh. Lưu ý chữ "từ" (lãi từ X%) thường là mức thấp nhất, chưa chắc là mức bạn nhận được.</p></li>
+<li><span class="n">2</span><h3 style="font-size:1rem">Liệt kê mọi khoản phí</h3><p>Phí tư vấn, phí dịch vụ, phí phần mềm, bảo hiểm (nếu có), phí trả chậm, phí tất toán sớm. Hỏi rõ phí thu một lần hay thu theo kỳ.</p></li>
+<li><span class="n">3</span><h3 style="font-size:1rem">Xem cách tính lãi</h3><p>Dư nợ giảm dần hay dư nợ gốc ban đầu? Lãi theo ngày thực tế hay cố định cho cả kỳ hạn?</p></li>
+<li><span class="n">4</span><h3 style="font-size:1rem">Chốt bằng tổng số tiền phải trả</h3><p>Lấy tổng tiền phải trả trừ số tiền thực nhận, chia cho số tiền vay để biết bạn mất bao nhiêu phần trăm. Đây là con số đáng tin nhất để so sánh.</p></li>
+</ol>
+<h2>APR 0% có thật không?</h2>
+<p>Có, nhưng thường kèm điều kiện. Ví dụ <a href="/vay-xanh/">Vay Xanh</a> miễn lãi và phí cho khoản vay đầu nếu tất toán trong 7 ngày; các trang so sánh như Cash Space, Crezu, Vay Mèo ghi APR 0% – 36%/năm tùy đối tác, trong đó 0% chỉ áp dụng ở một số đối tác cho khách mới. Quá thời hạn ưu đãi, lãi và phí tính như bình thường. Nếu đang cân nhắc trả sớm để hưởng ưu đãi, đọc thêm <a href="/tai-chinh-ca-nhan/tra-no-truoc-han/">trả nợ trước hạn có lợi không</a>.</p>
+<p>Dưới đây là một số đơn vị công khai mức lãi suất năm hoặc ví dụ chi phí, giúp bạn so sánh dễ hơn. Hãy đọc kỹ hợp đồng trước khi ký:</p>
+{LIST:moneyveo,1178,dong247,187}
+<p>Vay là phải trả. Đừng chỉ nhìn APR: hãy xem tổng số tiền phải trả, và <b>không chuyển bất kỳ khoản phí nào trước khi nhận tiền</b>. Cần khoản vay kỳ hạn dài, lãi thấp hơn, tham khảo thêm <a href="/vay-ngan-hang/">vay ngân hàng</a> hoặc <a href="/vay-tin-chap/">vay tín chấp</a>.</p>`,
+   faq:[["APR là gì?","APR (Annual Percentage Rate) là lãi suất tính theo năm, dùng để so sánh các khoản vay. Tùy đơn vị, APR có thể chưa gồm các khoản phí, nên hãy xem thêm tổng số tiền phải trả."],["Lãi 0,05%/ngày bằng bao nhiêu một năm?","Khoảng 18,25%/năm (0,05% × 365), tính theo lãi đơn."],["Nên so sánh khoản vay bằng APR hay tổng tiền phải trả?","Dùng APR để lọc sơ bộ, nhưng quyết định cuối cùng nên dựa vào tổng số tiền phải trả (gồm lãi và mọi khoản phí) với cùng số tiền vay và kỳ hạn."]]}
 ];
