@@ -663,4 +663,49 @@ window.POSTS = [
 {LIST:moneyveo,1178,dong247,187}
 <p>Vay là phải trả. Đừng chỉ nhìn APR: hãy xem tổng số tiền phải trả, và <b>không chuyển bất kỳ khoản phí nào trước khi nhận tiền</b>. Cần khoản vay kỳ hạn dài, lãi thấp hơn, tham khảo thêm <a href="/vay-ngan-hang/">vay ngân hàng</a> hoặc <a href="/vay-tin-chap/">vay tín chấp</a>.</p>`,
    faq:[["APR là gì?","APR (Annual Percentage Rate) là lãi suất tính theo năm, dùng để so sánh các khoản vay. Tùy đơn vị, APR có thể chưa gồm các khoản phí, nên hãy xem thêm tổng số tiền phải trả."],["Lãi 0,05%/ngày bằng bao nhiêu một năm?","Khoảng 18,25%/năm (0,05% × 365), tính theo lãi đơn."],["Nên so sánh khoản vay bằng APR hay tổng tiền phải trả?","Dùng APR để lọc sơ bộ, nhưng quyết định cuối cùng nên dựa vào tổng số tiền phải trả (gồm lãi và mọi khoản phí) với cùng số tiền vay và kỳ hạn."]]}
+ ,{slug:"bao-hiem-khoan-vay-co-bat-buoc-khong",date:"2026-12-10",title:"Bảo hiểm khoản vay có bắt buộc không? Cách từ chối, đòi hoàn phí",desc:"Bảo hiểm khoản vay có bắt buộc không, có bị cộng vào tiền vay không? Cách nhận biết phí bảo hiểm trong hợp đồng, cách từ chối và đòi hoàn phí khi bị thu sai.",h1:"Bảo hiểm khoản vay có bắt buộc không? Những điều cần biết trước khi ký",
+   lead:`<b>Với vay tín chấp tiêu dùng, bảo hiểm đi kèm khoản vay thường là sản phẩm tự nguyện</b>: bạn có quyền nói "không" và khoản vay vẫn được xét bình thường theo hồ sơ. Điều quan trọng là <b>đọc kỹ hợp đồng xem phí bảo hiểm có bị cộng vào số tiền vay hay không</b>, vì nếu có, bạn sẽ phải trả cả lãi trên khoản phí đó.`,
+   body:`<h2>Bảo hiểm khoản vay là gì?</h2>
+<p>Khi vay tiền ở ngân hàng hoặc công ty tài chính, bạn có thể được mời mua kèm một gói bảo hiểm. Các dạng hay gặp:</p>
+<ul class="gnotes">
+<li><b>Bảo hiểm khoản vay (bảo hiểm tín dụng):</b> nếu người vay gặp rủi ro được bảo hiểm (tùy điều khoản, thường là tử vong hoặc thương tật nặng), công ty bảo hiểm trả phần dư nợ còn lại thay người vay.</li>
+<li><b>Bảo hiểm sức khỏe, tai nạn hoặc nhân thọ</b> được nhân viên chào bán cùng lúc với hồ sơ vay.</li>
+<li><b>Bảo hiểm tài sản bảo đảm</b> (nhà, xe) trong các khoản vay thế chấp.</li>
+</ul>
+<p>Về bản chất, bảo hiểm khoản vay có thể hữu ích với khoản vay lớn, kỳ hạn dài, khi gia đình bạn phụ thuộc vào một nguồn thu nhập. Vấn đề chỉ phát sinh khi người vay <b>bị mua mà không biết</b>, hoặc bị nói rằng "không mua thì không duyệt".</p>
+<h2>Có bắt buộc không?</h2>
+<p>Câu trả lời ngắn: <b>bảo hiểm tự nguyện thì không bắt buộc</b>. Pháp luật hiện hành không cho phép tổ chức tín dụng ràng buộc việc mua bảo hiểm tự nguyện với việc cung cấp khoản vay, nghĩa là bạn có quyền từ chối mà không bị từ chối cho vay chỉ vì lý do đó. Quy định cụ thể có thể được sửa đổi theo thời gian, nên nếu cần căn cứ chính xác, hãy tra cứu văn bản trên trang chính thức của Ngân hàng Nhà nước hoặc Bộ Tài chính.</p>
+<p>Ví dụ thực tế: trong hướng dẫn vay tín chấp online của <a href="/vpbank-vay-tin-chap/">VPBank</a> có ghi rõ bảo hiểm không bắt buộc; nếu được gọi mời mà không có nhu cầu, bạn trả lời rõ là không đồng ý mua; nếu đã bị thu phí bảo hiểm ngoài ý muốn, có thể gọi tổng đài 1900 545415 để yêu cầu hoàn phí.</p>
+<p class="gnote">Ngoại lệ thường gặp: với <a href="/tai-chinh-ca-nhan/vay-tin-chap-va-the-chap/">vay thế chấp</a>, hợp đồng có thể yêu cầu mua bảo hiểm cho tài sản bảo đảm. Trường hợp này điều kiện được ghi trong hợp đồng; hãy hỏi rõ bạn có được tự chọn công ty bảo hiểm hay không.</p>
+<h2>Phí bảo hiểm cộng vào khoản vay: bạn trả thêm bao nhiêu?</h2>
+<p>Nhiều người không để ý rằng phí bảo hiểm có thể được <b>cộng thẳng vào số tiền vay</b>. Khi đó bạn không chỉ trả phí, mà còn trả lãi trên khoản phí ấy suốt kỳ hạn. Ví dụ minh họa: vay 30.000.000đ, 24 tháng, lãi 20%/năm tính trên dư nợ giảm dần, phí bảo hiểm giả định 5% số tiền vay (1.500.000đ) được cộng vào gốc:</p>
+<div class="gtable"><table>
+<thead><tr><th>Phương án</th><th>Số tiền tính lãi</th><th>Trả mỗi tháng</th><th>Tổng phải trả 24 tháng</th></tr></thead>
+<tbody>
+<tr><td>Không mua bảo hiểm</td><td>30.000.000đ</td><td>≈1.526.874đ</td><td>≈36.644.978đ</td></tr>
+<tr><td>Phí bảo hiểm cộng vào gốc</td><td>31.500.000đ</td><td>≈1.603.218đ</td><td>≈38.477.227đ</td></tr>
+<tr><td><b>Chênh lệch</b></td><td>+1.500.000đ</td><td>≈+76.344đ/tháng</td><td><b>≈+1.832.249đ</b></td></tr>
+</tbody></table></div>
+<p>Tức là ngoài 1,5 triệu phí bảo hiểm, bạn trả thêm khoảng 332.249đ tiền lãi cho chính khoản phí đó. Mức phí 5% và lãi 20%/năm ở đây chỉ để minh họa cách tính; con số thật nằm trong hợp đồng và bảng minh họa của bạn. Xem thêm <a href="/tai-chinh-ca-nhan/cach-tinh-lai-vay/">cách tính lãi vay</a> và <a href="/tai-chinh-ca-nhan/apr-la-gi/">APR là gì</a> để so sánh chi phí thật.</p>
+<h2>Cách nhận biết bạn đang bị mua kèm bảo hiểm</h2>
+<ol class="timeline">
+<li><span class="n">1</span><h3 style="font-size:1rem">So số tiền vay và số tiền thực nhận</h3><p>Nếu số tiền ghi trong hợp đồng lớn hơn số tiền bạn đề nghị vay, hoặc số tiền về tài khoản ít hơn, hãy hỏi phần chênh lệch là gì.</p></li>
+<li><span class="n">2</span><h3 style="font-size:1rem">Tìm chữ "bảo hiểm" trong hợp đồng và phụ lục</h3><p>Đọc phần phí, phụ lục và các ô đánh dấu sẵn. Hợp đồng điện tử đôi khi có ô "Đồng ý tham gia bảo hiểm" được tích sẵn.</p></li>
+<li><span class="n">3</span><h3 style="font-size:1rem">Xem có giấy chứng nhận bảo hiểm riêng không</h3><p>Nếu đã mua, bạn thường nhận được giấy chứng nhận hoặc hợp đồng bảo hiểm ghi tên công ty bảo hiểm, quyền lợi và phí. Không có giấy tờ này mà vẫn bị trừ tiền là dấu hiệu cần hỏi lại ngay.</p></li>
+<li><span class="n">4</span><h3 style="font-size:1rem">Ghi âm hoặc lưu tin nhắn khi được tư vấn</h3><p>Nếu nhân viên nói "phải mua mới được duyệt", hãy lưu lại bằng chứng để khiếu nại khi cần.</p></li>
+</ol>
+<h2>Đã lỡ mua: có hủy và đòi lại phí được không?</h2>
+<ul class="gnotes">
+<li><b>Xem thời gian cân nhắc:</b> nhiều hợp đồng bảo hiểm có thời gian cân nhắc sau khi nhận hợp đồng, trong đó bạn có thể hủy và nhận lại phí (có thể trừ một số chi phí theo điều khoản). Thời hạn và điều kiện cụ thể ghi trong hợp đồng bảo hiểm của bạn.</li>
+<li><b>Gọi tổng đài của bên cho vay và công ty bảo hiểm</b>, nói rõ bạn không đồng ý mua và yêu cầu hủy, hoàn phí. Hỏi số phiếu hoặc mã khiếu nại.</li>
+<li><b>Gửi yêu cầu bằng văn bản hoặc email</b> nếu tổng đài không giải quyết, kèm bằng chứng (hợp đồng, tin nhắn, ghi âm).</li>
+<li><b>Hủy sớm vẫn có thể bị trừ phí</b> nếu đã quá thời gian cân nhắc; đừng tin lời hứa "hoàn 100%" nếu chưa thấy điều khoản ghi như vậy.</li>
+</ul>
+<h2>Khi nào nên cân nhắc mua?</h2>
+<p>Bảo hiểm khoản vay không phải lúc nào cũng thừa. Bạn có thể cân nhắc khi khoản vay lớn và dài hạn (vay mua nhà, vay tín chấp vài trăm triệu), bạn là lao động chính trong gia đình và chưa có bảo hiểm nhân thọ nào khác. Khi đó hãy so sánh: phí bao nhiêu, quyền lợi gồm những rủi ro gì, loại trừ những gì, và có rẻ hơn khi tự mua một gói bảo hiểm riêng hay không.</p>
+<p>Với khoản vay nhỏ, ngắn hạn (vài triệu, vài tuần), phí bảo hiểm thường làm chi phí tăng đáng kể so với lợi ích nhận được.</p>
+<p>Nếu bạn đang tìm khoản vay tín chấp qua ngân hàng hoặc công ty tài chính, có thể tham khảo các đơn vị dưới đây. Trước khi ký, hãy hỏi rõ khoản vay có kèm bảo hiểm không và phí bao nhiêu:</p>
+{LIST:vpbank,fecredit,tnex,maxvib}
+<p>Vay là phải trả. Hãy xem <b>tổng số tiền phải trả</b> (gồm lãi, phí và bảo hiểm nếu có), và <b>không chuyển bất kỳ khoản phí nào trước khi nhận tiền</b>, kể cả khi được gọi là "phí bảo hiểm khoản vay" – đây là chiêu quen thuộc của <a href="/tai-chinh-ca-nhan/dau-hieu-app-vay-lua-dao/">app vay lừa đảo</a>. Xem thêm các lựa chọn <a href="/vay-tin-chap/">vay tín chấp</a> và <a href="/vay-ngan-hang/">vay ngân hàng</a>.</p>`,
+   faq:[["Bảo hiểm khoản vay có bắt buộc không?","Với vay tín chấp tiêu dùng, bảo hiểm kèm khoản vay thường là tự nguyện, bạn có quyền từ chối. Với vay thế chấp, hợp đồng có thể yêu cầu bảo hiểm tài sản bảo đảm; hãy đọc kỹ điều khoản."],["Không mua bảo hiểm có bị từ chối cho vay không?","Việc duyệt vay dựa trên hồ sơ và khả năng trả nợ. Nếu nhân viên nói phải mua bảo hiểm mới được duyệt, hãy lưu bằng chứng và hỏi lại tổng đài chính thức của bên cho vay."],["Bị thu phí bảo hiểm ngoài ý muốn thì làm gì?","Liên hệ ngay tổng đài bên cho vay và công ty bảo hiểm để yêu cầu hủy, hoàn phí, ưu tiên trong thời gian cân nhắc ghi trong hợp đồng bảo hiểm. Gửi thêm yêu cầu bằng văn bản nếu cần."],["App vay đòi chuyển phí bảo hiểm trước khi giải ngân có đúng không?","Không nên chuyển. Yêu cầu chuyển tiền trước khi nhận khoản vay, dù gọi là phí bảo hiểm hay phí hồ sơ, là dấu hiệu lừa đảo phổ biến."]]}
 ];
