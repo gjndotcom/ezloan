@@ -303,7 +303,7 @@ window.COUNTRIES=${JSON.stringify({ VN: W.COUNTRIES.VN })};
 window.I18N=${JSON.stringify({ vi: T })};
 `,
   'seo.vn.js': `/* TẠO TỰ ĐỘNG bởi build.js từ seo.js — đừng sửa file này */
-window.SEO=${JSON.stringify(Object.fromEntries(O.map(o => [o.id, { slug: S[o.id].slug, card: (PC[o.id] || {}).card, isCard: verb(o) === 'mở thẻ' }])))};
+window.SEO=${JSON.stringify(Object.fromEntries(O.map(o => [o.id, { slug: S[o.id].slug, card: (PC[o.id] || {}).card, isCard: verb(o) === 'mở thẻ', amt: S[o.id].amt }])))};
 `
 };
 for (const [f, t] of Object.entries(JSF)) fs.writeFileSync(path.join(ROOT, f), t);
@@ -322,6 +322,9 @@ block('req', T.req.map(r => `<li>${r.replace('{id}', 'CCCD')}</li>`).join(''));
 block('tips', T.tips.map(r => `<li>${r}</li>`).join(''));
 block('faq', faqHTML(T.faq));
 block('flinks', flinks());
+{ const amts = O.map(o => S[o.id].amt).filter(Boolean), mx = Math.max(...amts.map(a => a[1])), mn = Math.min(...amts.map(a => a[0]));
+  const fm = v => v >= 1e9 ? (v / 1e9) + ' tỷ' : v >= 1e6 ? (v / 1e6) + ' triệu' : (v / 1e3) + 'k';
+  block('stats', `<div class="stats"><div><b>${O.length}</b><span>Gói vay & thẻ đang so sánh</span></div><div><b>~3 phút</b><span>Giải ngân nhanh nhất (theo công bố)</span></div><div><b>${fm(mn)} – ${fm(mx)}</b><span>Hạn mức từ các đối tác</span></div><div><b>0đ</b><span>Phí sử dụng website</span></div></div>`); }
 block('js', Object.entries(JSF).map(([f, t]) => `<script src="${f}?v=${hash(t)}"></script>`).join(''));
 SRC = SRC.replace(/(<(\w+)\b[^>]*\bdata-t="([^"]+)"[^>]*>)([^<]*)(<\/\2>)/g, (m, open, tag, key, _, close) => {
   const v = tget(key); return typeof v === 'string' ? open + esc(v) + close : m;

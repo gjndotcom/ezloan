@@ -7,7 +7,7 @@ vi:{
  title:"Có Tiền Ngay 30s — Vay online & mở thẻ tín dụng tại Việt Nam",
  nav:["Khoản vay","Cách đăng ký","Hỏi đáp"],
  badge:"Vay online · Thẻ tín dụng · Miễn phí so sánh",
- h1a:"Vay app online uy tín", h1b:"so sánh & hướng dẫn đăng ký",
+ h1a:"Vay app online uy tín,", h1b:"chọn đúng gói, nhận tiền nhanh",
  sub:"Tổng hợp khoản vay online và thẻ tín dụng từ ngân hàng, công ty tài chính tại Việt Nam, kèm hướng dẫn đăng ký từng bước — nhanh, rõ ràng, minh bạch.",
  cta:"Xem khoản vay", cta2:"Cách đăng ký",
  showing:"Đang hiển thị khoản vay tại", change:"Đổi quốc gia", all:"Tất cả quốc gia", lang:"Ngôn ngữ",
