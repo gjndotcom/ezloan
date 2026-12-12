@@ -432,6 +432,32 @@ window.OFFERS = [
      "Không chuyển bất kỳ khoản phí nào trước khi nhận tiền. Gặp tin nhắn đáng ngờ thì báo cho Dong247."
     ]
    }},
+  /* ---- SOS Credit (GoodAff) — thông tin tóm tắt từ soscredit.vn (12/2026) ---- */
+  {id:"soscredit",name:"SOS Credit – Một hồ sơ, nhiều lựa chọn",cc:"VN",from:"VN",
+   note:"Điền 1 hồ sơ nhận nhiều đề xuất vay đến 10tr, nhận từ 18 tuổi, tiền về trung bình 15 – 30 phút",
+   logo:"soscredit",epc:0,link:"https://go.goodaff.eu/soscredit.vn/h9w9yb7tom",
+   tags:["500k – 10 triệu","Trả 3 – 6 tháng","Từ 18 tuổi","Miễn phí, 24/7"],
+   guide:{
+    info:[["Số tiền","500.000đ – 10.000.000đ"],["Kỳ hạn","3 – 6 tháng"],["Lãi suất (APR)","Tối đa 18,25%/năm, chưa gồm phí"],["Xét duyệt","Thường trong vài phút"],["Nhận tiền","Trung bình 15 – 30 phút sau khi ký hợp đồng"],["Phí dịch vụ SOS Credit","Miễn phí"]],
+    req:["Từ 18 tuổi trở lên","CCCD còn hiệu lực","Số điện thoại đang dùng","Tài khoản ngân hàng chính chủ để nhận tiền","Đáp ứng điều kiện của đối tác cho vay"],
+    steps:[
+     ["Điền đơn đăng ký","Bấm nút Đăng ký trên thẻ này. Chọn số tiền (500k – 10 triệu) và điền biểu mẫu đăng ký."],
+     ["Chờ kết quả","Hồ sơ được gửi đến các đối tác tài chính, thường có phản hồi sau vài phút."],
+     ["Chọn ưu đãi và ký hợp đồng","Xem các đề xuất, chọn khoản phù hợp nhất và ký hợp đồng trực tuyến. Đọc kỹ lãi, phí và tổng số tiền phải trả trước khi ký."],
+     ["Nhận tiền","Sau khi ký hợp đồng, tiền được chuyển vào tài khoản ngân hàng của bạn."]
+    ],
+    table:{title:"Ví dụ chi phí (theo trang SOS Credit)",
+     head:["Số tiền vay","Kỳ hạn","Phí","APR","Tổng phải trả (theo công bố)"],
+     rows:[["2.000.000đ","6 tháng","500.000đ","18%","3.000.000đ"]],
+     note:"Ví dụ trên trang SOS Credit ghi tổng phải trả 3.000.000đ nhưng chỉ liệt kê phí 500.000đ và APR 18%, các con số chưa khớp hẳn. Ngoài lãi có thể có phí dịch vụ, phí xử lý hồ sơ, bảo hiểm hoặc phí trả trước hạn tùy đối tác. Luôn xem tổng số tiền phải trả trong hợp đồng."},
+    notesTitle:"Mẹo và lưu ý",
+    notes:[
+     "SOS Credit là <b>nền tảng kết nối</b>, không trực tiếp cho vay. Điều khoản vay khác nhau tùy đối tác bạn chọn.",
+     "<b>Mẹo:</b> một hồ sơ nhận nhiều đề xuất, nên so sánh tổng số tiền phải trả giữa các đề xuất trước khi ký.",
+     "Phí có thể chiếm phần lớn chi phí khoản vay nhỏ: đừng chỉ nhìn lãi suất năm.",
+     "Không chuyển bất kỳ khoản phí nào trước khi nhận tiền."
+    ]
+   }},
   /* ---- Vay Mèo (Leadsmatcher) — thông tin tóm tắt từ vaymeo.vn (11/2026) ---- */
   {id:1011,name:"VayMeo (Nhận nợ xấu)",cc:"VN",from:"VN",note:"Con này siêu dễ vay nha anh em",
    logo:"vaymeo.svg",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1011",
