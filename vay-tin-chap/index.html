@@ -114,6 +114,17 @@ mark{background:rgba(212,175,55,.3);color:var(--gold2);border-radius:3px;padding
 .card:hover{transform:translateY(-6px);box-shadow:0 18px 44px rgba(0,0,0,.6),0 0 40px rgba(212,175,55,.08)}
 .card:hover::before{opacity:1}
 .card-top{display:flex;align-items:center;gap:14px}
+/* thẻ đối tác kiểu mới: khung logo + 3 dòng thông tin + nút lớn */
+.card{gap:14px;overflow:hidden}
+.cban{margin:-22px -22px 2px;height:118px;display:grid;place-items:center;background:radial-gradient(circle at 50% 135%,rgba(212,175,55,.38),transparent 62%),linear-gradient(135deg,#1d1a10,#0e0e13);border-bottom:1px solid var(--line)}
+.cban .lg{width:80px;height:80px;border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.card .ct{font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.3px;line-height:1.35}
+.crow{margin:0}.crow div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.13);font-size:.9rem}
+.crow dt{color:var(--muted)}.crow dd{margin:0;font-weight:700;text-align:right;color:var(--text)}
+.card .cnote{margin:2px 0 0;font-size:.82rem;font-weight:500}
+.card .cta{width:100%;justify-content:center;border-radius:999px;padding:13px 16px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;margin-top:auto}
+.card .guide{display:block;text-align:center;font-size:.84rem;color:var(--gold2);margin-top:-4px}
+.card .guide:hover{text-decoration:underline}
 .lg{width:64px;height:64px;border-radius:14px;background:#fff;display:grid;place-items:center;overflow:hidden;flex-shrink:0;border:2px solid rgba(212,175,55,.6)}
 .lg img{width:100%;height:100%;object-fit:contain}
 .lg.mono{background:var(--grad);color:#111;font-weight:800;font-size:1.2rem}
@@ -238,22 +249,30 @@ gtag('js',new Date());gtag('config','G-57MC072XZZ');
 <p class="upd">Cập nhật: 12/12/2026</p>
 <p class="lead">Vay tín chấp (còn gọi là vay tín dụng cá nhân, vay tiêu dùng) là khoản vay <b>không cần tài sản đảm bảo</b>. Ngân hàng hoặc công ty tài chính duyệt dựa trên CCCD, thu nhập và lịch sử tín dụng của bạn.</p>
 <h2>Các khoản vay tín chấp đăng ký online</h2><div class="grid"><div class="card pin" data-id="vpbank">
-    <div class="card-top"><div class="lg"><img src="/logos/vpbank.svg" alt="Logo VPBank vay tín chấp" loading="lazy"></div><div><h3>VPBank – Vay tín chấp</h3></div></div>
+    <div class="cban"><div class="lg"><img src="/logos/vpbank.svg" alt="Logo VPBank vay tín chấp" loading="lazy"></div></div>
+    <h3 class="ct">VPBank – Vay tín chấp</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>10 – 100 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>Trong ngày làm việc</dd></div><div><dt>Lãi suất</dt><dd>Theo hồ sơ</dd></div></dl>
     
-    <div class="tags"><span class="tag">10 – 100 triệu</span><span class="tag">6 – 60 tháng</span><span class="tag">Không cần tài sản đảm bảo</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/vpbank-vay-tin-chap/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="vpbank" data-name="VPBank – Vay tín chấp" data-pos="chu_de" href="https://shorten.asia/2B4zAmf1" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="fecredit">
-    <div class="card-top"><div class="lg"><img src="/logos/fecredit.png" alt="Logo FE CREDIT" loading="lazy"></div><div><h3>FE CREDIT – Vay qua app FE Online 2.0</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="vpbank" data-name="VPBank – Vay tín chấp" data-pos="chu_de" href="https://shorten.asia/2B4zAmf1" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/vpbank-vay-tin-chap/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="fecredit">
+    <div class="cban"><div class="lg"><img src="/logos/fecredit.png" alt="Logo FE CREDIT" loading="lazy"></div></div>
+    <h3 class="ct">FE CREDIT – Vay qua app FE Online 2.0</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>Theo hồ sơ</dd></div><div><dt>Thời gian duyệt</dt><dd>Online qua app</dd></div><div><dt>Lãi suất</dt><dd>Theo hồ sơ</dd></div></dl>
     
-    <div class="tags"><span class="tag">Tiền mặt linh hoạt</span><span class="tag">Đăng ký 100% online</span><span class="tag">Nhận tiền qua UBank</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/fe-credit/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="fecredit" data-name="FE CREDIT – Vay qua app FE Online 2.0" data-pos="chu_de" href="https://shorten.asia/bPaUdHpk" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="tnex">
-    <div class="card-top"><div class="lg"><img src="/logos/tnex.png" alt="Logo TNEX" loading="lazy"></div><div><h3>TNEX – Vay online chỉ cần CCCD</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="fecredit" data-name="FE CREDIT – Vay qua app FE Online 2.0" data-pos="chu_de" href="https://shorten.asia/bPaUdHpk" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/fe-credit/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="tnex">
+    <div class="cban"><div class="lg"><img src="/logos/tnex.png" alt="Logo TNEX" loading="lazy"></div></div>
+    <h3 class="ct">TNEX – Vay online chỉ cần CCCD</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>Đến 30 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>~30 phút</dd></div><div><dt>Lãi suất</dt><dd>24,4 – 32,5%/năm</dd></div></dl>
     
-    <div class="tags"><span class="tag">Đến 30 triệu</span><span class="tag">Tối đa 15 tháng</span><span class="tag">Không cần chứng minh thu nhập</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/tnex/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="tnex" data-name="TNEX – Vay online chỉ cần CCCD" data-pos="chu_de" href="https://shorten.asia/Ge99zzNB" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="maxvib">
-    <div class="card-top"><div class="lg"><img src="/logos/maxvib.png" alt="Logo MAX by VIB" loading="lazy"></div><div><h3>MAX by VIB – Vay &amp; mở thẻ online</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="tnex" data-name="TNEX – Vay online chỉ cần CCCD" data-pos="chu_de" href="https://shorten.asia/Ge99zzNB" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/tnex/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="maxvib">
+    <div class="cban"><div class="lg"><img src="/logos/maxvib.png" alt="Logo MAX by VIB" loading="lazy"></div></div>
+    <h3 class="ct">MAX by VIB – Vay &amp; mở thẻ online</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>Đến 1 tỷ</dd></div><div><dt>Thời gian duyệt</dt><dd>~3 phút</dd></div><div><dt>Lãi suất</dt><dd>Từ 0,92%/tháng</dd></div></dl>
     
-    <div class="tags"><span class="tag">Vay nhanh đến 30 triệu</span><span class="tag">Giải ngân 3 phút</span><span class="tag">Lãi từ 0,92%/tháng</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/max-vib/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="maxvib" data-name="MAX by VIB – Vay &amp; mở thẻ online" data-pos="chu_de" href="https://shorten.asia/W9E34whY" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div></div>
+    <a class="btn btn-gold cta" data-offer="maxvib" data-name="MAX by VIB – Vay &amp; mở thẻ online" data-pos="chu_de" href="https://shorten.asia/W9E34whY" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/max-vib/">Xem hướng dẫn chi tiết →</a></div></div>
 <h2>Vay tín chấp khác vay app thế nào?</h2>
 <div class="gtable"><table><thead><tr><th></th><th>Vay tín chấp ngân hàng / công ty tài chính</th><th>Vay qua app, trang so sánh</th></tr></thead><tbody>
 <tr><td>Hạn mức</td><td>Thường 10 – 100 triệu, có nơi đến 1 tỷ</td><td>Thường 500.000đ – 30 triệu</td></tr>

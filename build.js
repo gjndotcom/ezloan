@@ -40,11 +40,16 @@ const tget = k => k.split('.').reduce((a, p) => a && a[p], T);
 const logoSrc = o => /^https?:/.test(o.logo) ? o.logo : '/logos/' + o.logo + (/\.\w+$/.test(o.logo) ? '' : '.png');
 const logoHTML = o => o.logo ? `<div class="lg"><img src="${logoSrc(o)}" alt="Logo ${esc(brand(o))}" loading="lazy"></div>` : `<div class="lg mono">${esc(o.name.slice(0, 2).toUpperCase())}</div>`;
 const applyA = (o, cls, pos, label) => `<a class="btn btn-gold ${cls}" data-offer="${esc(o.id)}" data-name="${esc(o.name)}" data-pos="${pos}" href="${esc(o.link)}" target="_blank" rel="nofollow sponsored noopener">${label} ↗</a>`;
-const card = (o, pos = 'the') => `<div class="card${o.pin ? ' pin' : ''}" data-id="${esc(o.id)}">
-    <div class="card-top">${logoHTML(o)}<div><h3>${esc(o.name)}</h3></div></div>
+const card = (o, pos = 'the') => { /* cùng mẫu với renderOffers() trong index.html */
+  const f = (PC[o.id] && PC[o.id].card) || {}, isCard = verb(o) === 'mở thẻ';
+  return `<div class="card${o.pin ? ' pin' : ''}" data-id="${esc(o.id)}">
+    <div class="cban">${logoHTML(o)}</div>
+    <h3 class="ct">${esc(o.name)}</h3>
+    <dl class="crow"><div><dt>${isCard ? 'Hạn mức thẻ' : 'Hạn mức'}</dt><dd>${f.m || 'Theo hồ sơ'}</dd></div><div><dt>Thời gian duyệt</dt><dd>${f.t || 'Online'}</dd></div><div><dt>Lãi suất</dt><dd>${f.r || 'Theo hồ sơ'}</dd></div></dl>
     ${o.note ? `<p class="cnote">💬 ${o.note}</p>` : ''}
-    <div class="tags">${(o.tags || [T.online]).map(x => `<span class="tag">${x}</span>`).join('')}</div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="${url(o)}">${T.guide}</a>${applyA(o, 'btn-sm', pos, T.apply)}</div></div>`;
+    ${applyA(o, 'cta', pos, isCard ? 'Mở thẻ ngay' : 'Đăng ký vay')}
+    <a class="guide" href="${url(o)}">Xem hướng dẫn chi tiết →</a></div>`;
+};
 const faqHTML = f => f.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 const faqLD = f => ({ '@type': 'FAQPage', mainEntity: f.map(([q, a]) => ({ '@type': 'Question', name: strip(q), acceptedAnswer: { '@type': 'Answer', text: strip(a) } })) });
 const crumbLD = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: SITE + u })) });
@@ -298,7 +303,7 @@ window.COUNTRIES=${JSON.stringify({ VN: W.COUNTRIES.VN })};
 window.I18N=${JSON.stringify({ vi: T })};
 `,
   'seo.vn.js': `/* TẠO TỰ ĐỘNG bởi build.js từ seo.js — đừng sửa file này */
-window.SEO=${JSON.stringify(Object.fromEntries(O.map(o => [o.id, { slug: S[o.id].slug }])))};
+window.SEO=${JSON.stringify(Object.fromEntries(O.map(o => [o.id, { slug: S[o.id].slug, card: (PC[o.id] || {}).card, isCard: verb(o) === 'mở thẻ' }])))};
 `
 };
 for (const [f, t] of Object.entries(JSF)) fs.writeFileSync(path.join(ROOT, f), t);

@@ -114,6 +114,17 @@ mark{background:rgba(212,175,55,.3);color:var(--gold2);border-radius:3px;padding
 .card:hover{transform:translateY(-6px);box-shadow:0 18px 44px rgba(0,0,0,.6),0 0 40px rgba(212,175,55,.08)}
 .card:hover::before{opacity:1}
 .card-top{display:flex;align-items:center;gap:14px}
+/* thẻ đối tác kiểu mới: khung logo + 3 dòng thông tin + nút lớn */
+.card{gap:14px;overflow:hidden}
+.cban{margin:-22px -22px 2px;height:118px;display:grid;place-items:center;background:radial-gradient(circle at 50% 135%,rgba(212,175,55,.38),transparent 62%),linear-gradient(135deg,#1d1a10,#0e0e13);border-bottom:1px solid var(--line)}
+.cban .lg{width:80px;height:80px;border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.card .ct{font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.3px;line-height:1.35}
+.crow{margin:0}.crow div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.13);font-size:.9rem}
+.crow dt{color:var(--muted)}.crow dd{margin:0;font-weight:700;text-align:right;color:var(--text)}
+.card .cnote{margin:2px 0 0;font-size:.82rem;font-weight:500}
+.card .cta{width:100%;justify-content:center;border-radius:999px;padding:13px 16px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;margin-top:auto}
+.card .guide{display:block;text-align:center;font-size:.84rem;color:var(--gold2);margin-top:-4px}
+.card .guide:hover{text-decoration:underline}
 .lg{width:64px;height:64px;border-radius:14px;background:#fff;display:grid;place-items:center;overflow:hidden;flex-shrink:0;border:2px solid rgba(212,175,55,.6)}
 .lg img{width:100%;height:100%;object-fit:contain}
 .lg.mono{background:var(--grad);color:#111;font-weight:800;font-size:1.2rem}
@@ -284,22 +295,30 @@ gtag('js',new Date());gtag('config','G-57MC072XZZ');
 <p>Trả đúng hoặc trước hạn giúp bạn có lịch sử trả nợ tốt với đơn vị cho vay; một số nơi như Money Veo nhắc rằng trả đúng hoặc trước hạn để được nâng hạn mức ở lần sau. Tuy vậy không nơi nào đảm bảo chắc chắn duyệt hay tăng hạn mức. Xem thêm <a href="/tai-chinh-ca-nhan/cach-tang-han-muc-vay/">cách tăng hạn mức vay</a>. Nếu chưa đủ tiền trả, so sánh với phương án <a href="/tai-chinh-ca-nhan/gia-han-khoan-vay-online/">gia hạn khoản vay</a> thay vì để quá hạn.</p>
 <p>Dưới đây là một số đơn vị công khai lãi suất, ví dụ chi phí hoặc điều kiện tất toán sớm. Hãy đọc kỹ hợp đồng trước khi ký:</p>
 <div class="grid"><div class="card pin" data-id="moneyveo">
-    <div class="card-top"><div class="lg"><img src="/logos/moneyveo.png" alt="Logo Money Veo" loading="lazy"></div><div><h3>Money Veo (Top 3 dễ duyệt)</h3></div></div>
+    <div class="cban"><div class="lg"><img src="/logos/moneyveo.png" alt="Logo Money Veo" loading="lazy"></div></div>
+    <h3 class="ct">Money Veo (Top 3 dễ duyệt)</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>500k – 30 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>Tự động 24/7</dd></div><div><dt>Lãi suất</dt><dd>18,25%/năm</dd></div></dl>
     <p class="cnote">💬 Nên đăng ký đầu tiên, dễ duyệt nhất trong các app. Dạng web nên không bị cày danh bạ, cứ yên tâm thôiii. App đang đông người đăng ký nên OTP chậm, mọi người kiên nhẫn chờ, đừng thoát app kẻo tạch hồ sơ nha</p>
-    <div class="tags"><span class="tag">Dạng web</span><span class="tag">500k – 30 triệu</span><span class="tag">Lãi 18,25%/năm</span><span class="tag">Tuổi 20 – 80</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/money-veo/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="moneyveo" data-name="Money Veo (Top 3 dễ duyệt)" data-pos="bai_viet" href="https://go.goodaff.eu/moneyveo.vn/h9w9yb7tom" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="1178">
-    <div class="card-top"><div class="lg"><img src="/logos/vayxanh.png" alt="Logo Vay Xanh" loading="lazy"></div><div><h3>Vay Xanh – 0% lãi khoản đầu</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="moneyveo" data-name="Money Veo (Top 3 dễ duyệt)" data-pos="bai_viet" href="https://go.goodaff.eu/moneyveo.vn/h9w9yb7tom" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/money-veo/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="1178">
+    <div class="cban"><div class="lg"><img src="/logos/vayxanh.png" alt="Logo Vay Xanh" loading="lazy"></div></div>
+    <h3 class="ct">Vay Xanh – 0% lãi khoản đầu</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>500k – 15 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>15 phút – 24 giờ</dd></div><div><dt>Lãi suất</dt><dd>0% khoản đầu*</dd></div></dl>
     <p class="cnote">💬 Khoản vay đầu tiên 0% lãi và phí nếu trả đủ trong 7 ngày. Vay 500k – 15tr, chỉ cần CCCD, giải ngân về ATM hoặc MoMo</p>
-    <div class="tags"><span class="tag">0% lãi khoản đầu</span><span class="tag">500k – 15 triệu</span><span class="tag">Nợ xấu vẫn nộp hồ sơ</span><span class="tag">Giải ngân ATM/MoMo</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/vay-xanh/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="1178" data-name="Vay Xanh – 0% lãi khoản đầu" data-pos="bai_viet" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=1178" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="187">
-    <div class="card-top"><div class="lg"><img src="/logos/vayvnd.png" alt="Logo VayVnd" loading="lazy"></div><div><h3>VayVnd (Top 2 dễ duyệt)</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="1178" data-name="Vay Xanh – 0% lãi khoản đầu" data-pos="bai_viet" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=1178" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/vay-xanh/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="187">
+    <div class="cban"><div class="lg"><img src="/logos/vayvnd.png" alt="Logo VayVnd" loading="lazy"></div></div>
+    <h3 class="ct">VayVnd (Top 2 dễ duyệt)</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>1 – 15 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>~5 phút sau duyệt</dd></div><div><dt>Lãi suất</dt><dd>≤20%/năm + phí</dd></div></dl>
     <p class="cnote">💬 Con này siêu dễ, duyệt lần đầu có thể được 5 - 15tr</p>
-    <div class="tags"><span class="tag">1 – 15 triệu</span><span class="tag">Đăng ký 1 lần, nhiều nhà đầu tư</span><span class="tag">Hủy trong 24h miễn phí</span><span class="tag">Giải ngân trong ngày</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/vayvnd/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="187" data-name="VayVnd (Top 2 dễ duyệt)" data-pos="bai_viet" href="https://track.crezu.net/click?pid=8527&amp;offer_id=187" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="vpbank">
-    <div class="card-top"><div class="lg"><img src="/logos/vpbank.svg" alt="Logo VPBank vay tín chấp" loading="lazy"></div><div><h3>VPBank – Vay tín chấp</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="187" data-name="VayVnd (Top 2 dễ duyệt)" data-pos="bai_viet" href="https://track.crezu.net/click?pid=8527&amp;offer_id=187" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/vayvnd/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="vpbank">
+    <div class="cban"><div class="lg"><img src="/logos/vpbank.svg" alt="Logo VPBank vay tín chấp" loading="lazy"></div></div>
+    <h3 class="ct">VPBank – Vay tín chấp</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>10 – 100 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>Trong ngày làm việc</dd></div><div><dt>Lãi suất</dt><dd>Theo hồ sơ</dd></div></dl>
     
-    <div class="tags"><span class="tag">10 – 100 triệu</span><span class="tag">6 – 60 tháng</span><span class="tag">Không cần tài sản đảm bảo</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/vpbank-vay-tin-chap/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="vpbank" data-name="VPBank – Vay tín chấp" data-pos="bai_viet" href="https://shorten.asia/2B4zAmf1" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div></div>
+    <a class="btn btn-gold cta" data-offer="vpbank" data-name="VPBank – Vay tín chấp" data-pos="bai_viet" href="https://shorten.asia/2B4zAmf1" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/vpbank-vay-tin-chap/">Xem hướng dẫn chi tiết →</a></div></div>
 <p>Vay là phải trả. Trước khi vay, xem tổng số tiền phải trả và điều khoản trả trước hạn; không chuyển bất kỳ khoản phí nào trước khi nhận tiền. Cần kỳ hạn dài hơn, xem thêm các lựa chọn <a href="/vay-tin-chap/">vay tín chấp</a>.</p>
 <h2>Câu hỏi thường gặp</h2><div class="faq"><details><summary>Trả nợ trước hạn có bị phạt không?</summary><p>Tùy hợp đồng. Có nơi không thu phí, có nơi thu theo % số tiền trả trước (ví dụ VPBank vay tín chấp 1% – 5% tùy thời điểm). Hãy đọc mục trả nợ trước hạn trong hợp đồng.</p></details><details><summary>Tất toán sớm khoản vay online có được giảm phí dịch vụ không?</summary><p>Không phải lúc nào cũng được. Phần lãi tính theo ngày thường giảm, còn phí tư vấn, phí dịch vụ có thể vẫn thu đủ. Hỏi số tiền tất toán chính xác trước khi trả.</p></details><details><summary>Nên trả trước hạn hay giữ tiền dự phòng?</summary><p>Nếu phần tiết kiệm nhỏ hoặc bạn không còn tiền cho chi tiêu thiết yếu, nên giữ một khoản dự phòng. Trả sớm có lợi nhất khi khoản vay còn dài và không có phí tất toán cao.</p></details></div>
 <h2>Bài viết khác</h2><div class="posts"><a class="post" href="/tai-chinh-ca-nhan/checklist-truoc-khi-ky-hop-dong-vay/"><b>Checklist 10 điều phải đọc trước khi ký hợp đồng vay tiền</b><span>Trước khi bấm "Đồng ý" hay ký tên, hãy chắc chắn bạn biết ai cho vay, bạn thực nhận bao nhiêu, tổng cộng phải trả bao nh…</span></a><a class="post" href="/tai-chinh-ca-nhan/quyen-cua-nguoi-vay-khi-bi-doi-no/"><b>Quyền của người vay khi bị đòi nợ sai cách: làm gì để tự bảo vệ?</b><span>Nợ thì phải trả, nhưng việc đòi nợ cũng phải đúng pháp luật: bên cho vay được nhắc nợ, thông báo và khởi kiện, nhưng khô…</span></a><a class="post" href="/tai-chinh-ca-nhan/bao-hiem-khoan-vay-co-bat-buoc-khong/"><b>Bảo hiểm khoản vay có bắt buộc không? Những điều cần biết trước khi ký</b><span>Với vay tín chấp tiêu dùng, bảo hiểm đi kèm khoản vay thường là sản phẩm tự nguyện: bạn có quyền nói "không" và khoản va…</span></a></div>

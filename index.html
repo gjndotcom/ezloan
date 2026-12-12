@@ -113,6 +113,17 @@ mark{background:rgba(212,175,55,.3);color:var(--gold2);border-radius:3px;padding
 .card:hover{transform:translateY(-6px);box-shadow:0 18px 44px rgba(0,0,0,.6),0 0 40px rgba(212,175,55,.08)}
 .card:hover::before{opacity:1}
 .card-top{display:flex;align-items:center;gap:14px}
+/* thẻ đối tác kiểu mới: khung logo + 3 dòng thông tin + nút lớn */
+.card{gap:14px;overflow:hidden}
+.cban{margin:-22px -22px 2px;height:118px;display:grid;place-items:center;background:radial-gradient(circle at 50% 135%,rgba(212,175,55,.38),transparent 62%),linear-gradient(135deg,#1d1a10,#0e0e13);border-bottom:1px solid var(--line)}
+.cban .lg{width:80px;height:80px;border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.card .ct{font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.3px;line-height:1.35}
+.crow{margin:0}.crow div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.13);font-size:.9rem}
+.crow dt{color:var(--muted)}.crow dd{margin:0;font-weight:700;text-align:right;color:var(--text)}
+.card .cnote{margin:2px 0 0;font-size:.82rem;font-weight:500}
+.card .cta{width:100%;justify-content:center;border-radius:999px;padding:13px 16px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;margin-top:auto}
+.card .guide{display:block;text-align:center;font-size:.84rem;color:var(--gold2);margin-top:-4px}
+.card .guide:hover{text-decoration:underline}
 .lg{width:64px;height:64px;border-radius:14px;background:#fff;display:grid;place-items:center;overflow:hidden;flex-shrink:0;border:2px solid rgba(212,175,55,.6)}
 .lg img{width:100%;height:100%;object-fit:contain}
 .lg.mono{background:var(--grad);color:#111;font-weight:800;font-size:1.2rem}
@@ -263,62 +274,90 @@ gtag('js',new Date());gtag('config','G-57MC072XZZ');
     <button type="button" id="qClear" aria-label="Xóa">✕</button>
   </label>
   <div class="grid" id="grid"><!--B:cards--><div class="card pin" data-id="178">
-    <div class="card-top"><div class="lg"><img src="/logos/moneycat.png" alt="Logo MoneyCat" loading="lazy"></div><div><h3>MoneyCat (Top 1 dễ duyệt)</h3></div></div>
+    <div class="cban"><div class="lg"><img src="/logos/moneycat.png" alt="Logo MoneyCat" loading="lazy"></div></div>
+    <h3 class="ct">MoneyCat (Top 1 dễ duyệt)</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>500k – 10 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>~5 phút, 24/7</dd></div><div><dt>Lãi suất</dt><dd>18%/năm + phí</dd></div></dl>
     <p class="cnote">💬 Con này nhận nợ xấu, vay được từ 500k - 10tr, duyệt lẹ lắm</p>
-    <div class="tags"><span class="tag">500k – 10 triệu</span><span class="tag">0% lãi khách mới*</span><span class="tag">Nợ xấu vẫn nộp hồ sơ</span><span class="tag">Giải ngân 24/7</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/moneycat/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="178" data-name="MoneyCat (Top 1 dễ duyệt)" data-pos="the" href="https://track.crezu.net/click?pid=8527&amp;offer_id=178" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="187">
-    <div class="card-top"><div class="lg"><img src="/logos/vayvnd.png" alt="Logo VayVnd" loading="lazy"></div><div><h3>VayVnd (Top 2 dễ duyệt)</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="178" data-name="MoneyCat (Top 1 dễ duyệt)" data-pos="the" href="https://track.crezu.net/click?pid=8527&amp;offer_id=178" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/moneycat/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="187">
+    <div class="cban"><div class="lg"><img src="/logos/vayvnd.png" alt="Logo VayVnd" loading="lazy"></div></div>
+    <h3 class="ct">VayVnd (Top 2 dễ duyệt)</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>1 – 15 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>~5 phút sau duyệt</dd></div><div><dt>Lãi suất</dt><dd>≤20%/năm + phí</dd></div></dl>
     <p class="cnote">💬 Con này siêu dễ, duyệt lần đầu có thể được 5 - 15tr</p>
-    <div class="tags"><span class="tag">1 – 15 triệu</span><span class="tag">Đăng ký 1 lần, nhiều nhà đầu tư</span><span class="tag">Hủy trong 24h miễn phí</span><span class="tag">Giải ngân trong ngày</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/vayvnd/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="187" data-name="VayVnd (Top 2 dễ duyệt)" data-pos="the" href="https://track.crezu.net/click?pid=8527&amp;offer_id=187" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="moneyveo">
-    <div class="card-top"><div class="lg"><img src="/logos/moneyveo.png" alt="Logo Money Veo" loading="lazy"></div><div><h3>Money Veo (Top 3 dễ duyệt)</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="187" data-name="VayVnd (Top 2 dễ duyệt)" data-pos="the" href="https://track.crezu.net/click?pid=8527&amp;offer_id=187" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/vayvnd/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="moneyveo">
+    <div class="cban"><div class="lg"><img src="/logos/moneyveo.png" alt="Logo Money Veo" loading="lazy"></div></div>
+    <h3 class="ct">Money Veo (Top 3 dễ duyệt)</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>500k – 30 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>Tự động 24/7</dd></div><div><dt>Lãi suất</dt><dd>18,25%/năm</dd></div></dl>
     <p class="cnote">💬 Nên đăng ký đầu tiên, dễ duyệt nhất trong các app. Dạng web nên không bị cày danh bạ, cứ yên tâm thôiii. App đang đông người đăng ký nên OTP chậm, mọi người kiên nhẫn chờ, đừng thoát app kẻo tạch hồ sơ nha</p>
-    <div class="tags"><span class="tag">Dạng web</span><span class="tag">500k – 30 triệu</span><span class="tag">Lãi 18,25%/năm</span><span class="tag">Tuổi 20 – 80</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/money-veo/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="moneyveo" data-name="Money Veo (Top 3 dễ duyệt)" data-pos="the" href="https://go.goodaff.eu/moneyveo.vn/h9w9yb7tom" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="vpbank">
-    <div class="card-top"><div class="lg"><img src="/logos/vpbank.svg" alt="Logo VPBank vay tín chấp" loading="lazy"></div><div><h3>VPBank – Vay tín chấp</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="moneyveo" data-name="Money Veo (Top 3 dễ duyệt)" data-pos="the" href="https://go.goodaff.eu/moneyveo.vn/h9w9yb7tom" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/money-veo/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="vpbank">
+    <div class="cban"><div class="lg"><img src="/logos/vpbank.svg" alt="Logo VPBank vay tín chấp" loading="lazy"></div></div>
+    <h3 class="ct">VPBank – Vay tín chấp</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>10 – 100 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>Trong ngày làm việc</dd></div><div><dt>Lãi suất</dt><dd>Theo hồ sơ</dd></div></dl>
     
-    <div class="tags"><span class="tag">10 – 100 triệu</span><span class="tag">6 – 60 tháng</span><span class="tag">Không cần tài sản đảm bảo</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/vpbank-vay-tin-chap/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="vpbank" data-name="VPBank – Vay tín chấp" data-pos="the" href="https://shorten.asia/2B4zAmf1" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="1178">
-    <div class="card-top"><div class="lg"><img src="/logos/vayxanh.png" alt="Logo Vay Xanh" loading="lazy"></div><div><h3>Vay Xanh – 0% lãi khoản đầu</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="vpbank" data-name="VPBank – Vay tín chấp" data-pos="the" href="https://shorten.asia/2B4zAmf1" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/vpbank-vay-tin-chap/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="1178">
+    <div class="cban"><div class="lg"><img src="/logos/vayxanh.png" alt="Logo Vay Xanh" loading="lazy"></div></div>
+    <h3 class="ct">Vay Xanh – 0% lãi khoản đầu</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>500k – 15 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>15 phút – 24 giờ</dd></div><div><dt>Lãi suất</dt><dd>0% khoản đầu*</dd></div></dl>
     <p class="cnote">💬 Khoản vay đầu tiên 0% lãi và phí nếu trả đủ trong 7 ngày. Vay 500k – 15tr, chỉ cần CCCD, giải ngân về ATM hoặc MoMo</p>
-    <div class="tags"><span class="tag">0% lãi khoản đầu</span><span class="tag">500k – 15 triệu</span><span class="tag">Nợ xấu vẫn nộp hồ sơ</span><span class="tag">Giải ngân ATM/MoMo</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/vay-xanh/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="1178" data-name="Vay Xanh – 0% lãi khoản đầu" data-pos="the" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=1178" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="vpbankcard">
-    <div class="card-top"><div class="lg"><img src="/logos/vpbank.svg" alt="Logo Thẻ tín dụng VPBank" loading="lazy"></div><div><h3>VPBank – Mở thẻ tín dụng online</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="1178" data-name="Vay Xanh – 0% lãi khoản đầu" data-pos="the" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=1178" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/vay-xanh/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="vpbankcard">
+    <div class="cban"><div class="lg"><img src="/logos/vpbank.svg" alt="Logo Thẻ tín dụng VPBank" loading="lazy"></div></div>
+    <h3 class="ct">VPBank – Mở thẻ tín dụng online</h3>
+    <dl class="crow"><div><dt>Hạn mức thẻ</dt><dd>5 – 100 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>Vài phút</dd></div><div><dt>Lãi suất</dt><dd>2,79 – 3,99%/tháng</dd></div></dl>
     
-    <div class="tags"><span class="tag">Hạn mức đến 100 triệu</span><span class="tag">Mở thẻ 100% online</span><span class="tag">Nhiều dòng thẻ hoàn tiền</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/vpbank-the-tin-dung/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="vpbankcard" data-name="VPBank – Mở thẻ tín dụng online" data-pos="the" href="https://shorten.asia/A9R32ABP" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="fecredit">
-    <div class="card-top"><div class="lg"><img src="/logos/fecredit.png" alt="Logo FE CREDIT" loading="lazy"></div><div><h3>FE CREDIT – Vay qua app FE Online 2.0</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="vpbankcard" data-name="VPBank – Mở thẻ tín dụng online" data-pos="the" href="https://shorten.asia/A9R32ABP" target="_blank" rel="nofollow sponsored noopener">Mở thẻ ngay ↗</a>
+    <a class="guide" href="/vpbank-the-tin-dung/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="fecredit">
+    <div class="cban"><div class="lg"><img src="/logos/fecredit.png" alt="Logo FE CREDIT" loading="lazy"></div></div>
+    <h3 class="ct">FE CREDIT – Vay qua app FE Online 2.0</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>Theo hồ sơ</dd></div><div><dt>Thời gian duyệt</dt><dd>Online qua app</dd></div><div><dt>Lãi suất</dt><dd>Theo hồ sơ</dd></div></dl>
     
-    <div class="tags"><span class="tag">Tiền mặt linh hoạt</span><span class="tag">Đăng ký 100% online</span><span class="tag">Nhận tiền qua UBank</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/fe-credit/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="fecredit" data-name="FE CREDIT – Vay qua app FE Online 2.0" data-pos="the" href="https://shorten.asia/bPaUdHpk" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="tnex">
-    <div class="card-top"><div class="lg"><img src="/logos/tnex.png" alt="Logo TNEX" loading="lazy"></div><div><h3>TNEX – Vay online chỉ cần CCCD</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="fecredit" data-name="FE CREDIT – Vay qua app FE Online 2.0" data-pos="the" href="https://shorten.asia/bPaUdHpk" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/fe-credit/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="tnex">
+    <div class="cban"><div class="lg"><img src="/logos/tnex.png" alt="Logo TNEX" loading="lazy"></div></div>
+    <h3 class="ct">TNEX – Vay online chỉ cần CCCD</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>Đến 30 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>~30 phút</dd></div><div><dt>Lãi suất</dt><dd>24,4 – 32,5%/năm</dd></div></dl>
     
-    <div class="tags"><span class="tag">Đến 30 triệu</span><span class="tag">Tối đa 15 tháng</span><span class="tag">Không cần chứng minh thu nhập</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/tnex/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="tnex" data-name="TNEX – Vay online chỉ cần CCCD" data-pos="the" href="https://shorten.asia/Ge99zzNB" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card pin" data-id="maxvib">
-    <div class="card-top"><div class="lg"><img src="/logos/maxvib.png" alt="Logo MAX by VIB" loading="lazy"></div><div><h3>MAX by VIB – Vay &amp; mở thẻ online</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="tnex" data-name="TNEX – Vay online chỉ cần CCCD" data-pos="the" href="https://shorten.asia/Ge99zzNB" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/tnex/">Xem hướng dẫn chi tiết →</a></div><div class="card pin" data-id="maxvib">
+    <div class="cban"><div class="lg"><img src="/logos/maxvib.png" alt="Logo MAX by VIB" loading="lazy"></div></div>
+    <h3 class="ct">MAX by VIB – Vay &amp; mở thẻ online</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>Đến 1 tỷ</dd></div><div><dt>Thời gian duyệt</dt><dd>~3 phút</dd></div><div><dt>Lãi suất</dt><dd>Từ 0,92%/tháng</dd></div></dl>
     
-    <div class="tags"><span class="tag">Vay nhanh đến 30 triệu</span><span class="tag">Giải ngân 3 phút</span><span class="tag">Lãi từ 0,92%/tháng</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/max-vib/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="maxvib" data-name="MAX by VIB – Vay &amp; mở thẻ online" data-pos="the" href="https://shorten.asia/W9E34whY" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card" data-id="412">
-    <div class="card-top"><div class="lg"><img src="/logos/cashspace-vn.png" alt="Logo Cash Space" loading="lazy"></div><div><h3>Cash Space – 0% khoản đầu</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="maxvib" data-name="MAX by VIB – Vay &amp; mở thẻ online" data-pos="the" href="https://shorten.asia/W9E34whY" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/max-vib/">Xem hướng dẫn chi tiết →</a></div><div class="card" data-id="412">
+    <div class="cban"><div class="lg"><img src="/logos/cashspace-vn.png" alt="Logo Cash Space" loading="lazy"></div></div>
+    <h3 class="ct">Cash Space – 0% khoản đầu</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>500k – 20 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>~15 phút</dd></div><div><dt>Lãi suất</dt><dd>0 – 36%/năm</dd></div></dl>
     <p class="cnote">💬 Điền 1 form nhận nhiều đề xuất cùng lúc, nhiều đối tác 0% lãi cho khách mới. Vay 500k – 20tr, có đối tác không xét lịch sử tín dụng</p>
-    <div class="tags"><span class="tag">500k – 20 triệu</span><span class="tag">0% lãi khách mới*</span><span class="tag">So sánh nhiều đối tác</span><span class="tag">Miễn phí</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/cashspace/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="412" data-name="Cash Space – 0% khoản đầu" data-pos="the" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=412" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card" data-id="239">
-    <div class="card-top"><div class="lg"><img src="/logos/crezu-vn.png" alt="Logo Crezu" loading="lazy"></div><div><h3>Crezu – So sánh khoản vay 0%</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="412" data-name="Cash Space – 0% khoản đầu" data-pos="the" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=412" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/cashspace/">Xem hướng dẫn chi tiết →</a></div><div class="card" data-id="239">
+    <div class="cban"><div class="lg"><img src="/logos/crezu-vn.png" alt="Logo Crezu" loading="lazy"></div></div>
+    <h3 class="ct">Crezu – So sánh khoản vay 0%</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>500k – 20 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>Từ ~7 phút</dd></div><div><dt>Lãi suất</dt><dd>0 – 36%/năm</dd></div></dl>
     <p class="cnote">💬 Chỉ cần số điện thoại, 2 phút điền đơn là có danh sách đề xuất từ nhiều bên. Vay 500k – 20tr, khách mới có thể được 0% khoản đầu</p>
-    <div class="tags"><span class="tag">500k – 20 triệu</span><span class="tag">0% khoản đầu*</span><span class="tag">Điền đơn 2 phút</span><span class="tag">Miễn phí, 24/7</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/crezu/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="239" data-name="Crezu – So sánh khoản vay 0%" data-pos="the" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=239" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card" data-id="credy">
-    <div class="card-top"><div class="lg"><img src="/logos/credy.svg" alt="Logo Credy" loading="lazy"></div><div><h3>Credy – Khoản đầu miễn phí</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="239" data-name="Crezu – So sánh khoản vay 0%" data-pos="the" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=239" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/crezu/">Xem hướng dẫn chi tiết →</a></div><div class="card" data-id="credy">
+    <div class="cban"><div class="lg"><img src="/logos/credy.svg" alt="Logo Credy" loading="lazy"></div></div>
+    <h3 class="ct">Credy – Khoản đầu miễn phí</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>Đến 15 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>Phản hồi vài giây</dd></div><div><dt>Lãi suất</dt><dd>0 – 47%/năm</dd></div></dl>
     <p class="cnote">💬 Khoản vay đầu tiên miễn phí, phản hồi sau vài giây. Vay đến 15tr, trả góp 3 – 24 tháng, Credy không tự kiểm tra lịch sử nợ</p>
-    <div class="tags"><span class="tag">Đến 15 triệu</span><span class="tag">Trả 3 – 24 tháng</span><span class="tag">Khoản đầu miễn phí*</span><span class="tag">Phản hồi vài giây</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/credy/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="credy" data-name="Credy – Khoản đầu miễn phí" data-pos="the" href="https://go.goodaff.eu/credy.vn/h9w9yb7tom" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card" data-id="dong247">
-    <div class="card-top"><div class="lg"><img src="/logos/dong247.png" alt="Logo Dong247" loading="lazy"></div><div><h3>Dong247 – So sánh 25+ đối tác</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="credy" data-name="Credy – Khoản đầu miễn phí" data-pos="the" href="https://go.goodaff.eu/credy.vn/h9w9yb7tom" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/credy/">Xem hướng dẫn chi tiết →</a></div><div class="card" data-id="dong247">
+    <div class="cban"><div class="lg"><img src="/logos/dong247.png" alt="Logo Dong247" loading="lazy"></div></div>
+    <h3 class="ct">Dong247 – So sánh 25+ đối tác</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>500k – 30 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>So sánh ~2 phút</dd></div><div><dt>Lãi suất</dt><dd>0 – 20%/năm</dd></div></dl>
     <p class="cnote">💬 1 lần đăng ký so sánh hơn 25 công ty tài chính, chọn được nhiều khoản vay cùng lúc. Vay 500k – 30tr, lãi tối đa 20%/năm</p>
-    <div class="tags"><span class="tag">500k – 30 triệu</span><span class="tag">Hơn 25 đối tác</span><span class="tag">Lãi tối đa 20%/năm</span><span class="tag">Miễn phí, 24/7</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/dong247/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="dong247" data-name="Dong247 – So sánh 25+ đối tác" data-pos="the" href="https://go.dinos.click/click?a=82662&amp;o=302" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card" data-id="1011">
-    <div class="card-top"><div class="lg"><img src="/logos/vaymeo.svg" alt="Logo Vay Mèo" loading="lazy"></div><div><h3>VayMeo (Nhận nợ xấu)</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="dong247" data-name="Dong247 – So sánh 25+ đối tác" data-pos="the" href="https://go.dinos.click/click?a=82662&amp;o=302" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/dong247/">Xem hướng dẫn chi tiết →</a></div><div class="card" data-id="1011">
+    <div class="cban"><div class="lg"><img src="/logos/vaymeo.svg" alt="Logo Vay Mèo" loading="lazy"></div></div>
+    <h3 class="ct">VayMeo (Nhận nợ xấu)</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>500k – 30 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>Tùy đối tác</dd></div><div><dt>Lãi suất</dt><dd>0 – 36%/năm</dd></div></dl>
     <p class="cnote">💬 Con này siêu dễ vay nha anh em</p>
-    <div class="tags"><span class="tag">500k – 30 triệu</span><span class="tag">So sánh nhiều đối tác</span><span class="tag">Miễn phí</span><span class="tag">Nợ xấu vẫn nộp hồ sơ</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/vaymeo/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="1011" data-name="VayMeo (Nhận nợ xấu)" data-pos="the" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=1011" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><!--/B:cards--></div>
+    <a class="btn btn-gold cta" data-offer="1011" data-name="VayMeo (Nhận nợ xấu)" data-pos="the" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=1011" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/vaymeo/">Xem hướng dẫn chi tiết →</a></div><!--/B:cards--></div>
 </div></section>
 
 <section id="how" style="background:var(--bg2)"><div class="wrap">
@@ -350,7 +389,7 @@ gtag('js',new Date());gtag('config','G-57MC072XZZ');
 
 <div class="modal" id="modal"><div class="modal-box" id="mbox"></div></div>
 
-<!--B:js--><script src="offers.vn.js?v=215aa80d"></script><script src="i18n.vi.js?v=5d30e621"></script><script src="seo.vn.js?v=c3119999"></script><!--/B:js-->
+<!--B:js--><script src="offers.vn.js?v=215aa80d"></script><script src="i18n.vi.js?v=5d30e621"></script><script src="seo.vn.js?v=222e4e0c"></script><!--/B:js-->
 <script>
 /* ====== TRANG CHỈ DÀNH CHO VIỆT NAM ======
    Chỉ hiện khoản vay có cc:"VN" và đã có link. Muốn mở lại nhiều nước: xem lịch sử git (commit c2fca7d). */
@@ -383,11 +422,15 @@ function renderOffers(){
   const list=k?LIST.filter(o=>norm(o.name+' '+(o.tags||[]).join(' ')).includes(k)):LIST;
   const hl=s=>{ if(!k) return s; const i=norm(s).indexOf(k); return i<0?s:s.slice(0,i)+'<mark>'+s.slice(i,i+k.length)+'</mark>'+s.slice(i+k.length); };
   if(!list.length){ grid.innerHTML=`<div class="empty">${t('noresult')} “${raw.replace(/[<>&"]/g,'')}”</div>`; return; }
-  grid.innerHTML=list.map(o=>`<div class="card${o.pin?' pin':''}" data-id="${o.id}">
-    <div class="card-top">${logoHTML(o)}<div><h3>${hl(o.name)}</h3></div></div>
+  /* cùng mẫu với card() trong build.js */
+  grid.innerHTML=list.map(o=>{ const f=(S[o.id]&&S[o.id].card)||{}, isCard=!!(S[o.id]&&S[o.id].isCard);
+    return `<div class="card${o.pin?' pin':''}" data-id="${o.id}">
+    <div class="cban">${logoHTML(o)}</div>
+    <h3 class="ct">${hl(o.name)}</h3>
+    <dl class="crow"><div><dt>${isCard?'Hạn mức thẻ':'Hạn mức'}</dt><dd>${f.m||'Theo hồ sơ'}</dd></div><div><dt>Thời gian duyệt</dt><dd>${f.t||'Online'}</dd></div><div><dt>Lãi suất</dt><dd>${f.r||'Theo hồ sơ'}</dd></div></dl>
     ${o.note?`<p class="cnote">💬 ${o.note}</p>`:''}
-    <div class="tags">${(o.tags||[t('online')]).map(x=>`<span class="tag">${x}</span>`).join('')}</div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="${url(o)}">${t('guide')}</a>${applyBtn(o,'btn-sm')}</div></div>`).join('');
+    <a class="btn btn-gold cta" data-offer="${o.id}" data-pos="the" href="${o.link}" target="_blank" rel="nofollow sponsored noopener">${isCard?'Mở thẻ ngay':'Đăng ký vay'} ↗</a>
+    <a class="guide" href="${url(o)}">Xem hướng dẫn chi tiết →</a></div>`; }).join('');
 }
 
 function openGuide(o){

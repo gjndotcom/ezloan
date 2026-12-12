@@ -114,6 +114,17 @@ mark{background:rgba(212,175,55,.3);color:var(--gold2);border-radius:3px;padding
 .card:hover{transform:translateY(-6px);box-shadow:0 18px 44px rgba(0,0,0,.6),0 0 40px rgba(212,175,55,.08)}
 .card:hover::before{opacity:1}
 .card-top{display:flex;align-items:center;gap:14px}
+/* thẻ đối tác kiểu mới: khung logo + 3 dòng thông tin + nút lớn */
+.card{gap:14px;overflow:hidden}
+.cban{margin:-22px -22px 2px;height:118px;display:grid;place-items:center;background:radial-gradient(circle at 50% 135%,rgba(212,175,55,.38),transparent 62%),linear-gradient(135deg,#1d1a10,#0e0e13);border-bottom:1px solid var(--line)}
+.cban .lg{width:80px;height:80px;border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.card .ct{font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.3px;line-height:1.35}
+.crow{margin:0}.crow div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.13);font-size:.9rem}
+.crow dt{color:var(--muted)}.crow dd{margin:0;font-weight:700;text-align:right;color:var(--text)}
+.card .cnote{margin:2px 0 0;font-size:.82rem;font-weight:500}
+.card .cta{width:100%;justify-content:center;border-radius:999px;padding:13px 16px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;margin-top:auto}
+.card .guide{display:block;text-align:center;font-size:.84rem;color:var(--gold2);margin-top:-4px}
+.card .guide:hover{text-decoration:underline}
 .lg{width:64px;height:64px;border-radius:14px;background:#fff;display:grid;place-items:center;overflow:hidden;flex-shrink:0;border:2px solid rgba(212,175,55,.6)}
 .lg img{width:100%;height:100%;object-fit:contain}
 .lg.mono{background:var(--grad);color:#111;font-weight:800;font-size:1.2rem}
@@ -248,14 +259,18 @@ gtag('js',new Date());gtag('config','G-57MC072XZZ');
 <tr><td>Phí dịch vụ</td><td colspan="2">Miễn phí với người dùng</td></tr>
 </tbody></table></div>
 <div class="grid"><div class="card" data-id="412">
-    <div class="card-top"><div class="lg"><img src="/logos/cashspace-vn.png" alt="Logo Cash Space" loading="lazy"></div><div><h3>Cash Space – 0% khoản đầu</h3></div></div>
+    <div class="cban"><div class="lg"><img src="/logos/cashspace-vn.png" alt="Logo Cash Space" loading="lazy"></div></div>
+    <h3 class="ct">Cash Space – 0% khoản đầu</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>500k – 20 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>~15 phút</dd></div><div><dt>Lãi suất</dt><dd>0 – 36%/năm</dd></div></dl>
     <p class="cnote">💬 Điền 1 form nhận nhiều đề xuất cùng lúc, nhiều đối tác 0% lãi cho khách mới. Vay 500k – 20tr, có đối tác không xét lịch sử tín dụng</p>
-    <div class="tags"><span class="tag">500k – 20 triệu</span><span class="tag">0% lãi khách mới*</span><span class="tag">So sánh nhiều đối tác</span><span class="tag">Miễn phí</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/cashspace/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="412" data-name="Cash Space – 0% khoản đầu" data-pos="bai_viet" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=412" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div><div class="card" data-id="239">
-    <div class="card-top"><div class="lg"><img src="/logos/crezu-vn.png" alt="Logo Crezu" loading="lazy"></div><div><h3>Crezu – So sánh khoản vay 0%</h3></div></div>
+    <a class="btn btn-gold cta" data-offer="412" data-name="Cash Space – 0% khoản đầu" data-pos="bai_viet" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=412" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/cashspace/">Xem hướng dẫn chi tiết →</a></div><div class="card" data-id="239">
+    <div class="cban"><div class="lg"><img src="/logos/crezu-vn.png" alt="Logo Crezu" loading="lazy"></div></div>
+    <h3 class="ct">Crezu – So sánh khoản vay 0%</h3>
+    <dl class="crow"><div><dt>Hạn mức</dt><dd>500k – 20 triệu</dd></div><div><dt>Thời gian duyệt</dt><dd>Từ ~7 phút</dd></div><div><dt>Lãi suất</dt><dd>0 – 36%/năm</dd></div></dl>
     <p class="cnote">💬 Chỉ cần số điện thoại, 2 phút điền đơn là có danh sách đề xuất từ nhiều bên. Vay 500k – 20tr, khách mới có thể được 0% khoản đầu</p>
-    <div class="tags"><span class="tag">500k – 20 triệu</span><span class="tag">0% khoản đầu*</span><span class="tag">Điền đơn 2 phút</span><span class="tag">Miễn phí, 24/7</span></div>
-    <div class="card-foot"><a class="btn btn-ghost btn-sm guide" href="/crezu/">Hướng dẫn</a><a class="btn btn-gold btn-sm" data-offer="239" data-name="Crezu – So sánh khoản vay 0%" data-pos="bai_viet" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=239" target="_blank" rel="nofollow sponsored noopener">Đăng ký ↗</a></div></div></div>
+    <a class="btn btn-gold cta" data-offer="239" data-name="Crezu – So sánh khoản vay 0%" data-pos="bai_viet" href="https://track.leadsmatcher.com/click?pid=8527&amp;offer_id=239" target="_blank" rel="nofollow sponsored noopener">Đăng ký vay ↗</a>
+    <a class="guide" href="/crezu/">Xem hướng dẫn chi tiết →</a></div></div>
 <h2>Có nên đăng ký cả hai?</h2>
 <p>Thường <b>không cần</b>. Vì cùng công ty, danh sách đối tác cho vay của hai trang có thể trùng nhau nhiều. Đăng ký cả hai dễ khiến bạn nhận nhiều tin nhắn, cuộc gọi mà không tăng thêm nhiều cơ hội. Hãy chọn một trang, sau đó so sánh với nền tảng khác công ty như <a href="/dong247/">Dong247</a> hoặc <a href="/vaymeo/">Vay Mèo</a> nếu muốn thêm lựa chọn.</p>
 <h2>Chọn trang nào?</h2>
