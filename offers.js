@@ -458,6 +458,32 @@ window.OFFERS = [
      "Không chuyển bất kỳ khoản phí nào trước khi nhận tiền."
     ]
    }},
+  /* ---- LETO Credit (Adpia) — thông tin tóm tắt từ letocredit-vn.com (12/2026) ---- */
+  {id:"letocredit",name:"LETO Credit – So sánh vay 2 phút",cc:"VN",from:"VN",
+   note:"Đăng ký 2 phút, chọn khoản vay trong danh sách, vay đến 20tr, lãi tối đa 20%/năm, nhận mọi nguồn thu nhập",
+   logo:"letocredit",epc:0,link:"https://click.adpia.vn/tracking.php?m=letocredit&a=A100157624&l=9999",
+   tags:["200k – 20 triệu","91 ngày – 36 tháng","Lãi tối đa 20%/năm","Miễn phí, 24/7"],
+   guide:{
+    info:[["Số tiền","200.000đ – 20.000.000đ"],["Kỳ hạn","Từ 91 ngày đến 36 tháng"],["Lãi suất (APR)","0% – 20%/năm, tùy bên cho vay"],["Đăng ký","Chưa đến 2 phút"],["Nhận tiền","Thường 15 – 30 phút sau khi được duyệt"],["Phí dịch vụ LETO Credit","Miễn phí, không cần nhập thẻ hay mã SMS"]],
+    req:["Thông tin cá nhân cơ bản","CCCD để xác minh danh tính","Khai báo thu nhập hiện tại (chấp nhận mọi nguồn thu)","Tài khoản ngân hàng chính chủ","Đáp ứng điều kiện của bên cho vay"],
+    steps:[
+     ["Đăng ký trên web","Bấm nút Đăng ký trên thẻ này. Chọn số tiền và điền thông tin cơ bản, mất chưa đến 2 phút."],
+     ["Chọn khoản vay","LETO Credit hiện danh sách khoản vay từ các bên cho vay. So sánh số tiền, kỳ hạn, lãi suất rồi chọn bên phù hợp."],
+     ["Hoàn tất hồ sơ tại bên cho vay","Bạn được chuyển sang trang bên cho vay để xác minh CCCD và ký hợp đồng online."],
+     ["Nhận tiền","Sau khi được duyệt, tiền thường về tài khoản ngân hàng trong 15 – 30 phút, tùy bên cho vay và ngân hàng."]
+    ],
+    table:{title:"Ví dụ chi phí (theo trang LETO Credit)",
+     head:["Số tiền vay","Kỳ hạn","Lãi suất năm","Tiền lãi","Tổng phải trả"],
+     rows:[["10.000.000đ","12 tháng","12%","≈1.200.000đ","≈11.200.000đ"]],
+     note:"Ví dụ minh họa của LETO Credit. Lãi suất và điều khoản thực tế do bên cho vay quyết định theo hồ sơ của bạn; có thể có thêm phí, hãy xem tổng số tiền phải trả trong hợp đồng."},
+    notesTitle:"Mẹo và lưu ý",
+    notes:[
+     "LETO Credit là <b>trang so sánh</b> (Livornica AM LLC, Armenia), không trực tiếp cho vay và không phải bên ký hợp đồng tín dụng.",
+     "Trang cho biết <b>không cần kiểm tra lịch sử tín dụng</b> ở một số bên cho vay, nhưng mỗi bên có tiêu chí riêng; không có gì đảm bảo được duyệt.",
+     "<b>Mẹo:</b> trả khoản vay hiện tại trước khi vay khoản mới để được hạn mức cao hơn về sau.",
+     "Không chuyển bất kỳ khoản phí nào trước khi nhận tiền."
+    ]
+   }},
   /* ---- Vay Mèo (Leadsmatcher) — thông tin tóm tắt từ vaymeo.vn (11/2026) ---- */
   {id:1011,name:"VayMeo (Nhận nợ xấu)",cc:"VN",from:"VN",note:"Con này siêu dễ vay nha anh em",
    logo:"vaymeo.svg",epc:0,link:"https://track.leadsmatcher.com/click?pid=8527&offer_id=1011",
