@@ -767,5 +767,58 @@ body:`<h2>Bước 0: Không để khoản nào bị quá hạn</h2>
 <h2>Khi không đủ tiền trả tối thiểu</h2>
 <p>Nếu cộng số tối thiểu đã vượt khả năng trả, đừng tắt máy. Hãy <b>chủ động liên hệ tổng đài chính thức</b> của bên cho vay trước ngày đến hạn để hỏi phương án (giãn thời gian, gia hạn nếu có — xem <a href="/tai-chinh-ca-nhan/gia-han-khoan-vay-online/">gia hạn khoản vay online</a>). Cắt chi tiêu không cần thiết và tạm dừng vay thêm. Nếu bị đòi nợ sai cách, tham khảo <a href="/tai-chinh-ca-nhan/quyen-cua-nguoi-vay-khi-bi-doi-no/">quyền của người vay</a>.</p>
 <p>Vay là phải trả. Cách tốt nhất để không phải đau đầu chọn khoản nào trả trước là chỉ vay khi đã tính rõ tổng số tiền phải trả và chắc chắn có nguồn trả.</p>`,
-faq:[["Có nhiều khoản vay nên trả khoản nào trước?","Trước hết trả đủ tối thiểu tất cả các khoản để không khoản nào quá hạn. Tiền dư dồn vào khoản có lãi suất quy ra năm cao nhất, hoặc khoản nhỏ nhất nếu bạn muốn nhanh đóng bớt một khoản."],["Trả thêm một phần có giảm lãi không?","Với khoản tính lãi trên dư nợ giảm dần thì thường có. Với khoản tính lãi trên gốc ban đầu hoặc trả góp cố định, trả thêm một phần thường không giảm lãi, và tất toán sớm có thể mất phí. Hãy xem hợp đồng."],["Có nên vay app mới để trả app cũ?","Không nên nếu thu nhập không đổi, vì mỗi khoản mới lại cộng thêm lãi và phí, nợ dễ phình ra. Chỉ cân nhắc gộp nợ khi khoản mới có tổng chi phí thấp hơn rõ ràng."]]}
+faq:[["Có nhiều khoản vay nên trả khoản nào trước?","Trước hết trả đủ tối thiểu tất cả các khoản để không khoản nào quá hạn. Tiền dư dồn vào khoản có lãi suất quy ra năm cao nhất, hoặc khoản nhỏ nhất nếu bạn muốn nhanh đóng bớt một khoản."],["Trả thêm một phần có giảm lãi không?","Với khoản tính lãi trên dư nợ giảm dần thì thường có. Với khoản tính lãi trên gốc ban đầu hoặc trả góp cố định, trả thêm một phần thường không giảm lãi, và tất toán sớm có thể mất phí. Hãy xem hợp đồng."],["Có nên vay app mới để trả app cũ?","Không nên nếu thu nhập không đổi, vì mỗi khoản mới lại cộng thêm lãi và phí, nợ dễ phình ra. Chỉ cân nhắc gộp nợ khi khoản mới có tổng chi phí thấp hơn rõ ràng."]]},
+{slug:"lap-ngan-sach-luong-7-10-trieu",date:"2026-12-19",title:"Lập ngân sách khi lương 7 – 10 triệu: cách chia tiền cho đủ",desc:"Lương 7 – 10 triệu chia thế nào cho đủ tiêu, vẫn để dành và không phải vay? Gợi ý tỷ lệ chia, bảng mẫu theo mức lương, các bước lập ngân sách và quỹ dự phòng.",
+h1:"Lương 7 – 10 triệu: lập ngân sách thế nào để đủ tiêu và không phải vay?",
+lead:"Với lương 7 – 10 triệu, cách dễ áp dụng là <b>chia ngay khi nhận lương thành 3 phần: khoảng 65% cho chi tiêu thiết yếu, 15% cho chi tiêu linh hoạt và 20% cho tiết kiệm hoặc trả nợ</b>. Tỷ lệ chỉ là điểm xuất phát — quan trọng nhất là ghi lại chi tiêu thật trong 1 tháng, rồi điều chỉnh để <b>cuối tháng không phải vay</b>.",
+body:`<h2>Vì sao lương 7 – 10 triệu càng cần ngân sách?</h2>
+<p>Ở mức thu nhập này, chỉ một khoản phát sinh như hỏng xe, đi viện hay đám cưới bạn bè là đủ làm hụt tiền cuối tháng. Không có kế hoạch, nhiều người chọn cách nhanh nhất là vay app hoặc quẹt thẻ — rồi tháng sau phải trả thêm lãi và phí, tiền càng hụt hơn. Một ngân sách đơn giản giúp bạn biết trước tiền đi đâu, giữ lại một khoản dự phòng và chỉ vay khi thật sự cần, có tính toán.</p>
+
+<h2>Tỷ lệ chia gợi ý: 65 – 15 – 20</h2>
+<p>Quy tắc 50/30/20 phổ biến trên mạng thường khó áp dụng khi lương dưới 10 triệu, vì riêng tiền nhà, ăn uống, đi lại đã chiếm quá nửa. Một cách chia thực tế hơn:</p>
+<ul class="gnotes">
+<li><b>65% – Thiết yếu</b>: tiền nhà/trọ, điện nước, ăn uống, đi lại, điện thoại – internet, thuốc men.</li>
+<li><b>15% – Linh hoạt</b>: cà phê, mua sắm, giải trí, quà cáp, hiếu hỉ.</li>
+<li><b>20% – Tiết kiệm hoặc trả nợ</b>: quỹ dự phòng, trả bớt nợ (nếu đang có), mục tiêu riêng.</li>
+</ul>
+<p>Áp vào 3 mức lương, số tiền mỗi phần như sau:</p>
+<div class="gtable"><table>
+<thead><tr><th>Lương/tháng</th><th>Thiết yếu (65%)</th><th>Linh hoạt (15%)</th><th>Tiết kiệm / trả nợ (20%)</th></tr></thead>
+<tbody>
+<tr><td>7 triệu</td><td>4.550.000đ</td><td>1.050.000đ</td><td>1.400.000đ</td></tr>
+<tr><td>8,5 triệu</td><td>5.525.000đ</td><td>1.275.000đ</td><td>1.700.000đ</td></tr>
+<tr><td>10 triệu</td><td>6.500.000đ</td><td>1.500.000đ</td><td>2.000.000đ</td></tr>
+</tbody></table></div>
+<p class="gnote">Nếu bạn ở cùng gia đình, không mất tiền trọ, hãy đẩy phần tiết kiệm lên 25 – 30%. Nếu sống ở thành phố lớn và tiền trọ cao, phần thiết yếu có thể lên 70% — khi đó hãy giảm phần linh hoạt, đừng cắt hết phần tiết kiệm.</p>
+
+<h2>Ví dụ: lương 8 triệu, ở trọ</h2>
+<p>Số liệu chỉ để minh họa, bạn thay bằng chi phí thật của mình:</p>
+<ul class="gnotes">
+<li>Tiền trọ: 2.000.000đ; điện nước: 400.000đ.</li>
+<li>Ăn uống: khoảng 80.000đ/ngày × 30 ngày = 2.400.000đ.</li>
+<li>Xăng xe, điện thoại: 600.000đ.</li>
+</ul>
+<p>Tổng thiết yếu là <b>5.400.000đ (67,5%)</b>. Còn lại 2,6 triệu: để <b>1.200.000đ (15%)</b> cho tiết kiệm/trả nợ và <b>1.400.000đ (17,5%)</b> cho chi tiêu linh hoạt. Không đúng 65 – 15 – 20 nhưng vẫn có tiền dư mỗi tháng — đó mới là mục tiêu.</p>
+
+<h2>5 bước lập ngân sách trong 30 phút</h2>
+<ol class="timeline">
+<li><span class="n">1</span><h3 style="font-size:1rem">Ghi lại chi tiêu thật 1 tháng</h3><p>Xem lại lịch sử chuyển khoản, ví điện tử, sổ ghi chép. Gom thành vài nhóm: nhà, ăn, đi lại, mua sắm, nợ, khác. Nhiều người bất ngờ vì các khoản nhỏ như đồ uống, phí giao hàng cộng lại khá lớn.</p></li>
+<li><span class="n">2</span><h3 style="font-size:1rem">Liệt kê khoản cố định và khoản nợ</h3><p>Tiền trọ, học phí, kỳ trả góp, tiền trả các khoản vay. Ghi rõ ngày đến hạn để không bị trễ — trễ hạn có thể bị phạt và ảnh hưởng lịch sử tín dụng.</p></li>
+<li><span class="n">3</span><h3 style="font-size:1rem">Chia tiền ngay khi nhận lương</h3><p>Chuyển phần tiết kiệm sang một tài khoản riêng ngay ngày nhận lương (“trả cho mình trước”), không đợi cuối tháng còn bao nhiêu mới để dành.</p></li>
+<li><span class="n">4</span><h3 style="font-size:1rem">Đặt hạn mức cho chi tiêu linh hoạt</h3><p>Ví dụ 1,2 triệu/tháng ≈ 300.000đ/tuần. Hết hạn mức tuần thì dừng, không “mượn” tiền tuần sau.</p></li>
+<li><span class="n">5</span><h3 style="font-size:1rem">Xem lại mỗi cuối tháng</h3><p>So kế hoạch với thực tế, điều chỉnh tỷ lệ cho tháng sau. Ngân sách tốt là ngân sách bạn duy trì được, không phải con số đẹp nhất.</p></li>
+</ol>
+
+<h2>Quỹ dự phòng: tấm đệm để khỏi phải vay gấp</h2>
+<p>Quỹ dự phòng là khoản để riêng cho việc bất ngờ, không dùng để mua sắm. Mục tiêu thường được khuyên là <b>3 – 6 tháng chi tiêu thiết yếu</b>. Với ví dụ trên (5,4 triệu/tháng), 3 tháng là <b>16,2 triệu</b> — nghe có vẻ xa, nên hãy chia mốc: trước tiên đủ <b>1 tháng chi thiết yếu</b>, sau đó mới tới 3 tháng. Để quỹ ở tài khoản tách biệt, rút được khi cần, đừng để chung với tài khoản tiêu hằng ngày.</p>
+
+<h2>Đang có nợ thì chia thế nào?</h2>
+<p>Nếu đang trả góp hoặc có khoản vay, phần 20% nên ưu tiên trả nợ, nhưng vẫn cố giữ một khoản nhỏ cho dự phòng để không phải vay tiếp khi có việc gấp. Một kinh nghiệm chung là <b>tổng tiền trả nợ mỗi tháng nên ở mức bạn trả thoải mái, thường không quá khoảng 30% thu nhập</b>; vượt mức này thì gần như không còn chỗ cho chi phí phát sinh. Khi có nhiều khoản, xem <a href="/tai-chinh-ca-nhan/nhieu-khoan-vay-tra-khoan-nao-truoc/">trả khoản nào trước</a>; nếu dùng thẻ tín dụng, hãy trả đủ dư nợ trước hạn để được <a href="/tai-chinh-ca-nhan/the-tin-dung-mien-lai/">miễn lãi</a>.</p>
+
+<h2>Khi buộc phải vay: vay sao cho không vỡ ngân sách</h2>
+<p>Đôi khi quỹ dự phòng chưa đủ mà việc lại gấp. Trước khi vay, hãy đặt khoản trả mỗi kỳ vào ngân sách tháng tới và hỏi: <b>trả xong kỳ này, mình còn đủ tiền thiết yếu không?</b> Nếu không, hãy vay ít hơn hoặc chọn kỳ hạn phù hợp. Luôn xem <b>tổng số tiền phải trả</b> (gốc + lãi + phí), đọc <a href="/tai-chinh-ca-nhan/apr-la-gi/">lãi suất quy ra năm (APR)</a> và <a href="/tai-chinh-ca-nhan/checklist-truoc-khi-ky-hop-dong-vay/">checklist trước khi ký hợp đồng</a>. Không bao giờ chuyển phí trước khi nhận tiền.</p>
+<p>Nếu cần so sánh, có thể tham khảo một số ngân hàng, công ty tài chính (kết quả duyệt và hạn mức tùy hồ sơ của bạn):</p>
+{LIST:vpbank,tnex,maxvib,fecredit}
+<p>Xem thêm các trang chủ đề <a href="/vay-tin-chap/">vay tín chấp</a>, <a href="/vay-ngan-hang/">vay ngân hàng</a> và <a href="/tai-chinh-ca-nhan/">tài chính cá nhân</a>. Vay là phải trả — ngân sách tốt nhất là ngân sách giúp bạn ít phải vay nhất.</p>`,
+faq:[["Lương 7 triệu nên tiết kiệm bao nhiêu?","Gợi ý khoảng 20%, tức 1,4 triệu/tháng. Nếu tiền trọ cao, có thể bắt đầu từ 10% (700.000đ) rồi tăng dần; quan trọng là để dành đều đặn ngay khi nhận lương."],["Quy tắc 50/30/20 có hợp với lương dưới 10 triệu không?","Thường khó, vì chi thiết yếu đã vượt 50%. Cách chia 65/15/20 hoặc 70/10/20 thực tế hơn, miễn là vẫn giữ được phần tiết kiệm hoặc trả nợ."],["Nên có quỹ dự phòng trước hay trả nợ trước?","Nên có một quỹ nhỏ (ví dụ vài trăm nghìn đến 1 tháng chi thiết yếu) song song với việc trả nợ, để có việc gấp không phải vay thêm. Luôn trả đủ kỳ tối thiểu để không quá hạn."]]}
 ];
